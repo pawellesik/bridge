@@ -125,19 +125,24 @@ public class RespondNoTrump2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._5D,  id("RespondNoTrump1.oneNT_3D_3NT _5D")),
+                shows(Bid._5D, id("RespondNoTrump1.oneNT_3D_3NT _5D")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
 
-    public static PositionCalls oneNT_3C_3D(PositionState ps) {//todo, można jeszcze dodać wskazania krótkości
+    public static PositionCalls oneNT_3C_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Call.PASS, RESPOND_7_9, id("RespondNoTrump1.oneNT_3D_3NT _pass")),
+                shows(Bid._3H, shape(0, 1), ruleShow(1), id("RespondNoTrump1.oneNT_3C_3D _3H")),
+                shows(Bid._3S, shape(0, 1), ruleShow(1), id("RespondNoTrump1.oneNT_3C_3D _3S")),
                 shows(Bid._5D, id("RespondNoTrump1.oneNT_3D_3NT 5D")),
+
+                properties(new Call[]{Bid._3NT}, OpenNoTrump3::oneNT_3C_3D_3H, true),
+                properties(new Call[]{Bid._3NT}, OpenNoTrump3::oneNT_3C_3D_3S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
