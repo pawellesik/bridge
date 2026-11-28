@@ -14,6 +14,7 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondNoTrump2 extends WJ2025 {
 
+    public static final HandConstraint RESPOND_7_9 = highCardPoints(7, 9);
     public static final HandConstraint RESPOND_9_12 = highCardPoints(9, 12);
     public static final HandConstraint RESPOND_13_25 = highCardPoints(13, 25);
 
@@ -135,8 +136,8 @@ public class RespondNoTrump2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Call.PASS,  id("RespondNoTrump1.oneNT_3D_3NT _5D")),
-
+                shows(Call.PASS, RESPOND_7_9, id("RespondNoTrump1.oneNT_3D_3NT _pass")),
+                //shows(Bid._5D, id("RespondNoTrump1.oneNT_3D_3NT 5D")),//todo wskazuje krótkosc
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
