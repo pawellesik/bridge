@@ -49,7 +49,7 @@ public class OpenNoTrump2 extends WJ2025 {
 
                 shows(Bid._3NT, stopped(Suit.Hearts), ruleShow(1), id("RespondNoTrump1.oneNT_3H _3NT")),
 
-                shows(Bid._3S, shape(4,4), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrump1.oneNT_3H _3S")),
+                shows(Bid._3S, shape(4, 4), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrump1.oneNT_3H _3S")),
 
                 properties(new Call[]{Bid._4NT}, RespondNoTrump2::oneNT_3H_4NT, true),
                 properties(new Call[]{Bid._4H}, RespondNoTrump2::oneNT_3H_4H, true),
@@ -79,7 +79,72 @@ public class OpenNoTrump2 extends WJ2025 {
                 properties(new Call[]{Bid._4S}, RespondNoTrump2::oneNT_3S_4S, true),
                 properties(new Call[]{Bid._4C}, RespondNoTrump2::oneNT_3S_4C, true),
                 properties(new Call[]{Bid._4D}, RespondNoTrump2::oneNT_3S_4D, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame));
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+
+    public static PositionCalls oneNT_3D(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_3C(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_2NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_2S(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_2H(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_2D(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_2C(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
