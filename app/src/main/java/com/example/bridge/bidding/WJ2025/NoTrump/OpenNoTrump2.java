@@ -47,10 +47,15 @@ public class OpenNoTrump2 extends WJ2025 {
                 shows(Bid._4C, fit(), DECENT_PLUS_SUIT, setTrumpColor(Suit.Clubs), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4C")),
                 shows(Bid._4D, fit(), DECENT_PLUS_SUIT, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4D")),
 
+                shows(Bid._3NT, stopped(Suit.Hearts), ruleShow(1), id("RespondNoTrump1.oneNT_3H _3NT")),
+
+                shows(Bid._3S, shape(4,4), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrump1.oneNT_3H _3S")),
+
                 properties(new Call[]{Bid._4NT}, RespondNoTrump2::oneNT_3H_4NT, true),
                 properties(new Call[]{Bid._4H}, RespondNoTrump2::oneNT_3H_4H, true),
                 properties(new Call[]{Bid._4C}, RespondNoTrump2::oneNT_3H_4C, true),
                 properties(new Call[]{Bid._4D}, RespondNoTrump2::oneNT_3H_4D, true),
+                properties(new Call[]{Bid._3S}, RespondNoTrump2::oneNT_3H_3S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -68,6 +73,7 @@ public class OpenNoTrump2 extends WJ2025 {
                 shows(Bid._4C, fit(), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrump1.oneNT_3H _4C")),
                 shows(Bid._4D, fit(), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrump1.oneNT_3H _4D")),
 
+                shows(Bid._3NT, stopped(Suit.Spades), ruleShow(1), id("RespondNoTrump1.oneNT_3S _3NT")),
 
                 properties(new Call[]{Bid._4NT}, RespondNoTrump2::oneNT_3S_4NT, true),
                 properties(new Call[]{Bid._4S}, RespondNoTrump2::oneNT_3S_4S, true),

@@ -20,8 +20,8 @@ public class RespondNoTrump2 extends WJ2025 {
     public static PositionCalls oneNT_3H_4NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5D, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
-                shows(Bid._5C, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+                shows(Bid._5D, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
+                shows(Bid._5C, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -31,11 +31,11 @@ public class RespondNoTrump2 extends WJ2025 {
     public static PositionCalls oneNT_3H_4H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
-                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
+                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
 
-                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _6D")),
-                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _6C")),
+                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _6D")),
+                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _6C")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -63,11 +63,22 @@ public class RespondNoTrump2 extends WJ2025 {
         return choices;
     }
 
+    public static PositionCalls oneNT_3H_3S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._4S, fit(7), id("RespondNoTrump2.oneNT_3S_4NT _4S")),
+                shows(Bid._3NT, id("RespondNoTrump2.oneNT_3S_4NT _3NT")),
+                properties(new Call[]{Bid._3NT}, OpenNoTrump3::oneNT_3H_3S_3NT, false)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
     public static PositionCalls oneNT_3S_4NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5D, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3S_4NT _5D")),
-                shows(Bid._5C, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3S_4NT _5C")),
+                shows(Bid._5D, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3S_4NT _5D")),
+                shows(Bid._5C, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3S_4NT _5C")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -77,11 +88,11 @@ public class RespondNoTrump2 extends WJ2025 {
     public static PositionCalls oneNT_3S_4S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
-                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
+                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
 
-                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _6D")),
-                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _6C")),
+                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _6D")),
+                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _6C")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
