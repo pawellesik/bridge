@@ -86,18 +86,25 @@ public class OpenNoTrump2 extends WJ2025 {
     }
 
 
-    public static PositionCalls oneNT_3D(PositionState ps) {//todo
+    public static PositionCalls oneNT_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._3NT, shape(Suit.Diamonds, 4, 13), setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondNoTrump1.oneNT_3D _3NT")),
+                shows(Bid._3NT, shape(Suit.Diamonds, 3, 13), DECENT_PLUS_SUIT, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondNoTrump1.oneNT_3D _3NT")),
+                shows(Call.PASS, ruleShow(1), id("RespondNoTrump1.oneNT_3D _pass")),
+
+                properties(new Call[]{Bid._3NT}, RespondNoTrump2::oneNT_3D_3NT, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
 
-    public static PositionCalls oneNT_3C(PositionState ps) {//todo
+    public static PositionCalls oneNT_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._3D, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondNoTrump1.oneNT_3C _3D")),
+                properties(new Call[]{Bid._3D}, RespondNoTrump2::oneNT_3C_3D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
