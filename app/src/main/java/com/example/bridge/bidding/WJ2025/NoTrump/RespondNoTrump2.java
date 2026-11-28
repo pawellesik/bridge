@@ -1,7 +1,9 @@
 package com.example.bridge.bidding.WJ2025.NoTrump;
 
+import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
+import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
@@ -12,11 +14,95 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondNoTrump2 extends WJ2025 {
 
+    public static final HandConstraint RESPOND_9_12 = highCardPoints(9, 12);
+    public static final HandConstraint RESPOND_13_25 = highCardPoints(13, 25);
+
     public static PositionCalls oneNT_3H_4NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._5D, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
                 shows(Bid._5C, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_3H_4H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
+                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+
+                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _6D")),
+                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _6C")),
+
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_3H_4C(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_3H_4D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_3S_4NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._5D, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3S_4NT _5D")),
+                shows(Bid._5C, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3S_4NT _5C")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_3S_4S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
+                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+
+                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _6D")),
+                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), ruleShow(1), id("RespondNoTrump2.oneNT_3H_4NT _6C")),
+
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_3S_4C(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_3S_4D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

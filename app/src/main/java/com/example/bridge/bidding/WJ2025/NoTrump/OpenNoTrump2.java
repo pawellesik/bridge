@@ -2,15 +2,19 @@ package com.example.bridge.bidding.WJ2025.NoTrump;
 
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
+import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
+import com.example.bridge.bidding.Tools.SuitQuality;
 import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.Spade.OpenSpadeBid2;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenNoTrump2 extends WJ2025 {
+
+    public static final HandConstraint OPEN_17_17 = highCardPoints(17, 17);
 
     public static PositionCalls oneNT_4D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -35,11 +39,18 @@ public class OpenNoTrump2 extends WJ2025 {
     public static PositionCalls oneNT_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4H, shape(Suit.Clubs, 4,13), shape(Suit.Diamonds, 4,13), shape(Suit.Hearts, 0,3), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4H")),
+                shows(Bid._4H, OPEN_17_17, decentPlusSuit(Suit.Diamonds), shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), shape(Suit.Hearts, 0, 3), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4H")),
+                shows(Bid._4H, OPEN_17_17, decentPlusSuit(Suit.Clubs), shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), shape(Suit.Hearts, 0, 3), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4H")),
 
-                shows(Bid._4NT, shape(Suit.Clubs, 4,13), shape(Suit.Diamonds, 4,13), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4NT")),
+                shows(Bid._4NT, shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4NT")),
+
+                shows(Bid._4C, fit(), DECENT_PLUS_SUIT, setTrumpColor(Suit.Clubs), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4C")),
+                shows(Bid._4D, fit(), DECENT_PLUS_SUIT, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4D")),
 
                 properties(new Call[]{Bid._4NT}, RespondNoTrump2::oneNT_3H_4NT, true),
+                properties(new Call[]{Bid._4H}, RespondNoTrump2::oneNT_3H_4H, true),
+                properties(new Call[]{Bid._4C}, RespondNoTrump2::oneNT_3H_4C, true),
+                properties(new Call[]{Bid._4D}, RespondNoTrump2::oneNT_3H_4D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -48,7 +59,22 @@ public class OpenNoTrump2 extends WJ2025 {
 
     public static PositionCalls oneNT_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._4S, OPEN_17_17, decentPlusSuit(Suit.Diamonds), shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), shape(Suit.Spades, 0, 3), ruleShow(1), id("RespondNoTrump1.oneNT_3S _4S")),
+                shows(Bid._4S, OPEN_17_17, decentPlusSuit(Suit.Clubs), shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), shape(Suit.Spades, 0, 3), ruleShow(1), id("RespondNoTrump1.oneNT_3S _4S")),
 
+                shows(Bid._4NT, shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), ruleShow(1), id("RespondNoTrump1.oneNT_3H _4NT")),
+
+                shows(Bid._4C, fit(), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrump1.oneNT_3H _4C")),
+                shows(Bid._4D, fit(), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrump1.oneNT_3H _4D")),
+
+
+                properties(new Call[]{Bid._4NT}, RespondNoTrump2::oneNT_3S_4NT, true),
+                properties(new Call[]{Bid._4S}, RespondNoTrump2::oneNT_3S_4S, true),
+                properties(new Call[]{Bid._4C}, RespondNoTrump2::oneNT_3S_4C, true),
+                properties(new Call[]{Bid._4D}, RespondNoTrump2::oneNT_3S_4D, true),
+                partnerBids(RecursionWJ2025::recursionFindFitGame));
+        choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
 }

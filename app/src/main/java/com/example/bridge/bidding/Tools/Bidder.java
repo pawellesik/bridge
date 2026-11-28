@@ -750,6 +750,18 @@ public abstract class Bidder {
     public static final HandConstraint EXCELLENT_PLUS_SUIT = quality(SuitQuality.Excellent, SuitQuality.Solid);
     public static final HandConstraint BAD_SUIT = quality(SuitQuality.Poor, SuitQuality.Poor);
 
+    public static HandConstraint decentPlusSuit(Suit suit) {
+        return quality(suit, SuitQuality.Decent, SuitQuality.Solid);
+    }
+
+    public static HandConstraint goodPlusSuit(Suit suit) {
+        return quality(suit, SuitQuality.Good, SuitQuality.Solid);
+    }
+
+    public static HandConstraint excellentPlusSuit(Suit suit) {
+        return quality(suit, SuitQuality.Excellent, SuitQuality.Solid);
+    }
+
     public static HandConstraint showsBadSuit(Suit suit) {
         return quality(suit, SuitQuality.Poor, SuitQuality.Poor);
     }
