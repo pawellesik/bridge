@@ -44,7 +44,7 @@ public class RespondNoTrump1 extends WJ2025 {
 
                 shows(Bid._2H, shape(Suit.Spades, 5, 13), highCardPoints(RESPOND_7_25), note("Spades Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _2H")),
                 shows(Bid._2D, shape(Suit.Hearts, 5, 13), highCardPoints(RESPOND_7_25), note("Hearts Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _2D")),
-                shows(Bid._2S, shape(Suit.Clubs, 5, 13), highCardPoints(RESPOND_7_25), note("Clubs Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _2S")),
+                shows(Bid._2S, shape(Suit.Clubs, 6, 13), highCardPoints(RESPOND_7_25), note("Clubs Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _2S")),
 
                 properties(new Call[]{Bid._4D}, OpenNoTrump2::oneNT_4D, true),
                 properties(new Call[]{Bid._4H}, OpenNoTrump2::oneNT_4H, true),
