@@ -132,12 +132,12 @@ public class RespondNoTrump2 extends WJ2025 {
         return choices;
     }
 
-    public static PositionCalls oneNT_3C_3D(PositionState ps) {
+    public static PositionCalls oneNT_3C_3D(PositionState ps) {//todo, można jeszcze dodać wskazania krótkości
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Call.PASS, RESPOND_7_9, id("RespondNoTrump1.oneNT_3D_3NT _pass")),
-                //shows(Bid._5D, id("RespondNoTrump1.oneNT_3D_3NT 5D")),//todo wskazuje krótkosc
+                shows(Bid._5D, id("RespondNoTrump1.oneNT_3D_3NT 5D")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
