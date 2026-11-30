@@ -1,5 +1,6 @@
 package com.example.bridge.bidding.WJ2025.NoTrump;
 
+import com.example.bridge.bidding.Constraints.Shape;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
@@ -120,27 +121,39 @@ public class OpenNoTrump2 extends WJ2025 {
         return choices;
     }
 
-    public static PositionCalls oneNT_2S(PositionState ps) {//todo
+    public static PositionCalls oneNT_2S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._2NT, shape(Suit.Clubs, 3, 4), OPEN_17_17, setTrumpColor(Suit.Clubs), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2S _2NT")),
+                shows(Bid._3C, ruleShow(1), id("OpenNoTrump2.oneNT_2S _3C")),
+                properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2S_2NT, true),
+                properties(new Call[]{Bid._3C}, RespondNoTrump2::oneNT_2S_3C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
 
-    public static PositionCalls oneNT_2H(PositionState ps) {//todo
+    public static PositionCalls oneNT_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._2NT, shape(Suit.Spades, 3, 4), OPEN_17_17, setTrumpColor(Suit.Spades), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2NT")),
+                shows(Bid._2S, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2S")),
+                properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2H_2NT, true),
+                properties(new Call[]{Bid._2S}, RespondNoTrump2::oneNT_2H_2S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
 
-    public static PositionCalls oneNT_2D(PositionState ps) {//todo
+    public static PositionCalls oneNT_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._2NT, shape(Suit.Hearts, 3, 4), OPEN_17_17, setTrumpColor(Suit.Hearts), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2NT")),
+                shows(Bid._2H, ruleShow(1), id("OpenNoTrump2.oneNT_2D _2H")),
+                properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2D_2NT, true),
+                properties(new Call[]{Bid._2H}, RespondNoTrump2::oneNT_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

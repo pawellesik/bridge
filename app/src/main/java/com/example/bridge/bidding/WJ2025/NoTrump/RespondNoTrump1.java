@@ -55,7 +55,7 @@ public class RespondNoTrump1 extends WJ2025 {
                 properties(new Call[]{Bid._3C}, OpenNoTrump2::oneNT_3C, true),
 
                 properties(new Call[]{Bid._2NT}, OpenNoTrump2::oneNT_2NT, false),
-                properties(new Call[]{Bid._2S}, OpenNoTrump2::oneNT_2S, true),//todo
+                properties(new Call[]{Bid._2S}, OpenNoTrump2::oneNT_2S, true),
                 properties(new Call[]{Bid._2H}, OpenNoTrump2::oneNT_2H, true),
                 properties(new Call[]{Bid._2D}, OpenNoTrump2::oneNT_2D, true),
                 properties(new Call[]{Bid._2C}, OpenNoTrump2::oneNT_2C, true),
