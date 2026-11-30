@@ -54,17 +54,17 @@ public class OpenNoTrump3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4S, shape(Suit.Spades, 3, 3), OPEN_15_16, id("RespondNoTrump2.oneNT_2C_2D_3H _4S")),
+                shows(Bid._4S, shape(Suit.Spades, 3, 3), setTrumpColor(Suit.Spades), OPEN_15_16, id("RespondNoTrump2.oneNT_2C_2D_3H _4S")),
                 shows(Bid._3NT, shape(Suit.Spades, 2, 2), id("RespondNoTrump2.oneNT_2C_2D_3H _3NT")),
-                shows(Bid._3S, shape(Suit.Spades, 3, 3), OPEN_17_17, id("RespondNoTrump2.oneNT_2C_2D_3H _4S")),
-                properties(new Call[]{Bid._3S}, OpenNoTrump3::oneNT_2C_2D_3H_3S, false)
+                shows(Bid._3S, shape(Suit.Spades, 3, 3), setTrumpColor(Suit.Spades), OPEN_17_17, id("RespondNoTrump2.oneNT_2C_2D_3H _4S")),
+                properties(new Call[]{Bid._3S}, RespondNoTrump3::oneNT_2C_2D_3H_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
 
-    public static PositionCalls oneNT_2C_2D_3S(PositionState ps) {
+    public static PositionCalls oneNT_2C_2D_3S(PositionState ps) {//todo
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
