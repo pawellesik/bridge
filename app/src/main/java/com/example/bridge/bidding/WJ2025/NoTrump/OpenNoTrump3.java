@@ -47,4 +47,24 @@ public class OpenNoTrump3 extends WJ2025 {
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
+
+    public static PositionCalls oneNT_2C_2D_3H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_2C_2D_3S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
 }

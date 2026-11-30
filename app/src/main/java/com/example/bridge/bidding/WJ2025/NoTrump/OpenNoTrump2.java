@@ -160,9 +160,13 @@ public class OpenNoTrump2 extends WJ2025 {
         return choices;
     }
 
-    public static PositionCalls oneNT_2C(PositionState ps) {//todo
+    public static PositionCalls oneNT_2C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._2D, shape(Suit.Hearts, 2,3), shape(Suit.Spades, 2,3), ruleShow(1), id("OpenNoTrump2.oneNT_2C _2D")),
+                shows(Bid._2H, shape(Suit.Hearts, 4,4), ruleShow(1), id("OpenNoTrump2.oneNT_2C _2H")),
+                shows(Bid._2S, shape(Suit.Spades, 4,4), shape(Suit.Hearts, 2,3), ruleShow(1), id("OpenNoTrump2.oneNT_2C _2H")),
+                properties(new Call[]{Bid._2D}, RespondNoTrump2::oneNT_2C_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
