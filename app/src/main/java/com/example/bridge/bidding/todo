@@ -1,13 +1,52 @@
-1S ->
+1NT ->
+	4D
+	4H
+	3H
+	3S
+	3D
+	3C
+	2NT
+	2S ->
+		2NT
+		3C
+	2H ->
+		2NT
+		2S
+	2D ->
+		2NT
+		2H
 	2C ->
-			2D ->
-					3S
-					2S
-					3C
-					2H
-					2NT ->
-							3NT
-							3S
-							3H
-							3D
-							3C
+		2S ->
+			3S
+			3H ->
+				4S
+				4C
+				4D
+				3NT
+			3D
+			3C
+			2NT
+		2H ->
+			3S ->
+				4H
+				4C
+				4D
+				3NT
+			3H
+			3D
+			3C
+			2NT
+		2D ->
+			3H ->
+				4S
+				3NT
+				3S
+			3S ->
+				4H
+				4S
+				3NT
+			3D
+			3C
+			2NT
+			2S
+			2H

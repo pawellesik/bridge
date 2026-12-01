@@ -137,6 +137,7 @@ public class OpenNoTrump2 extends WJ2025 {
     public static PositionCalls oneNT_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                //3S// nigdy nie wystapi
                 shows(Bid._2NT, shape(Suit.Spades, 3, 4), OPEN_17_17, setTrumpColor(Suit.Spades), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2NT")),
                 shows(Bid._2S, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2S")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2H_2NT, true),
