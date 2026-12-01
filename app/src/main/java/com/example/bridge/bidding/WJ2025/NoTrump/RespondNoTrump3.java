@@ -22,4 +22,5 @@ public class RespondNoTrump3 extends WJ2025 {
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
+
 }
