@@ -82,7 +82,7 @@ public class OpenNoTrump3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4H, OPEN_15_16, ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4H")),
+                shows(Bid._4H, OPEN_15_16, ruleShow(1), note("cue bid"), id("OpenNoTrump3.oneNT_2C_2H_3S _4H")),
 
                 shows(Bid._4C, OPEN_17_17, stopped(Suit.Clubs), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4C")),
                 shows(Bid._4D, OPEN_17_17, stopped(Suit.Diamonds), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4D")),

@@ -5,8 +5,6 @@ import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
-import com.example.bridge.bidding.Tools.Range;
-import com.example.bridge.bidding.Tools.Suit;
 import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
@@ -28,7 +26,7 @@ public class RespondNoTrump3 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
 
-                shows(Call.PASS, shape4333(), ruleShow(1), id("RespondNoTrump2.oneNT_2C_2H_3S_3NT _pass")),
+                shows(Call.PASS, FLAT, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2H_3S_3NT _pass")),
                 shows(Bid._4H, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2H_3S_3NT _4H")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
