@@ -23,4 +23,17 @@ public class RespondNoTrump3 extends WJ2025 {
         return choices;
     }
 
+    public static PositionCalls oneNT_2C_2H_3S_3NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+
+                shows(Call.PASS, shape4333(), ruleShow(1), id("RespondNoTrump2.oneNT_2C_2H_3S_3NT _pass")),
+                shows(Bid._4H, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2H_3S_3NT _4H")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
 }
