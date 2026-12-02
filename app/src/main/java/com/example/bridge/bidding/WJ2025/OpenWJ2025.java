@@ -11,6 +11,7 @@ import com.example.bridge.bidding.WJ2025.Diamond.RespondDiamondBid1;
 import com.example.bridge.bidding.WJ2025.Heart.RespondHeartBid1;
 import com.example.bridge.bidding.WJ2025.NoTrump.RespondNoTrump1;
 import com.example.bridge.bidding.WJ2025.Spade.RespondSpadeBid1;
+import com.example.bridge.bidding.WJ2025.TwoClubs.RespondTwoClubsBid1;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -53,7 +54,8 @@ public class OpenWJ2025 extends WJ2025 {
         bids.add(shows(Bid._2D, shape(Suit.Spades, 6, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
         bids.add(shows(Bid._2D, shape(Suit.Hearts, 6, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
 
-        bids.add(shows(Bid._2C, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 4, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
+        bids.add(shows(Bid._2C, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
+        bids.add(shows(Bid._2C, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
 
         if (ps.getSeat() < 3) {
             bids.add(shows(Bid._1S, shape(6, 13), OPEN_BIDDING_12_17, id("OpenWJ2025.openSuit _1S")));
@@ -90,7 +92,7 @@ public class OpenWJ2025 extends WJ2025 {
         bids.add(partnerBids(Bid._1D, RespondDiamondBid1::oneDiamond));
         bids.add(partnerBids(Bid._1H, RespondHeartBid1::oneHeart));
         bids.add(partnerBids(Bid._1S, RespondSpadeBid1::oneSpade));
-
+        bids.add(partnerBids(Bid._1S, RespondTwoClubsBid1::twoClubs));
         return bids;
     }
 
