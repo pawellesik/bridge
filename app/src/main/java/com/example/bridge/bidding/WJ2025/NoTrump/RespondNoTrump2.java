@@ -156,6 +156,7 @@ public class RespondNoTrump2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
+                shows(Bid._3NT, RESPOND_7_9, BALANCED, id("RespondNoTrump1.oneNT_2S_2NT _3NT")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
