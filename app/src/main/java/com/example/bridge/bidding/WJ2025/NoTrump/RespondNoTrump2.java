@@ -269,8 +269,8 @@ public class RespondNoTrump2 extends WJ2025 {
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2S _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2S _3C")),
                 shows(Bid._2NT, shape(Suit.Hearts, 4, 4), RESPOND_8_9, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2S _2NT")),
-
                 properties(new Call[]{Bid._3H}, OpenNoTrump3::oneNT_2C_2S_3H, true),
+                properties(new Call[]{Bid._3S}, OpenNoTrump3::oneNT_2C_2S_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

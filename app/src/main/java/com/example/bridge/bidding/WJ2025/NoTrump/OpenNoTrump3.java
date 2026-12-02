@@ -14,7 +14,10 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 public class OpenNoTrump3 extends WJ2025 {
 
     public static final HandConstraint OPEN_15_16 = highCardPoints(15, 16);
+    public static final HandConstraint OPEN_15_15 = highCardPoints(15, 15);
     public static final HandConstraint OPEN_17_17 = highCardPoints(17, 17);
+
+    public static final HandConstraint OPEN_16_17 = highCardPoints(16, 17);
 
     public static PositionCalls oneNT_3H_3S_3NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -108,6 +111,19 @@ public class OpenNoTrump3 extends WJ2025 {
                 shows(Bid._3NT, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2S_3H _3NT")),
 
                 properties(new Call[]{Bid._3NT}, RespondNoTrump3::oneNT_2C_2S_3H_3NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneNT_2C_2S_3S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                shows(Call.PASS, OPEN_15_15,  id("OpenNoTrump3.oneNT_2C_2S_3S _pass")),
+                shows(Bid._4S, OPEN_16_17, id("RespondNoTrump2.oneNT_2C_2S_3S _4S")),
+
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
