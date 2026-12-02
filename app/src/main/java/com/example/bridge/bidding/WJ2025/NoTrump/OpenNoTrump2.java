@@ -16,7 +16,7 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 public class OpenNoTrump2 extends WJ2025 {
 
     public static final HandConstraint OPEN_17_17 = highCardPoints(17, 17);
-
+    public static final HandConstraint OPEN_15_16 = highCardPoints(15, 16);
     public static PositionCalls oneNT_4D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
@@ -125,7 +125,7 @@ public class OpenNoTrump2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._2NT, shape(Suit.Clubs, 3, 4), OPEN_17_17, setTrumpColor(Suit.Clubs), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2S _2NT")),
-                shows(Bid._3C, ruleShow(1), id("OpenNoTrump2.oneNT_2S _3C")),
+                shows(Bid._3C, OPEN_15_16, ruleShow(1), id("OpenNoTrump2.oneNT_2S _3C")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2S_2NT, true),
                 properties(new Call[]{Bid._3C}, RespondNoTrump2::oneNT_2S_3C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
@@ -139,7 +139,7 @@ public class OpenNoTrump2 extends WJ2025 {
         choices.addRules(
                 //3S// nigdy nie wystapi
                 shows(Bid._2NT, shape(Suit.Spades, 3, 4), OPEN_17_17, setTrumpColor(Suit.Spades), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2NT")),
-                shows(Bid._2S, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2S")),
+                shows(Bid._2S,  OPEN_15_16, setTrumpColor(Suit.Spades), ruleShow(1), id("OpenNoTrump2.oneNT_2H _2S")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2H_2NT, true),
                 properties(new Call[]{Bid._2S}, RespondNoTrump2::oneNT_2H_2S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
