@@ -140,9 +140,9 @@ public class RespondNoTrump2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Call.PASS, RESPOND_7_9, id("RespondNoTrump1.oneNT_3D_3NT _pass")),
-                shows(Bid._3H, shape(0, 1), ruleShow(1), id("RespondNoTrump1.oneNT_3C_3D _3H")),
-                shows(Bid._3S, shape(0, 1), ruleShow(1), id("RespondNoTrump1.oneNT_3C_3D _3S")),
-                shows(Bid._5D, id("RespondNoTrump1.oneNT_3D_3NT 5D")),
+                shows(Bid._3H, shape(0, 1), RESPOND_10_25, ruleShow(1), id("RespondNoTrump1.oneNT_3C_3D _3H")),
+                shows(Bid._3S, shape(0, 1), RESPOND_10_25, ruleShow(1), id("RespondNoTrump1.oneNT_3C_3D _3S")),
+                shows(Bid._5D, RESPOND_10_25, ruleShow(1), id("RespondNoTrump1.oneNT_3D_3NT 5D")),
 
                 properties(new Call[]{Bid._3H}, OpenNoTrump3::oneNT_3C_3D_3H, true),
                 properties(new Call[]{Bid._3S}, OpenNoTrump3::oneNT_3C_3D_3S, true),

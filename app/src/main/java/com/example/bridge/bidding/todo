@@ -1,8 +1,8 @@
 1NT ->
-	3C
 	2NT
 	2S ->
-		2NT
+		2NT ->
+			3NT
 		3C
 	2H ->
 		2NT
