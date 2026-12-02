@@ -125,7 +125,7 @@ public class OpenNoTrump2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._2NT, shape(Suit.Clubs, 3, 4), OPEN_17_17, setTrumpColor(Suit.Clubs), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2S _2NT")),
-                shows(Bid._3C, OPEN_15_16, ruleShow(1), id("OpenNoTrump2.oneNT_2S _3C")),
+                shows(Bid._3C, OPEN_15_16, setTrumpColor(Suit.Clubs), ruleShow(1), id("OpenNoTrump2.oneNT_2S _3C")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2S_2NT, true),
                 properties(new Call[]{Bid._3C}, RespondNoTrump2::oneNT_2S_3C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
@@ -152,7 +152,7 @@ public class OpenNoTrump2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._2NT, shape(Suit.Hearts, 3, 4), OPEN_17_17, setTrumpColor(Suit.Hearts), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2NT")),
-                shows(Bid._2H, ruleShow(1), id("OpenNoTrump2.oneNT_2D _2H")),
+                shows(Bid._2H, OPEN_15_16, setTrumpColor(Suit.Spades), ruleShow(1), id("OpenNoTrump2.oneNT_2D _2H")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2D_2NT, true),
                 properties(new Call[]{Bid._2H}, RespondNoTrump2::oneNT_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
