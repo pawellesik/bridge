@@ -87,8 +87,11 @@ public class OpenNoTrump3 extends WJ2025 {
         choices.addRules(
                 shows(Bid._4H, OPEN_15_16, ruleShow(1), note("cue bid"), id("OpenNoTrump3.oneNT_2C_2H_3S _4H")),
 
-                shows(Bid._4C, OPEN_17_17, stopped(Suit.Clubs), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4C")),
-                shows(Bid._4D, OPEN_17_17, stopped(Suit.Diamonds), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4D")),
+                shows(Bid._4C, OPEN_17_17, shape(Suit.Clubs, 1, 2), stopped(Suit.Clubs), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4C")),
+                shows(Bid._4C, OPEN_17_17, shape(Suit.Clubs, 0, 1), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4C")),
+
+                shows(Bid._4D, OPEN_17_17, shape(Suit.Diamonds, 1, 2), stopped(Suit.Diamonds), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4D")),
+                shows(Bid._4D, OPEN_17_17, shape(Suit.Diamonds, 0, 1), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2D_3S _4D")),
 
                 shows(Bid._3NT, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3S _3NT")),
 
