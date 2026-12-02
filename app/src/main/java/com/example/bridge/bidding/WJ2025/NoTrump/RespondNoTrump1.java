@@ -11,7 +11,7 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondNoTrump1 extends WJ2025 {
     public static final Range RESPOND_7_9 = new Range(7, 9);
-    public static final Range RESPOND_6_8 = new Range(6, 8);
+    public static final Range RESPOND_6_6 = new Range(6, 6);
     public static final Range RESPOND_8_9 = new Range(8, 9);
     public static final Range RESPOND_0_25 = new Range(0, 25);
     public static final Range RESPOND_7_25 = new Range(7, 25);
@@ -23,10 +23,10 @@ public class RespondNoTrump1 extends WJ2025 {
 
         choices.addRules(
                 shows(Bid._4D, shape(Suit.Hearts, 6, 13), highCardPoints(RESPOND_8_9), note("Hearts Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _4D")),
-                shows(Bid._4D, shape(Suit.Hearts, 7, 13), highCardPoints(RESPOND_6_8), note("Hearts Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _4D")),
+                shows(Bid._4D, shape(Suit.Hearts, 7, 13), highCardPoints(RESPOND_6_6), note("Hearts Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _4D")),
 
                 shows(Bid._4H, shape(Suit.Spades, 6, 13), highCardPoints(RESPOND_8_9), note("Spades Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _4D")),
-                shows(Bid._4H, shape(Suit.Spades, 7, 13), highCardPoints(RESPOND_6_8), note("Spades Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _4D")),
+                shows(Bid._4H, shape(Suit.Spades, 7, 13), highCardPoints(RESPOND_6_6), note("Spades Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _4D")),
 
                 shows(Bid._3S, shape(0, 1), shape(Suit.Diamonds, 4, 13), shape(Suit.Clubs, 5, 13), highCardPoints(RESPOND_9_28), ruleShow(1), id("RespondNoTrump1.oneNT _3S")),
                 shows(Bid._3S, shape(0, 1), shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), highCardPoints(RESPOND_9_28), ruleShow(1), id("RespondNoTrump1.oneNT _3S")),
