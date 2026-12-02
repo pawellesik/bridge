@@ -20,6 +20,7 @@ public class RespondNoTrump2 extends WJ2025 {
     public static final HandConstraint RESPOND_9_25 = highCardPoints(9, 25);
     public static final HandConstraint RESPOND_13_25 = highCardPoints(13, 25);
     public static final HandConstraint RESPOND_10_25 = highCardPoints(10, 25);
+    public static final HandConstraint RESPOND_15_25 = highCardPoints(15, 25);
 
     public static PositionCalls oneNT_3H_4NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -232,6 +233,7 @@ public class RespondNoTrump2 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _3C")),
                 shows(Bid._2NT, RESPOND_8_9, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _3C")),
 
+                shows(Bid._6NT,  RESPOND_15_25, id("RespondNoTrump1.oneNT_2C_2D _6NT")),
                 shows(Bid._3NT,  id("RespondNoTrump1.oneNT_2C_2D _3NT")),
 
                 properties(new Call[]{Bid._3H}, OpenNoTrump3::oneNT_2C_2D_3H, true),
