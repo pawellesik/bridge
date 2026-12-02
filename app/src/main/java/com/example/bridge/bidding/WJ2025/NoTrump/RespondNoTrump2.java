@@ -254,6 +254,7 @@ public class RespondNoTrump2 extends WJ2025 {
                 shows(Bid._2NT, shape(Suit.Spades, 4, 4), RESPOND_8_9, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2H _2NT")),
 
                 properties(new Call[]{Bid._3S}, OpenNoTrump3::oneNT_2C_2H_3S, true),
+                properties(new Call[]{Bid._3H}, OpenNoTrump3::oneNT_2C_2H_3H, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
