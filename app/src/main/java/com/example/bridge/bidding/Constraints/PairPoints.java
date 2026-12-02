@@ -70,7 +70,15 @@ public class PairPoints {
         if (points == null) {
             points = hs.getPoints();
             if (!useStartingPoints && points != null) {
-                points = new Range(points.getMin(), points.getMax() + 8);
+                if (points.getMin() != points.getMax()) {
+                    int bonus = 8;
+                    if (Boolean.TRUE.equals(hs.getIsBalanced()) || Boolean.TRUE.equals(hs.getIsFlat())) {
+                        bonus = 1;
+                    } else if (s == null) {
+                        bonus = 2;
+                    }
+                    points = new Range(points.getMin(), points.getMax() + bonus);
+                }
             }
         }
         return points != null ? points : new Range(0, 100);
