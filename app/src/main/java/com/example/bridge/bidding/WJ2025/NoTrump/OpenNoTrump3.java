@@ -103,7 +103,7 @@ public class OpenNoTrump3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Call.PASS, OPEN_15_15,  id("OpenNoTrump3.oneNT_2C_2H_3H _pass")),
+                shows(Call.PASS, OPEN_15_15, id("OpenNoTrump3.oneNT_2C_2H_3H _pass")),
                 shows(Bid._4H, OPEN_16_17, id("RespondNoTrump2.oneNT_2C_2H_3H _4H")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -117,8 +117,11 @@ public class OpenNoTrump3 extends WJ2025 {
         choices.addRules(
                 shows(Bid._4S, OPEN_15_16, ruleShow(1), note("cue bid"), id("OpenNoTrump3.oneNT_2C_2S_3H _4S")),
 
-                shows(Bid._4C, OPEN_17_17, stopped(Suit.Clubs), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2S_3H _4C")),
-                shows(Bid._4D, OPEN_17_17, stopped(Suit.Diamonds), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2S_3H _4D")),
+                shows(Bid._4C, OPEN_17_17, stopped(Suit.Clubs), shape(Suit.Clubs, 1, 2), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2S_3H _4C")),
+                shows(Bid._4C, OPEN_17_17, shape(Suit.Clubs, 0, 1), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2S_3H _4C")),
+
+                shows(Bid._4D, OPEN_17_17, stopped(Suit.Diamonds), shape(Suit.Diamonds, 1, 2), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2S_3H _4D")),
+                shows(Bid._4D, OPEN_17_17, shape(Suit.Diamonds, 0, 1), ruleShow(1), note("cue bid"), id("RespondNoTrump2.oneNT_2C_2S_3H _4D")),
 
                 shows(Bid._3NT, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2S_3H _3NT")),
 
@@ -133,7 +136,7 @@ public class OpenNoTrump3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Call.PASS, OPEN_15_15,  id("OpenNoTrump3.oneNT_2C_2S_3S _pass")),
+                shows(Call.PASS, OPEN_15_15, id("OpenNoTrump3.oneNT_2C_2S_3S _pass")),
                 shows(Bid._4S, OPEN_16_17, id("RespondNoTrump2.oneNT_2C_2S_3S _4S")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
