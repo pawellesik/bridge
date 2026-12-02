@@ -36,14 +36,14 @@ public class RespondNoTrump1 extends WJ2025 {
                 shows(Bid._3D, shape(6, 13), highCardPoints(RESPOND_7_9), ruleShow(1), id("RespondNoTrump1.oneNT _3D")),
                 shows(Bid._3C, shape(Suit.Diamonds, 5, 13), highCardPoints(RESPOND_0_25), note("Diamonds Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _3C")),
 
-                shows(Bid._2NT, highCardPoints(RESPOND_8_9), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), ruleShow(1), id("RespondNoTrump1.oneNT _2NT")),
-
                 shows(Bid._2C, shape(Suit.Hearts, 4, 13), highCardPoints(RESPOND_7_25), note("Stayman"), ruleShow(1), id("RespondNoTrump1.oneNT _2C")),
                 shows(Bid._2C, shape(Suit.Spades, 4, 13), highCardPoints(RESPOND_7_25), note("Stayman"), ruleShow(1), id("RespondNoTrump1.oneNT _2C")),
 
                 shows(Bid._2H, shape(Suit.Spades, 5, 13), highCardPoints(RESPOND_0_25), note("Spades Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _2H")),
                 shows(Bid._2D, shape(Suit.Hearts, 5, 13), highCardPoints(RESPOND_0_25), note("Hearts Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _2D")),
                 shows(Bid._2S, shape(Suit.Clubs, 6, 13), highCardPoints(RESPOND_0_25), note("Clubs Transfer"), ruleShow(1), id("RespondNoTrump1.oneNT _2S")),
+
+                shows(Bid._2NT, highCardPoints(RESPOND_8_9), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), ruleShow(1), id("RespondNoTrump1.oneNT _2NT")),
 
                 properties(new Call[]{Bid._4D}, OpenNoTrump2::oneNT_4D, true),
                 properties(new Call[]{Bid._4H}, OpenNoTrump2::oneNT_4H, true),
