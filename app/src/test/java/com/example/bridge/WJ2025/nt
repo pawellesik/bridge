@@ -477,4 +477,103 @@ pass pass
 2D pass 3S pass
 4H pass pass pass
 
+[Event "WJ Deal nt 54"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK7.KJ.Q862.AT42 862.K86.AQ4.K753 KT86.KT754.KQ.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 3S pass
+3NT pass pass pass
+
+[Event "WJ Deal nt 55"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK7.KJ.Q862.AT42 862.K86.AQ4.K753 KT754.KT86.KQ.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 3H pass
+3S pass 4S pass
+pass pass
+
+[Event "WJ Deal nt 56"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK7.KJ.J862.AT42 862.K86.AQ4.K753 KT754.KT86.KQ.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 3H pass
+4S pass pass pass
+
+[Event "WJ Deal nt 57"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK.KJ7.J862.AT42 862.K86.AQ4.K753 KT754.KT86.KQ.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 3H pass
+3NT pass pass pass
+
+[Event "WJ Deal nt 58"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK.KJ7.J862.AT42 862.K86.AQ4.K753 KT75.KT864.Q7.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 2H pass
+pass pass
+
+[Event "WJ Deal nt 59"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK.KJ7.J862.AT42 862.K86.AQ4.K753 KT864.KT75.Q7.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 2S pass
+pass pass
+
+[Event "WJ Deal nt 60"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK.KJ7.J862.AT42 862.K86.AQ4.K753 KT.KT75.Q7864.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 2NT pass
+pass pass
+
+[Event "WJ Deal nt 61"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK.KJ7.J862.KT42 862.K86.AQ4.K753 KJ.KT75.Q7864.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 3D pass
+5D pass pass pass
+
+[Event "WJ Deal nt 62"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK6.KJ7.J82.KT42 862.K86.AQ4.K753 KJ.KT75.Q7864.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 3D pass
+3NT pass pass pass
+
+[Event "WJ Deal nt 63"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AK6.KJ7.J82.KT42 862.K86.AQ4.K753 KJ.KT75.76.Q7864 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 3C pass
+5C pass pass pass
+
+
+
+
+
+
+
+
+
 
