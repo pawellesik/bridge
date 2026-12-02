@@ -25,12 +25,11 @@ public class BlackwoodWJ2025 extends Bidder {
         boolean hasRealFit = hasRealAgreedFit(ps, suit);
 
         if (suit != null) {
-            bids.add(properties(Bid._4NT, BlackwoodWJ2025::respondKeyCards, true, "Blackwood"));
-
             if (hasRealFit) {
                 if (trump != null) {
                     // Gdy Mamy faktyczny fit od początku (8+ kart w parze): punkty pary doliczają krótkości i ustawiamy atut
                     bids.add(shows(Bid._4NT, setTrumpColor(suit), fit(suit), pairPoints(suit, PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 1")));
+
                 } else {
                     // Gdy Mamy faktyczny fit teraz ustawiany musi być przeskok (8+ kart w parze): punkty pary doliczają krótkości i ustawiamy atut
                     bids.add(shows(Bid._4NT, setTrumpColor(suit), fit(suit), pairPoints(suit, PAIR_32_40.getMin(), PAIR_32_40.getMax()), IS_ANY_JUMP, ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 2")));
@@ -43,6 +42,8 @@ public class BlackwoodWJ2025 extends Bidder {
             bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Hearts, false), partner(isLastBid(Bid._3H)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 4")));
             bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Spades, false), partner(isLastBid(Bid._3S)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 5")));
             bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Clubs, false), partner(isLastBid(Bid._4C)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 6")));
+
+            bids.add(properties(Bid._4NT, BlackwoodWJ2025::respondKeyCards, true, "Blackwood"));
         }
         return bids;
     }

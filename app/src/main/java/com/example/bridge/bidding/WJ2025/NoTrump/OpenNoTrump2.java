@@ -152,7 +152,7 @@ public class OpenNoTrump2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._2NT, shape(Suit.Hearts, 3, 4), OPEN_17_17, setTrumpColor(Suit.Hearts), BALANCED, ruleShow(1), id("OpenNoTrump2.oneNT_2H _2NT")),
-                shows(Bid._2H, OPEN_15_16, setTrumpColor(Suit.Spades), ruleShow(1), id("OpenNoTrump2.oneNT_2D _2H")),
+                shows(Bid._2H, OPEN_15_16, setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenNoTrump2.oneNT_2D _2H")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrump2::oneNT_2D_2NT, true),
                 properties(new Call[]{Bid._2H}, RespondNoTrump2::oneNT_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
