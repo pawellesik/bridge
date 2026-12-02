@@ -1,8 +1,9 @@
 [Event "WJ Deal nt 2"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ3.AJ32.T987.J QT9.T9854.63.T96 AQ3.3.AKJT94.832 J765.KJ62.5.AJ54"]
+[Deal "N:AKT4.KJ2.AQ6.T82 862.K86.AQ4.K753 AK.AKT87.QJ3.654 753.5.J742.J9862"]
 [Auction "N"]
 1NT Pass 2D Pass
-2H pass 4NT pass
-5D pass
+2NT pass 4NT pass
+5D pass 6H pass
+pass pass

@@ -1,6 +1,7 @@
 package com.example.bridge.bidding.Constraints;
 
 import com.example.bridge.bidding.Tools.Call;
+import com.example.bridge.bidding.Tools.HandSummary;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.StaticConstraint;
 import com.example.bridge.bidding.Tools.Strain;
@@ -31,12 +32,31 @@ public class AgreedStrain extends StaticConstraint {
             }
         }
         
+        Suit trumpSuit = ps.getPairState().getTrumpSuit();
+        if (trumpSuit != null) {
+            Strain agreed = trumpSuit.toStrain();
+            for (Strain s : sList) {
+                if (s == agreed) return true;
+            }
+            return false;
+        }
+
         Suit lastShown = ps.getPairState().getLastShownSuit();
-        if (lastShown == null) return false;
-        
-        Strain agreedStrain = lastShown.toStrain();
-        for (Strain s : sList) {
-            if (s == agreedStrain) return true;
+        if (lastShown != null) {
+            HandSummary hs1 = ps.getPrivateHandSummary() != null ? ps.getPrivateHandSummary() : ps.getPublicHandSummary();
+            HandSummary hs2 = ps.getPartner() != null ? ps.getPartner().getPublicHandSummary() : null;
+            if (hs1 != null && hs2 != null) {
+                HandSummary.SuitSummary ss1 = hs1.getSuits().get(lastShown);
+                HandSummary.SuitSummary ss2 = hs2.getSuits().get(lastShown);
+                if (ss1 != null && ss2 != null && ss1.getShape() != null && ss2.getShape() != null) {
+                    if (ss1.getShape().getMax() + ss2.getShape().getMin() >= 8) {
+                        Strain agreed = lastShown.toStrain();
+                        for (Strain s : sList) {
+                            if (s == agreed) return true;
+                        }
+                    }
+                }
+            }
         }
         return false;
     }

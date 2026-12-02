@@ -28,7 +28,7 @@ public class BlackwoodWJ2025 extends Bidder {
             if (hasRealFit) {
                 if (trump != null) {
                     // Gdy Mamy faktyczny fit od początku (8+ kart w parze): punkty pary doliczają krótkości i ustawiamy atut
-                    bids.add(shows(Bid._4NT, setTrumpColor(suit), fit(suit), pairPoints(suit, PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 1")));
+                    bids.add(shows(Bid._4NT, setTrumpColor(suit), pairPoints(suit, PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 1"))); //usunałem fit(8)
 
                 } else {
                     // Gdy Mamy faktyczny fit teraz ustawiany musi być przeskok (8+ kart w parze): punkty pary doliczają krótkości i ustawiamy atut

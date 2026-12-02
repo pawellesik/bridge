@@ -46,6 +46,8 @@ public class PairPoints {
 
     public Suit getSuit(PositionState ps, Call call) {
         if (useAgreedStrain) {
+            Suit trump = ps.getPairState().getTrumpSuit();
+            if (trump != null) return trump;
             return ps.getPairState().getLastShownSuit();
         }
         return Constraint.getSuit(this.suit, call);
