@@ -73,7 +73,7 @@ public class OpenNoTrump3 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4H, shape(Suit.Hearts, 3, 4), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3S _4H")),
-                shows(Bid._4S, shape(Suit.Spades, 4, 4), setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3S _4S")),
+                shows(Bid._4S, shape(Suit.Spades, 4, 4), setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3S _4S")),//nigdy się nie wydarzy
                 shows(Bid._3NT, shape(Suit.Hearts, 2, 2), shape(Suit.Spades, 2, 3), ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3S _3NT")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );

@@ -468,4 +468,13 @@ pass pass
 3NT pass 4H pass
 pass pass
 
+[Event "WJ Deal nt 53"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KJ6.AKT.Q82.AT42 862.K86.AQ4.K753 KT86.KT754.KQ.76 753.5.J742.J9862"]
+[Auction "N"]
+1NT Pass 2C Pass
+2D pass 3S pass
+4H pass pass pass
+
 
