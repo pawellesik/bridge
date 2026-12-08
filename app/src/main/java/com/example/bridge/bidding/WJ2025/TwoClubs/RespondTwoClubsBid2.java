@@ -109,4 +109,6 @@ public class RespondTwoClubsBid2 extends WJ2025 {
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
+
+
 }
