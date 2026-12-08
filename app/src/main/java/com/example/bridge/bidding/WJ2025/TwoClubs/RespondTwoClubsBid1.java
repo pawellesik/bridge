@@ -17,7 +17,7 @@ public class RespondTwoClubsBid1 extends WJ2025 {
     public static final HandConstraint RESPOND_8_16 = highCardPoints(8, 16);
     public static final HandConstraint RESPOND_8_13 = highCardPoints(8, 13);
     public static final HandConstraint RESPOND_0_7 = highCardPoints(0, 7);
-    public static final HandConstraint RESPOND_17_33 = highCardPoints(17, 33);
+    public static final HandConstraint RESPOND_17_34 = highCardPoints(17, 34);
 
     public static PositionCalls twoClubs(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -29,7 +29,7 @@ public class RespondTwoClubsBid1 extends WJ2025 {
                 shows(Bid._3D, shape(Suit.Spades, 4, 13), RESPOND_14_16, setTrumpColor(Suit.Spades), note("invit with 4 spades"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3S")),
                 shows(Bid._3C, shape(Suit.Hearts, 4, 13), RESPOND_14_16, setTrumpColor(Suit.Hearts), note("invit with 4 hearts"),  ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3H")),
 
-                shows(Bid._2NT, RESPOND_17_33, note("forcing"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2NT")),
+                shows(Bid._2NT, RESPOND_17_34, note("forcing"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2NT")),
 
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), RESPOND_0_7, setTrumpColor(Suit.Hearts), note("to game"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2H")),
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), RESPOND_0_7, setTrumpColor(Suit.Spades), note("to game"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2S")),

@@ -92,7 +92,7 @@ public class OpenWJ2025 extends WJ2025 {
         bids.add(partnerBids(Bid._1D, RespondDiamondBid1::oneDiamond));
         bids.add(partnerBids(Bid._1H, RespondHeartBid1::oneHeart));
         bids.add(partnerBids(Bid._1S, RespondSpadeBid1::oneSpade));
-        bids.add(partnerBids(Bid._1S, RespondTwoClubsBid1::twoClubs));
+        bids.add(partnerBids(Bid._2C, RespondTwoClubsBid1::twoClubs));
         return bids;
     }
 
