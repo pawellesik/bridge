@@ -12,15 +12,16 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoClubsBid2 extends WJ2025 {
 
-    public static final HandConstraint RESPOND_14_16 = highCardPoints(14, 16);
-    public static final HandConstraint RESPOND_17_17 = highCardPoints(17, 17);
+    public static final HandConstraint RESPOND_14_15 = highCardPoints(14, 15);
+    public static final HandConstraint RESPOND_16_16 = highCardPoints(16, 16);
 
     public static PositionCalls twoClubs_3D_3H(PositionState ps) {
+
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3S, RESPOND_14_16, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_3H _3S")),
-                shows(Bid._4S, RESPOND_17_17, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_3H _4S")),
+                shows(Bid._3S, RESPOND_14_15, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_3H _3S")),
+                shows(Bid._4S, RESPOND_16_16, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_3H _4S")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
@@ -45,8 +46,8 @@ public class RespondTwoClubsBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3H, RESPOND_14_16, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_3D _3H")),
-                shows(Bid._4H, RESPOND_17_17, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_3D _4H")),
+                shows(Bid._3H, RESPOND_14_15, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_3D _3H")),
+                shows(Bid._4H, RESPOND_16_16, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_3D _4H")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
