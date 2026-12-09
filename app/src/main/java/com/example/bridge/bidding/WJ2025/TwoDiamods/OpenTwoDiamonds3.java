@@ -21,6 +21,9 @@ public class OpenTwoDiamonds3 extends WJ2025 {
                 shows(Bid._4D, shape(Suit.Hearts, 6, 13), shape(Suit.Diamonds, 0, 1), ruleShow(1), id("OpenTwoDiamonds3.twoDiamonds_2NT_3C_3D _4D")),
                 shows(Bid._3S, shape(Suit.Hearts, 6, 13), shape(Suit.Diamonds, 2, 13), shape(Suit.Clubs, 2, 13), shape(Suit.Spades, 2, 13), ruleShow(1), id("OpenTwoDiamonds3.twoDiamonds_2NT_3C_3D _3S")),
 
+                properties(new Call[]{Bid._3H}, RespondTwoDiamondsBid3::twoDiamonds_2NT_3C_3D_3H, true),
+                properties(new Call[]{Bid._3NT, Bid._4C, Bid._4D}, RespondTwoDiamondsBid3::twoDiamonds_2NT_3C_3D_3NT4C4D, true),
+                properties(new Call[]{Bid._3S}, RespondTwoDiamondsBid3::twoDiamonds_2NT_3C_3D_3S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

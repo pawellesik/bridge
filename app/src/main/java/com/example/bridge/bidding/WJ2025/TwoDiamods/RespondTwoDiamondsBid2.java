@@ -55,10 +55,10 @@ public class RespondTwoDiamondsBid2 extends WJ2025 {
     public static PositionCalls twoDiamonds_2NT_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _4D")),
-                shows(Bid._4C, shape(Suit.Clubs, 5, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _4C")),
-                shows(Bid._3H, shape(Suit.Hearts, 5, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3H")),
-                shows(Bid._3S, shape(Suit.Spades, 5, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3S")),
+                shows(Bid._3S, shape(Suit.Spades, 6, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 6, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3H")),
+                shows(Bid._4D, shape(Suit.Diamonds, 7, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _4D")),
+                shows(Bid._4C, shape(Suit.Clubs, 7, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _4C")),
 
                 shows(Bid._3D, note("show you color"), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3D")),
 
