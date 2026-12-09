@@ -25,7 +25,44 @@ public class RespondTwoDiamondsBid2 extends WJ2025 {
     public static PositionCalls twoDiamonds_4C_4H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4S, ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_4C_4D _4S")),
+                shows(Bid._4S, ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_4C_4H _4S")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoDiamonds_3C_3D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._3H, ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoDiamonds_3C_3H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._3S, ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3S")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoDiamonds_2NT_3C(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._4D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _4D")),
+                shows(Bid._4C, shape(Suit.Clubs, 5, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _4C")),
+                shows(Bid._3H, shape(Suit.Hearts, 5, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3H")),
+                shows(Bid._3S, shape(Suit.Spades, 5, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3S")),
+
+                shows(Bid._3D, note("show you color"), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3D")),
+
+                properties(new Call[]{Bid._3D}, OpenTwoDiamonds3::twoDiamonds_2NT_3C_3D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
