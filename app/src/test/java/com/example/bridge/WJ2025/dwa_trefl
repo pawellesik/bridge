@@ -103,3 +103,21 @@ pass pass
 2C Pass 2NT Pass
 4D pass 4NT pass
 5H pass pass pass
+
+[Event "WJ Deal 2C 13"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:Q872.AKT62.T54.J 862.K86.AQ4.K753 KJ.KT75.AQ.AJ864 753.5.J742.J9862"]
+[Auction "N"]
+2C Pass 2NT Pass
+4C pass 4NT pass
+5H pass pass pass
+
+[Event "WJ Deal 2C 14"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:Q872.AKT62.T54.J 862.K86.AQ4.K753 KT75.KJ.AQ.AJ864 753.5.J742.J9862"]
+[Auction "N"]
+2C Pass 2NT Pass
+4C pass 5C pass
+5S pass pass pass
