@@ -87,8 +87,8 @@ public class RespondTwoClubsBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._4NT, setTrumpColor(Suit.Hearts), betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5,13), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_4C4D _4NT")),
-                shows(Bid._5C, setTrumpColor(Suit.Spades), betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5,13), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_4C4D _5C")),
+                shows(Bid._4NT, setTrumpColor(Suit.Hearts), betterThan(Suit.Hearts, Suit.Spades), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_4C4D _4NT")),
+                shows(Bid._5C, setTrumpColor(Suit.Spades), betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_4C4D _5C")),
                 properties(new Call[]{Bid._4NT}, OpenTwoClubs3::twoClubs_2NT_4C4D_4NT, true),
                 properties(new Call[]{Bid._5C}, OpenTwoClubs3::twoClubs_2NT_4C4D_5C, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
