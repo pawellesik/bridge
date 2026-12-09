@@ -68,8 +68,8 @@ public class OpenTwoClubs2 extends WJ2025 {
     public static PositionCalls twoClubs_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._2S, betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("OpenTwoClubs2.twoClubs_2D _2S")),
-                shows(Bid._2H, betterThan(Suit.Hearts, Suit.Spades), ruleShow(1), id("OpenTwoClubs2.twoClubs_2D _2H")),
+                shows(Bid._2S, betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5, 13), ruleShow(1), id("OpenTwoClubs2.twoClubs_2D _2S")),
+                shows(Bid._2H, betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5, 13), ruleShow(1), id("OpenTwoClubs2.twoClubs_2D _2H")),
                 //properties(new Call[]{Bid._2S}, RespondTwoClubsBid2::twoClubs_2D_2S, false), nie trzeba to juz comBids robi
                 // properties(new Call[]{Bid._2H}, RespondTwoClubsBid2::twoClubs_2D_2H, false), nie trzeba to juz comBids robi
 

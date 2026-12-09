@@ -49,7 +49,6 @@ public class OpenWJ2025 extends WJ2025 {
 
         bids.add(shows(Bid._2H, shape(5, 13), shape(Suit.Clubs, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
         bids.add(shows(Bid._2H, shape(5, 13), shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
-        bids.add(shows(Bid._2H, shape(5, 13), shape(Suit.Spades, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
 
         bids.add(shows(Bid._2D, shape(Suit.Spades, 6, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
         bids.add(shows(Bid._2D, shape(Suit.Hearts, 6, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
