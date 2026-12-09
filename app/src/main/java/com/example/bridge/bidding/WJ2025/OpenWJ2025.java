@@ -12,6 +12,7 @@ import com.example.bridge.bidding.WJ2025.Heart.RespondHeartBid1;
 import com.example.bridge.bidding.WJ2025.NoTrump.RespondNoTrump1;
 import com.example.bridge.bidding.WJ2025.Spade.RespondSpadeBid1;
 import com.example.bridge.bidding.WJ2025.TwoClubs.RespondTwoClubsBid1;
+import com.example.bridge.bidding.WJ2025.TwoDiamods.RespondTwoDiamondsBid1;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -92,6 +93,11 @@ public class OpenWJ2025 extends WJ2025 {
         bids.add(partnerBids(Bid._1H, RespondHeartBid1::oneHeart));
         bids.add(partnerBids(Bid._1S, RespondSpadeBid1::oneSpade));
         bids.add(partnerBids(Bid._2C, RespondTwoClubsBid1::twoClubs));
+        bids.add(partnerBids(Bid._2D, RespondTwoDiamondsBid1::twoDiamonds));
+        //2H
+        //2S
+        //2NT
+        //1C
         return bids;
     }
 
