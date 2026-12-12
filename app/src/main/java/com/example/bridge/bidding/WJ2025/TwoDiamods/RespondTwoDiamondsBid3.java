@@ -15,7 +15,8 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
     public static PositionCalls twoDiamonds_2NT_3C_3D_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                          shows(Bid._3S, id("RespondTwoDiamondsBid3.twoDiamonds_2NT_3C_3D_3H _3S")),
+                shows(Bid._3S, id("RespondTwoDiamondsBid3.twoDiamonds_2NT_3C_3D_3H _3S")),
+                properties(new Call[]{Bid._3S}, OpenTwoDiamonds4::twoDiamonds_2NT_3C_3D_3H_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

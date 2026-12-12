@@ -18,8 +18,8 @@ public class OpenTwoDiamonds2 extends WJ2025 {
     public static PositionCalls twoDiamonds_4D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4H, shape(Suit.Hearts, 6, 13), ruleShow(1), id("OpenTwoDiamonds2.twoDiamonds_4D _4H")),
-                shows(Bid._4S, shape(Suit.Spades, 6, 13), ruleShow(1), id("OpenTwoDiamonds2.twoDiamonds_4D _4S")),
+                shows(Bid._4H, shape(Suit.Hearts, 6, 13), setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenTwoDiamonds2.twoDiamonds_4D _4H")),
+                shows(Bid._4S, shape(Suit.Spades, 6, 13), setTrumpColor(Suit.Spades), ruleShow(1), id("OpenTwoDiamonds2.twoDiamonds_4D _4S")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -51,6 +51,7 @@ public class OpenTwoDiamonds2 extends WJ2025 {
     public static PositionCalls twoDiamonds_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._3S, shape(Suit.Spades, 6, 13), id("OpenTwoDiamonds2.twoDiamonds_3H _3S")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -60,6 +61,11 @@ public class OpenTwoDiamonds2 extends WJ2025 {
     public static PositionCalls twoDiamonds_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._4S, shape(Suit.Spades, 6, 13), OPEN_9_11, id("OpenTwoDiamonds2.twoDiamonds_3D _4S")),
+                shows(Bid._4H, shape(Suit.Hearts, 6, 13), OPEN_9_11, id("OpenTwoDiamonds2.twoDiamonds_3D _4H")),
+                shows(Bid._3S, shape(Suit.Spades, 6, 13), OPEN_6_8, id("OpenTwoDiamonds2.twoDiamonds_3D _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 6, 13), OPEN_6_8, id("OpenTwoDiamonds2.twoDiamonds_3D _3H")),
+
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
