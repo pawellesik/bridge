@@ -1,5 +1,6 @@
 package com.example.bridge.bidding.Conventions;
 
+import com.example.bridge.bidding.Constraints.Shape;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Bidder;
 import com.example.bridge.bidding.Tools.Call;
@@ -39,9 +40,9 @@ public class BlackwoodWJ2025 extends Bidder {
                 bids.add(shows(Bid._4NT, pairHighCardPoints(PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 3"))); //dodałem set trump ale nie jstem pewny
             }
 
-            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Hearts, false), partner(isLastBid(Bid._3H)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 4")));
-            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Spades, false), partner(isLastBid(Bid._3S)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 5")));
-            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Clubs, false), partner(isLastBid(Bid._4C)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 6")));
+            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Hearts, false), partner(new Shape.HasMinShape(Suit.Hearts, 6)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 4")));
+            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Spades, false), partner(new Shape.HasMinShape(Suit.Spades, 6)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 5")));
+            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Clubs, false), partner(new Shape.HasMinShape(Suit.Clubs, 6)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 6")));
 
             bids.add(properties(Bid._4NT, BlackwoodWJ2025::respondKeyCards, true, "Blackwood"));
         }
