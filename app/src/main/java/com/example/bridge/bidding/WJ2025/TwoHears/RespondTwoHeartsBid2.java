@@ -18,7 +18,7 @@ public class RespondTwoHeartsBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4C, shape(Suit.Spades, 3, 13), setTrumpColor(Suit.Spades), RESPOND_17_34, note("strong heart agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4C")),
+                shows(Bid._4C, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), RESPOND_17_34, note("strong heart agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4C")),
                 shows(Bid._4D, shape(Suit.Diamonds, 3, 13), setTrumpColor(Suit.Diamonds), RESPOND_17_34, note("strong clubs agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4D")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );

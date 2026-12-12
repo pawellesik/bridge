@@ -68,10 +68,10 @@ public class CompeteWJ2025 extends WJ2025 {
         bids.add(shows(Bid._4S, shape(2, 3), shape(Suit.Hearts, 0, 2), partner(isLastBid(Bid._4H)), partner(new Shape.HasMinShape(Suit.Spades, 5)), betterThan(Suit.Spades, Suit.Hearts), id("CompeteWJ2025.compBids betterThan _4S")));
         bids.add(shows(Bid._4S, shape(3, 4), shape(Suit.Hearts, 0, 3), partner(isLastBid(Bid._4H)), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Spades, Suit.Hearts), id("CompeteWJ2025.compBids betterThan _4S")));
 
-        bids.add(shows(Bid._4S, partner(isLastBid(Bid._4D)), shape(2, 3), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Spades, Suit.Diamonds), id("CompeteWJ2025.compBids betterThan(Suit.Diamonds) _4S")));
-        bids.add(shows(Bid._4S, partner(isLastBid(Bid._4C)), shape(2, 3), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Spades, Suit.Clubs), id("CompeteWJ2025.compBids betterThan(Suit.Clubs) _4S")));
-        bids.add(shows(Bid._4H, partner(isLastBid(Bid._4D)), shape(2, 3), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Hearts, Suit.Diamonds), id("CompeteWJ2025.compBids betterThan(Suit.Diamonds) _4H")));
-        bids.add(shows(Bid._4H, partner(isLastBid(Bid._4C)), shape(2, 3), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Hearts, Suit.Clubs), id("CompeteWJ2025.compBids  betterThan(Suit.Clubs) _4H")));
+        bids.add(shows(Bid._4S, partner(isLastBid(Bid._4D)), shape(Suit.Diamonds, 2, 3), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Spades, Suit.Diamonds), id("CompeteWJ2025.compBids betterThan(Suit.Diamonds) _4S")));
+        bids.add(shows(Bid._4S, partner(isLastBid(Bid._4C)), shape(Suit.Clubs,2, 3), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Spades, Suit.Clubs), id("CompeteWJ2025.compBids betterThan(Suit.Clubs) _4S")));
+        bids.add(shows(Bid._4H, partner(isLastBid(Bid._4D)), shape(Suit.Diamonds,2, 3), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Hearts, Suit.Diamonds), id("CompeteWJ2025.compBids betterThan(Suit.Diamonds) _4H")));
+        bids.add(shows(Bid._4H, partner(isLastBid(Bid._4C)), shape(Suit.Clubs,2, 3), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Hearts, Suit.Clubs), id("CompeteWJ2025.compBids  betterThan(Suit.Clubs) _4H")));
 
         bids.add(shows(Bid._5D, fit(8), partner(isLastBid(Bid._4D)), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Diamonds, Suit.Spades), id("CompeteWJ2025.compBids _5D")));
         bids.add(shows(Bid._5D, fit(8), partner(isLastBid(Bid._4D)), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Diamonds, Suit.Hearts), id("CompeteWJ2025.compBids _5D")));
