@@ -149,6 +149,22 @@ public abstract class Bidder {
         return new Shape.ShowsShape(suit, min, max);
     }
 
+    public static HandConstraint hasMinShape(Suit suit, int min) {
+        return new Shape.HasMinShape(suit, min);
+    }
+
+    public static HandConstraint hasMinShape(int min) {
+        return new Shape.HasMinShape(min);
+    }
+
+    public static HandConstraint hasMaxShape(Suit suit, int max) {
+        return new Shape.HasMaxShape(suit, max);
+    }
+
+    public static HandConstraint hasMaxShape(int max) {
+        return new Shape.HasMaxShape(max);
+    }
+
     // =================================================================================
     // --- SEKCJA 2: WSZYSTKIE POZOSTAŁE METODY (KOMPATYBILNOŚĆ) ---
     // =================================================================================

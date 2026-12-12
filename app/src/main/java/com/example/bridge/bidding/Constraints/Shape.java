@@ -137,11 +137,41 @@ public class Shape {
             this.min = min;
         }
 
+        public HasMinShape(int min) {
+            this(null, min);
+        }
+
         @Override
         public boolean conforms(Call call, PositionState ps, HandSummary hs) {
             Suit s = getSuit(this.suit, call);
             if (s != null) {
                 return hs.getSuits().get(s).getShape().getMin() >= min;
+            }
+            return false;
+        }
+    }
+
+    /**
+     * Uproszczona wersja sprawdzająca maksymalną liczbę kart w kolorze.
+     */
+    public static class HasMaxShape extends HandConstraint {
+        protected final Suit suit;
+        protected final int max;
+
+        public HasMaxShape(Suit suit, int max) {
+            this.suit = suit;
+            this.max = max;
+        }
+
+        public HasMaxShape(int max) {
+            this(null, max);
+        }
+
+        @Override
+        public boolean conforms(Call call, PositionState ps, HandSummary hs) {
+            Suit s = getSuit(this.suit, call);
+            if (s != null) {
+                return hs.getSuits().get(s).getShape().getMax() <= max;
             }
             return false;
         }
