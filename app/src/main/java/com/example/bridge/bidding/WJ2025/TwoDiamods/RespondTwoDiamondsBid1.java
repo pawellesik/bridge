@@ -18,7 +18,7 @@ public class RespondTwoDiamondsBid1 extends WJ2025 {
     public static final HandConstraint RESPOND_14_16 = highCardPoints(14, 16);
     public static final HandConstraint RESPOND_10_13 = highCardPoints(10, 13);
     public static final HandConstraint RESPOND_0_7 = highCardPoints(0, 7);
-    public static final HandConstraint RESPOND_0_13 = highCardPoints(0, 13);
+    public static final HandConstraint RESPOND_0_9 = highCardPoints(0, 9);
     public static final HandConstraint RESPOND_17_34 = highCardPoints(17, 34);
     public static final HandConstraint RESPOND_10_34 = highCardPoints(10, 34);
 
@@ -34,8 +34,8 @@ public class RespondTwoDiamondsBid1 extends WJ2025 {
 
                 shows(Bid._2NT, RESPOND_14_16, note("forsing bid"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2NT")),
 
-                shows(Bid._2S,  RESPOND_0_13, betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2S")),
-                shows(Bid._2H,  RESPOND_0_13, betterThan(Suit.Hearts, Suit.Spades), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2H")),
+                shows(Bid._2S, RESPOND_0_9, betterThan(Suit.Spades, Suit.Hearts), note("pass with spades"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2S")),
+                shows(Bid._2H, RESPOND_0_9, betterThan(Suit.Hearts, Suit.Spades), note("pass with hearts"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2H")),
 
                 shows(Bid._3C, RESPOND_10_34, note("show your suit with a transfer"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _3C")),
 
