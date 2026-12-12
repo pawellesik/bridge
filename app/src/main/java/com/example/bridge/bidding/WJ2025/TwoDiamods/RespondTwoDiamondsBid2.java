@@ -35,8 +35,9 @@ public class RespondTwoDiamondsBid2 extends WJ2025 {
     public static PositionCalls twoDiamonds_3C_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                //shows(Bid._3H, shape(Suit.Hearts, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")), lepiej dziala CompeteWJ2025
-                //shows(Bid._3NT, shape(Suit.Hearts, 0, 1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3NT")), lepiej dziala CompeteWJ2025
+                shows(Bid._3H, shape(Suit.Hearts, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")),
+                shows(Bid._3H, shape(Suit.Hearts, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")),
+                shows(Bid._3NT, shape(Suit.Hearts, 0, 1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3NT")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -46,8 +47,8 @@ public class RespondTwoDiamondsBid2 extends WJ2025 {
     public static PositionCalls twoDiamonds_3C_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                //shows(Bid._3S, shape(Suit.Spades, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3S")), lepiej dziala CompeteWJ2025
-               // shows(Bid._3NT, shape(Suit.Spades, 0, 1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3NT")), lepiej dziala CompeteWJ2025
+                shows(Bid._3S, shape(Suit.Spades, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3S")),
+                shows(Bid._3NT, shape(Suit.Spades, 0, 1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3NT")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -73,7 +74,23 @@ public class RespondTwoDiamondsBid2 extends WJ2025 {
     public static PositionCalls twoDiamonds_2NT_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                //shows(Bid._3H, id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3H")),
+                shows(Bid._3H, shape(Suit.Hearts, 2,13), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3H")),
+                shows(Bid._3S, shape(Suit.Spades, 5,13), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3S")),
+                shows(Call.PASS, shape(Suit.Diamonds, 5,13), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3D")),
+                shows(Bid._3NT, id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3NT")),
+
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoDiamonds_2NT_3H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._3S, shape(Suit.Spades, 2,13), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3S")),
+                shows(Bid._3NT, id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3NT")),
+
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
