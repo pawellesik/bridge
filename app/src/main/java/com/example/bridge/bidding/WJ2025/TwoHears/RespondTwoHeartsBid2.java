@@ -39,14 +39,6 @@ public class RespondTwoHeartsBid2 extends WJ2025 {
         return choices;
     }
 
-    public static PositionCalls twoHearts_3C_3D(PositionState ps) {
-        PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(
-                 partnerBids(RecursionWJ2025::recursionFindFitGame)
-        );
-        choices.addRules(CompeteWJ2025.compBids(ps));
-        return choices;
-    }
 
     public static PositionCalls twoHearts_2NT_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);

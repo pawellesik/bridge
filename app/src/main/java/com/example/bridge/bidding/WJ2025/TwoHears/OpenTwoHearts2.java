@@ -50,7 +50,6 @@ public class OpenTwoHearts2 extends WJ2025 {
         choices.addRules(
                 shows(Call.PASS, shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoDiamonds2.twoHearts_3C _pass")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoDiamonds2.twoHearts_3D _pass")),
-                //properties(new Call[]{Bid._3D}, RespondTwoHeartsBid2::twoHearts_3C_3D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
