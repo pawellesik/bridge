@@ -44,9 +44,9 @@ public class RespondTwoHeartsBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._4D, fit(8), shape(Suit.Hearts, 0, 2), RESPOND_17_34, setTrumpColor(Suit.Clubs), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _4D")),
-                shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), RESPOND_17_34, ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _3H")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), RESPOND_17_34, ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _3S")),
+                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;

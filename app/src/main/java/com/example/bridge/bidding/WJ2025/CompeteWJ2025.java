@@ -33,6 +33,8 @@ public class CompeteWJ2025 extends WJ2025 {
         bids.add(shows(Bid._4H, pairPoints(PAIR_GAME), FIT_8_PLUS, setTrumpColor(Suit.Hearts), id("CompeteWJ2025.compBids FIT_8_PLUS pairPoints PAIR_GAME _4H")));
         bids.add(shows(Bid._4S, pairPoints(PAIR_GAME), FIT_8_PLUS, setTrumpColor(Suit.Spades), id("CompeteWJ2025.compBids FIT_8_PLUS pairPoints PAIR_GAME _4S")));
 
+        bids.add(shows(Bid._4S, FIT_8_PLUS, setTrumpColor(Suit.Spades), id("CompeteWJ2025.compBids FIT_8_PLUS pairPoints PAIR_GAME _4S")));
+
         bids.add(shows(Bid._4S, pairPoints(PAIR_GAME), agreedStrain(Spades), id("CompeteWJ2025.compBids agreedStrain(Spades) PAIR_GAME _4S")));
         bids.add(shows(Bid._4H, pairPoints(PAIR_GAME), agreedStrain(Hearts), id("CompeteWJ2025.compBids agreedStrain(Spades) PAIR_GAME _4H")));
 
