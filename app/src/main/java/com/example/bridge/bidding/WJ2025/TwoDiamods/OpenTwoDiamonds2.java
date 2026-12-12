@@ -100,4 +100,15 @@ public class OpenTwoDiamonds2 extends WJ2025 {
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
+
+    public static PositionCalls twoDiamonds_2S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Call.PASS, shape(Suit.Spades,6,13), id("OpenTwoDiamonds2.twoDiamonds_2S _pass")),
+                shows(Bid._3H, shape(Suit.Hearts,6,13), id("OpenTwoDiamonds2.twoDiamonds_2S _3H")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
 }

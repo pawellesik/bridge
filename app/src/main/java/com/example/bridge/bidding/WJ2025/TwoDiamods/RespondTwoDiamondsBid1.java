@@ -46,6 +46,7 @@ public class RespondTwoDiamondsBid1 extends WJ2025 {
                 properties(new Call[]{Bid._3D}, OpenTwoDiamonds2::twoDiamonds_3D, true),
                 properties(new Call[]{Bid._3C}, OpenTwoDiamonds2::twoDiamonds_3C, true),
                 properties(new Call[]{Bid._2NT}, OpenTwoDiamonds2::twoDiamonds_2NT, true),
+                properties(new Call[]{Bid._2S}, OpenTwoDiamonds2::twoDiamonds_2S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
