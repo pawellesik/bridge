@@ -131,23 +131,31 @@ public class BlackwoodWJ2025 extends Bidder {
         PositionCalls choices = new PositionCalls(ps);
         Suit suit = getAgreedSuit(ps);
         if (suit != null) {
+            Suit fitSuit = findAnyFitSuit(ps);
+
             choices.addRules(
                     properties(Bid._5NT, BlackwoodWJ2025::respondKings, true),
 
                     shows(Bid._5NT, pairKeyCards(suit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
-                    shows(Bid._5NT, pairKeyCards(suit, true, 5), pairPoints(PAIR_32_40), fit(9, suit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
-
-                    shows(new Bid(6, suit), fit(suit), setTrumpColor(suit), pairPoints(PAIR_32_40), pairKeyCards(suit, null, 4, 5, 6)),
-                    shows(Bid._6NT, not(fit(suit)), pairPoints(PAIR_32_40), pairKeyCards(suit, null, 4, 5, 6)),
-
-                    shows(new Bid(5, suit), fit(suit), setTrumpColor(suit), pairKeyCards(suit, null, 0, 1, 2, 3)),
-                    shows(Bid._5NT, not(fit(suit)), pairKeyCards(suit, null, 0, 1, 2, 3)),
-
-                    shows(new Bid(6, suit), fit(suit), setTrumpColor(suit), IS_NON_JUMP, pairKeyCards(suit, null, 0, 1, 2, 3)),
-                    shows(Bid._6NT, not(fit(suit)), IS_NON_JUMP, pairKeyCards(suit, null, 0, 1, 2, 3)),
-
-                    shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(suit, null, 0, 1, 2, 3))
+                    shows(Bid._5NT, pairKeyCards(suit, true, 5), pairPoints(PAIR_32_40), fit(9, suit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings"))
             );
+
+            if (fitSuit != null) {
+                choices.addRules(
+                        shows(new Bid(6, fitSuit), setTrumpColor(fitSuit), pairPoints(PAIR_32_40), pairKeyCards(suit, null, 4, 5, 6)),
+                        shows(new Bid(5, fitSuit), setTrumpColor(fitSuit), pairKeyCards(suit, null, 0, 1, 2, 3)),
+                        shows(new Bid(6, fitSuit), setTrumpColor(fitSuit), IS_NON_JUMP, pairKeyCards(suit, null, 0, 1, 2, 3)),
+                        shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(suit, null, 0, 1, 2, 3))
+                );
+            } else {
+                choices.addRules(
+                        shows(Bid._6NT, pairPoints(PAIR_32_40), pairKeyCards(suit, null, 4, 5, 6)),
+                        shows(Bid._5NT, pairKeyCards(suit, null, 0, 1, 2, 3)),
+                        shows(Bid._6NT, IS_NON_JUMP, pairKeyCards(suit, null, 0, 1, 2, 3)),
+                        shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(suit, null, 0, 1, 2, 3))
+                );
+            }
+
             return choices;
         }
         throw new RuntimeException("This should not happen");
@@ -169,17 +177,59 @@ public class BlackwoodWJ2025 extends Bidder {
         PositionCalls choices = new PositionCalls(ps);
         Suit suit = getAgreedSuit(ps);
         if (suit != null) {
-            choices.addRules(
-                    shows(new Bid(7, suit), fit(suit), pairKeyCards(suit, true, 5), pairKings(4)),
-                    shows(Bid._7NT, not(fit(suit)), pairKeyCards(suit, true, 5), pairKings(4)),
-                    shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN),
-                    shows(new Bid(6, suit), setTrumpColor(suit), fit(suit)),
-                    shows(Bid._6NT, not(fit(suit))),
-                    shows(new Bid(7, suit), setTrumpColor(suit), fit(suit)),
-                    shows(Bid._7NT, not(fit(suit)))
-            );
+            Suit fitSuit = findAnyFitSuit(ps);
+
+            if (fitSuit != null) {
+                choices.addRules(
+                        shows(new Bid(7, fitSuit), setTrumpColor(fitSuit), pairKeyCards(suit, true, 5), pairKings(4)),
+                        shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN),
+                        shows(new Bid(6, fitSuit), setTrumpColor(fitSuit)),
+                        shows(new Bid(7, fitSuit), setTrumpColor(fitSuit))
+                );
+            } else {
+                choices.addRules(
+                        shows(Bid._7NT, pairKeyCards(suit, true, 5), pairKings(4)),
+                        shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN),
+                        shows(Bid._6NT),
+                        shows(Bid._7NT)
+                );
+            }
             return choices;
         }
         throw new RuntimeException("This should not happen");
+    }
+
+    private static Suit findAnyFitSuit(PositionState ps) {
+        if (ps == null) return null;
+
+        Suit trump = ps.getPairState().getTrumpSuit();
+        if (trump != null) return trump;
+
+        HandSummary hs1 = ps.getPrivateHandSummary() != null ? ps.getPrivateHandSummary() : ps.getPublicHandSummary();
+        HandSummary hs2 = ps.getPartner() != null ? ps.getPartner().getPublicHandSummary() : null;
+
+        if (hs1 == null || hs2 == null) return null;
+
+        Suit bestSuit = null;
+        int maxFit = 7; // Szukamy fitu 8+ kart
+
+        Suit[] preferredOrder = new Suit[]{Suit.Spades, Suit.Hearts, Suit.Clubs, Suit.Diamonds};
+
+        for (Suit s : preferredOrder) {
+            HandSummary.SuitSummary ss1 = hs1.getSuits().get(s);
+            HandSummary.SuitSummary ss2 = hs2.getSuits().get(s);
+            if (ss1 != null && ss2 != null) {
+                Range shape1 = ss1.getShape();
+                Range shape2 = ss2.getShape();
+                if (shape1 != null && shape2 != null) {
+                    int total = shape1.getMin() + shape2.getMin();
+                    if (total > maxFit) {
+                        maxFit = total;
+                        bestSuit = s;
+                    }
+                }
+            }
+        }
+        return bestSuit;
     }
 }
