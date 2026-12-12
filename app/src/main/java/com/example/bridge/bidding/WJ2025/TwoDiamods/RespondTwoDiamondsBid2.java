@@ -70,5 +70,13 @@ public class RespondTwoDiamondsBid2 extends WJ2025 {
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
-
+    public static PositionCalls twoDiamonds_2NT_3D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._3H, id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3H")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
 }
