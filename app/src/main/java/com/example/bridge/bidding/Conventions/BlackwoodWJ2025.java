@@ -111,13 +111,13 @@ public class BlackwoodWJ2025 extends Bidder {
                     shows(Bid._5NT, pairKeyCards(suit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
                     shows(Bid._5NT, pairKeyCards(suit, true, 5), pairPoints(PAIR_32_40), fit(9, suit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
 
-                    shows(new Bid(6, suit), fit(suit), pairPoints(PAIR_32_40), pairKeyCards(suit, null, 4, 5, 6)),
+                    shows(new Bid(6, suit), fit(suit), setTrumpColor(suit), pairPoints(PAIR_32_40), pairKeyCards(suit, null, 4, 5, 6)),
                     shows(Bid._6NT, not(fit(suit)), pairPoints(PAIR_32_40), pairKeyCards(suit, null, 4, 5, 6)),
 
-                    shows(new Bid(5, suit), fit(suit), pairKeyCards(suit, null, 0, 1, 2, 3)),
+                    shows(new Bid(5, suit), fit(suit), setTrumpColor(suit), pairKeyCards(suit, null, 0, 1, 2, 3)),
                     shows(Bid._5NT, not(fit(suit)), pairKeyCards(suit, null, 0, 1, 2, 3)),
 
-                    shows(new Bid(6, suit), fit(suit), IS_NON_JUMP, pairKeyCards(suit, null, 0, 1, 2, 3)),
+                    shows(new Bid(6, suit), fit(suit), setTrumpColor(suit), IS_NON_JUMP, pairKeyCards(suit, null, 0, 1, 2, 3)),
                     shows(Bid._6NT, not(fit(suit)), IS_NON_JUMP, pairKeyCards(suit, null, 0, 1, 2, 3)),
 
                     shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(suit, null, 0, 1, 2, 3))
@@ -147,9 +147,9 @@ public class BlackwoodWJ2025 extends Bidder {
                     shows(new Bid(7, suit), fit(suit), pairKeyCards(suit, true, 5), pairKings(4)),
                     shows(Bid._7NT, not(fit(suit)), pairKeyCards(suit, true, 5), pairKings(4)),
                     shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN),
-                    shows(new Bid(6, suit), fit(suit)),
+                    shows(new Bid(6, suit), setTrumpColor(suit), fit(suit)),
                     shows(Bid._6NT, not(fit(suit))),
-                    shows(new Bid(7, suit), fit(suit)),
+                    shows(new Bid(7, suit), setTrumpColor(suit), fit(suit)),
                     shows(Bid._7NT, not(fit(suit)))
             );
             return choices;
