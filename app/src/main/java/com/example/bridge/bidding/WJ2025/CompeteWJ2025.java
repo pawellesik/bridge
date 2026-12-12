@@ -73,10 +73,10 @@ public class CompeteWJ2025 extends WJ2025 {
         bids.add(shows(Bid._4H, partner(isLastBid(Bid._4D)), shape(2, 3), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Hearts, Suit.Diamonds), id("CompeteWJ2025.compBids betterThan(Suit.Diamonds) _4H")));
         bids.add(shows(Bid._4H, partner(isLastBid(Bid._4C)), shape(2, 3), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Hearts, Suit.Clubs), id("CompeteWJ2025.compBids  betterThan(Suit.Clubs) _4H")));
 
-        bids.add(shows(Bid._5D, partner(isLastBid(Bid._4D)), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Diamonds, Suit.Spades), id("CompeteWJ2025.compBids _5D")));
-        bids.add(shows(Bid._5D, partner(isLastBid(Bid._4D)), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Diamonds, Suit.Hearts), id("CompeteWJ2025.compBids _5D")));
-        bids.add(shows(Bid._5C, partner(isLastBid(Bid._4C)), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Clubs, Suit.Spades), id("CompeteWJ2025.compBids _5C")));
-        bids.add(shows(Bid._5C, partner(isLastBid(Bid._4C)), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Clubs, Suit.Hearts), id("CompeteWJ2025.compBids _5C")));
+        bids.add(shows(Bid._5D, fit(8), partner(isLastBid(Bid._4D)), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Diamonds, Suit.Spades), id("CompeteWJ2025.compBids _5D")));
+        bids.add(shows(Bid._5D, fit(8), partner(isLastBid(Bid._4D)), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Diamonds, Suit.Hearts), id("CompeteWJ2025.compBids _5D")));
+        bids.add(shows(Bid._5C, fit(8), partner(isLastBid(Bid._4C)), partner(new Shape.HasMinShape(Suit.Spades, 4)), betterThan(Suit.Clubs, Suit.Spades), id("CompeteWJ2025.compBids _5C")));
+        bids.add(shows(Bid._5C, fit(8), partner(isLastBid(Bid._4C)), partner(new Shape.HasMinShape(Suit.Hearts, 4)), betterThan(Suit.Clubs, Suit.Hearts), id("CompeteWJ2025.compBids _5C")));
 
         //bids.add(shows(Bid._5C, partner(isLastBid(Bid._4H)), partner(new Shape.HasMinShape(Suit.Hearts, 4)), partner(new Shape.HasMinShape(Suit.Clubs, 6)), betterThan(Suit.Clubs, Suit.Hearts), id("CompeteWJ2025.compBids _5C")));
         //bids.add(shows(Bid._5C, partner(isLastBid(Bid._4S)), partner(new Shape.HasMinShape(Suit.Spades, 4)), partner(new Shape.HasMinShape(Suit.Clubs, 6)), betterThan(Suit.Clubs, Suit.Spades), id("CompeteWJ2025.compBids _5C")));
@@ -106,15 +106,21 @@ public class CompeteWJ2025 extends WJ2025 {
         bids.add(shows(Bid._3S, shape(5, 13), partner(isLastBid(Bid._2NT)), secondSuit(Suit.Spades, 5), IS_NEW_SUIT, id("CompeteWJ2025.compBids _3S")));
 
         bids.add(shows(Bid._3H, shape(4, 13), partner(isLastBid(Bid._2NT)), NOT_BALANCED, IS_NEW_SUIT, secondSuit(Suit.Hearts, 4), GOOD_PLUS_SUIT, id("CompeteWJ2025.compBids _3H")));
-        bids.add(shows(Bid._3S, shape(4, 13), partner(isLastBid(Bid._2NT)), NOT_BALANCED, IS_NEW_SUIT, secondSuit(Suit.Spades, 4), GOOD_PLUS_SUIT,  id("CompeteWJ2025.compBids _3S")));
+        bids.add(shows(Bid._3S, shape(4, 13), partner(isLastBid(Bid._2NT)), NOT_BALANCED, IS_NEW_SUIT, secondSuit(Suit.Spades, 4), GOOD_PLUS_SUIT, id("CompeteWJ2025.compBids _3S")));
 
-        bids.add(shows(Bid._4H, pairPoints(PAIR_GAME), fit(7), hasShortness(0,1), partner(isLastBid(Bid._3H)), DECENT_PLUS_SUIT, setTrumpColor(Suit.Hearts), id("CompeteWJ2025.compBids 7 pairPoints PAIR_GAME _4H")));
-        bids.add(shows(Bid._4S, pairPoints(PAIR_GAME), fit(7), hasShortness(0,1), partner(isLastBid(Bid._3S)), DECENT_PLUS_SUIT, setTrumpColor(Suit.Spades), id("CompeteWJ2025.compBids 7 pairPoints PAIR_GAME _4S")));
+        bids.add(shows(Bid._4H, pairPoints(PAIR_GAME), fit(7), hasShortness(0, 1), partner(isLastBid(Bid._3H)), DECENT_PLUS_SUIT, setTrumpColor(Suit.Hearts), id("CompeteWJ2025.compBids 7 pairPoints PAIR_GAME _4H")));
+        bids.add(shows(Bid._4S, pairPoints(PAIR_GAME), fit(7), hasShortness(0, 1), partner(isLastBid(Bid._3S)), DECENT_PLUS_SUIT, setTrumpColor(Suit.Spades), id("CompeteWJ2025.compBids 7 pairPoints PAIR_GAME _4S")));
 
-        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), BALANCED, IS_NON_JUMP, id("CompeteWJ2025.recursionFindFitGame BALANCED, IS_NON_JUMP _3NT")));
-        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), noFit(), IS_NON_JUMP, othersAtLeast(3), id("CompeteWJ2025.recursionFindFitGame pairHighCardPoints(PAIR_GAME), noFit(), IS_NON_JUMP, othersAtLeast(3) _3NT")));
-        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), BALANCED, partner(isLastBid(Bid._1NT)), id("CompeteWJ2025.recursionFindFitGame pairHighCardPoints(PAIR_GAME), BALANCED, partner(isLastBid(Bid._1NT)), _3NT")));
-        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_MINOR_GAME), partner(isLastBid(Bid._2NT)), id("CompeteWJ2025.recursionFindFitGame pairHighCardPoints(PAIR_MINOR_GAME), partner(isLastBid(Bid._2NT)), _3NT")));
+        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), BALANCED, IS_NON_JUMP, id("CompeteWJ2025.compBids BALANCED, IS_NON_JUMP _3NT")));
+        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), noFit(), IS_NON_JUMP, othersAtLeast(3), id("CompeteWJ2025.compBids pairHighCardPoints(PAIR_GAME), noFit(), IS_NON_JUMP, othersAtLeast(3) _3NT")));
+        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), BALANCED, partner(isLastBid(Bid._1NT)), id("CompeteWJ2025.compBids pairHighCardPoints(PAIR_GAME), BALANCED, partner(isLastBid(Bid._1NT)), _3NT")));
+        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_MINOR_GAME), partner(isLastBid(Bid._2NT)), id("CompeteWJ2025.compBids pairHighCardPoints(PAIR_MINOR_GAME), partner(isLastBid(Bid._2NT)), _3NT")));
+
+        bids.add(shows(Bid._4C, shape(5, 13), shape(Suit.Spades, 0, 1), not(partner(new Shape.HasMinShape(Suit.Spades, 6))), partner(isLastBid(Bid._3S)), id("CompeteWJ2025.compBids exit 2 _4C")));
+        bids.add(shows(Bid._4D, shape(5, 13), shape(Suit.Spades, 0, 1), not(partner(new Shape.HasMinShape(Suit.Spades, 6))), partner(isLastBid(Bid._3S)), id("CompeteWJ2025.compBids exit 2 _4D")));
+        bids.add(shows(Bid._4C, shape(5, 13), shape(Suit.Hearts, 0, 1), not(partner(new Shape.HasMinShape(Suit.Hearts, 6))), partner(isLastBid(Bid._3H)), id("CompeteWJ2025.compBids exit 2 _4C")));
+        bids.add(shows(Bid._4D, shape(5, 13), shape(Suit.Hearts, 0, 1), not(partner(new Shape.HasMinShape(Suit.Hearts, 6))), partner(isLastBid(Bid._3H)), id("CompeteWJ2025.compBids exit 2 _4D")));
+
 
         bids.add(partnerBids(RecursionWJ2025::recursionFindFitGame));
 

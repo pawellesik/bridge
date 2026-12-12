@@ -94,9 +94,8 @@ public class RecursionWJ2025 extends WJ2025 {
                 shows(Bid._4C, shape(6, 13), IS_REBID, noFit(7), NOT_BALANCED, NOT_PAIR_BALANCED, partner(isLastBid(Bid._3H, Bid._3S)), id("RecursionWJ2025.recursionFindFitGame exit 2 _4C")),
                 shows(Bid._4D, shape(6, 13), IS_REBID, noFit(7), NOT_BALANCED, NOT_PAIR_BALANCED, partner(isLastBid(Bid._3H, Bid._3S)), id("RecursionWJ2025.recursionFindFitGame exit 2 _4D")),
 
-                shows(Bid._4C, shape(5, 13), shape(Suit.Spades, 0, 1), partner(new Shape.HasMinShape(Suit.Spades, 7)), partner(isLastBid(Bid._3S)), id("RecursionWJ2025.recursionFindFitGame exit 2 _4C")),
-                shows(Bid._4D, shape(5, 13), shape(Suit.Spades, 0, 1), partner(new Shape.HasMinShape(Suit.Spades, 7)), partner(isLastBid(Bid._3S)), id("RecursionWJ2025.recursionFindFitGame exit 2 _4D")),
-
+                shows(Bid._5C, shape(7, 13), noFit(7), IS_NON_JUMP, not(CONTRACT_IS_AGREED_STRAIN), id("RecursionWJ2025.recursionFindFitGame exit 2 _5C")),
+                shows(Bid._5D, shape(7, 13), noFit(7), IS_NON_JUMP, not(CONTRACT_IS_AGREED_STRAIN), id("RecursionWJ2025.recursionFindFitGame exit 2 _5D")),
 
                 CompeteWJ2025.bids(ps)
         );
