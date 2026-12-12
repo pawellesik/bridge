@@ -94,6 +94,9 @@ public class PairState {
             if (props.getTrumpSuit() != null) {
                 trumpSuit = props.getTrumpSuit();
             }
+            if (props.getTransferSuit() != null) {
+                lastShownSuit = props.getTransferSuit();
+            }
         }
     }
 

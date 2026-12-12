@@ -6,6 +6,7 @@ public class CallProperties extends CallFeature {
     private final boolean forcingToGame;
     private final boolean isInvite;
     private Suit trumpSuit = null;
+    private Suit transferSuit = null;
 
     public CallProperties(Call call, PositionCallsFactory partnerBids, boolean forcing1Round, boolean forcingToGame,
                           boolean agreeTrump, Suit trump, StaticConstraint... constraints) {
@@ -47,6 +48,15 @@ public class CallProperties extends CallFeature {
 
     public Suit getTrumpSuit() {
         return trumpSuit;
+    }
+
+    public Suit getTransferSuit() {
+        return transferSuit;
+    }
+
+    public CallProperties setTransferSuit(Suit transferSuit) {
+        this.transferSuit = transferSuit;
+        return this;
     }
 }
 

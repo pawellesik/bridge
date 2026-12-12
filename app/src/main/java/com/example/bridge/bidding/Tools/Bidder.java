@@ -185,6 +185,10 @@ public abstract class Bidder {
         return partnerBids(call, PositionCalls.fromCallFeaturesFactory(cff));
     }
 
+    public static HandConstraint transferSuit(Suit targetSuit) {
+        return new com.example.bridge.bidding.Constraints.TransferSuit(targetSuit);
+    }
+
     public static CallFeatureGroup properties(Call[] calls, PositionCallsFactory partnerBids, boolean forcing1Round, boolean forcingToGame, boolean agreeTrump, Suit trump, String alert, String announce, String convention, StaticConstraint onlyIf) {
         CallFeatureGroup group = new CallFeatureGroup();
         for (Call call : calls)

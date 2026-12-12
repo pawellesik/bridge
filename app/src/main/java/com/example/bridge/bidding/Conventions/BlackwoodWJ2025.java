@@ -21,23 +21,15 @@ public class BlackwoodWJ2025 extends Bidder {
 
     public static Iterable<CallFeature> initiateConvention(PositionState ps) {
         List<CallFeature> bids = new ArrayList<>();
-        Suit trump = ps.getPairState().getTrumpSuit();
         Suit suit = getAgreedSuit(ps);
         boolean hasRealFit = hasRealAgreedFit(ps, suit);
 
         if (suit != null) {
             if (hasRealFit) {
-                if (trump != null) {
-                    // Gdy Mamy faktyczny fit od początku (8+ kart w parze): punkty pary doliczają krótkości i ustawiamy atut
-                    bids.add(shows(Bid._4NT, setTrumpColor(suit), pairPoints(suit, PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 1"))); //usunałem fit(8)
-
-                } else {
-                    // Gdy Mamy faktyczny fit teraz ustawiany musi być przeskok (8+ kart w parze): punkty pary doliczają krótkości i ustawiamy atut
-                    bids.add(shows(Bid._4NT, setTrumpColor(suit), fit(suit), pairPoints(suit, PAIR_32_40.getMin(), PAIR_32_40.getMax()), IS_ANY_JUMP, ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 2")));
-                }
+                bids.add(shows(Bid._4NT, setTrumpColor(suit), pairPoints(suit, PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 1")));
             } else {
                 // Gdy NIE Mamy fitu: sprawdzamy czyste punkty honorowe HCP (32+ HCP) bez doliczania krótkości, nie ustawiamy atutu
-                bids.add(shows(Bid._4NT, pairHighCardPoints(PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 3"))); //dodałem set trump ale nie jstem pewny
+                bids.add(shows(Bid._4NT, pairHighCardPoints(PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 3")));
             }
 
             bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Hearts, false), partner(new Shape.HasMinShape(Suit.Hearts, 6)), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 4")));
@@ -53,23 +45,17 @@ public class BlackwoodWJ2025 extends Bidder {
         if (ps == null || suit == null) return false;
         if (ps.getPairState().getTrumpSuit() != null) return true;
 
-        Suit partnerSuit = (ps.getPartner() != null && ps.getPartner().getBid() != null)
-                ? ps.getPartner().getBid().getSuit()
-                : null;
+        HandSummary hs1 = ps.getPrivateHandSummary() != null ? ps.getPrivateHandSummary() : ps.getPublicHandSummary();
+        HandSummary hs2 = ps.getPartner() != null ? ps.getPartner().getPublicHandSummary() : null;
 
-        if (partnerSuit != null && partnerSuit == suit) {
-            HandSummary hs1 = ps.getPrivateHandSummary() != null ? ps.getPrivateHandSummary() : ps.getPublicHandSummary();
-            HandSummary hs2 = ps.getPartner() != null ? ps.getPartner().getPublicHandSummary() : null;
-
-            if (hs1 != null && hs2 != null) {
-                HandSummary.SuitSummary ss1 = hs1.getSuits().get(suit);
-                HandSummary.SuitSummary ss2 = hs2.getSuits().get(suit);
-                if (ss1 != null && ss2 != null) {
-                    Range shape1 = ss1.getShape();
-                    Range shape2 = ss2.getShape();
-                    if (shape1 != null && shape2 != null) {
-                        return (shape1.getMin() + shape2.getMin() >= 8);
-                    }
+        if (hs1 != null && hs2 != null) {
+            HandSummary.SuitSummary ss1 = hs1.getSuits().get(suit);
+            HandSummary.SuitSummary ss2 = hs2.getSuits().get(suit);
+            if (ss1 != null && ss2 != null) {
+                Range shape1 = ss1.getShape();
+                Range shape2 = ss2.getShape();
+                if (shape1 != null && shape2 != null) {
+                    return (shape1.getMin() + shape2.getMin() >= 8);
                 }
             }
         }
@@ -79,8 +65,48 @@ public class BlackwoodWJ2025 extends Bidder {
 
     private static Suit getAgreedSuit(PositionState ps) {
         if (ps == null) return null;
+
         Suit trump = ps.getPairState().getTrumpSuit();
         if (trump != null) return trump;
+
+        if (ps.getPartner() != null) {
+            com.example.bridge.bidding.Tools.CallDetails partnerCallDetails = ps.getPartner().getLastCallDetails();
+            if (partnerCallDetails != null) {
+                // A) Sprawdzamy, czy w regułach odzywki partnera występuje TransferSuit
+                for (com.example.bridge.bidding.Tools.BidRule rule : partnerCallDetails.getRules()) {
+                    for (com.example.bridge.bidding.Tools.Constraint c : rule.getConstraints()) {
+                        if (c instanceof com.example.bridge.bidding.Constraints.TransferSuit) {
+                            return ((com.example.bridge.bidding.Constraints.TransferSuit) c).getTargetSuit();
+                        }
+                    }
+                }
+
+                // B) Sprawdzamy jawne TransferSuit w CallProperties
+                if (partnerCallDetails.getProperties() != null && partnerCallDetails.getProperties().getTransferSuit() != null) {
+                    return partnerCallDetails.getProperties().getTransferSuit();
+                }
+
+                String desc = partnerCallDetails.getMatchedDescription(ps.getPartner());
+                if (desc != null) {
+                    String lower = desc.toLowerCase();
+                    if (lower.contains("transfer")) {
+                        if (lower.contains("heart") || lower.contains("kier")) return Suit.Hearts;
+                        if (lower.contains("spade") || lower.contains("pik")) return Suit.Spades;
+                        if (lower.contains("club") || lower.contains("tref")) return Suit.Clubs;
+                        if (lower.contains("diamond") || lower.contains("kar")) return Suit.Diamonds;
+
+                        Call partnerCall = partnerCallDetails.getCall();
+                        if (partnerCall instanceof Bid) {
+                            Suit bSuit = ((Bid) partnerCall).getSuit();
+                            if (bSuit == Suit.Diamonds) return Suit.Hearts;
+                            if (bSuit == Suit.Hearts) return Suit.Spades;
+                            if (bSuit == Suit.Spades) return Suit.Clubs;
+                            if (bSuit == Suit.Clubs) return Suit.Diamonds;
+                        }
+                    }
+                }
+            }
+        }
 
         return ps.getPairState().getLastShownSuit();
     }
