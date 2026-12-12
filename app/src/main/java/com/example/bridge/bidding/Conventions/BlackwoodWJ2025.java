@@ -45,8 +45,21 @@ public class BlackwoodWJ2025 extends Bidder {
         if (ps == null || suit == null) return false;
         if (ps.getPairState().getTrumpSuit() != null) return true;
 
-        HandSummary hs1 = ps.getPrivateHandSummary() != null ? ps.getPrivateHandSummary() : ps.getPublicHandSummary();
         HandSummary hs2 = ps.getPartner() != null ? ps.getPartner().getPublicHandSummary() : null;
+        if (hs2 != null) {
+            int suitsWithMin5 = 0;
+            for (Suit s : Suit.values()) {
+                HandSummary.SuitSummary ss = hs2.getSuits().get(s);
+                if (ss != null && ss.getShape() != null && ss.getShape().getMin() >= 5) {
+                    suitsWithMin5++;
+                }
+            }
+            if (suitsWithMin5 > 1) {
+                return false;
+            }
+        }
+
+        HandSummary hs1 = ps.getPrivateHandSummary() != null ? ps.getPrivateHandSummary() : ps.getPublicHandSummary();
 
         if (hs1 != null && hs2 != null) {
             HandSummary.SuitSummary ss1 = hs1.getSuits().get(suit);
