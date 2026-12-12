@@ -2,6 +2,7 @@ package com.example.bridge.bidding.WJ2025.TwoHears;
 
 import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
 import com.example.bridge.bidding.Tools.Bid;
+import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
@@ -33,6 +34,15 @@ public class RespondTwoHeartsBid2 extends WJ2025 {
                 shows(Bid._4C, shape(Suit.Clubs, 3, 13), setTrumpColor(Suit.Clubs), RESPOND_17_34, note("strong clubs agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _4C")),
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), note("natural forcing"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _3S")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoHearts_3C_3D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
