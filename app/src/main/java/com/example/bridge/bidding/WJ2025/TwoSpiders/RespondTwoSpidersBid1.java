@@ -16,7 +16,7 @@ public class RespondTwoSpidersBid1 extends WJ2025 {
     public static final HandConstraint RESPOND_10_14 = highCardPoints(10, 14);
     public static final HandConstraint RESPOND_15_34 = highCardPoints(15, 34);
 
-    public static PositionCalls twoDiamonds(PositionState ps) {
+    public static PositionCalls twoSpiders(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 //shows(Bid._2H, RESPOND_0_9, betterThan(Suit.Hearts, Suit.Spades), note("pass with hearts"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2H")),

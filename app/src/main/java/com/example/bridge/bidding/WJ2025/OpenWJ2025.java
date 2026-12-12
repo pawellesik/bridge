@@ -13,6 +13,8 @@ import com.example.bridge.bidding.WJ2025.NoTrump.RespondNoTrump1;
 import com.example.bridge.bidding.WJ2025.Spade.RespondSpadeBid1;
 import com.example.bridge.bidding.WJ2025.TwoClubs.RespondTwoClubsBid1;
 import com.example.bridge.bidding.WJ2025.TwoDiamods.RespondTwoDiamondsBid1;
+import com.example.bridge.bidding.WJ2025.TwoHears.RespondTwoHeartsBid1;
+import com.example.bridge.bidding.WJ2025.TwoSpiders.RespondTwoSpidersBid1;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -94,8 +96,8 @@ public class OpenWJ2025 extends WJ2025 {
         bids.add(partnerBids(Bid._1S, RespondSpadeBid1::oneSpade));
         bids.add(partnerBids(Bid._2C, RespondTwoClubsBid1::twoClubs));
         bids.add(partnerBids(Bid._2D, RespondTwoDiamondsBid1::twoDiamonds));
-        //2H
-        //2S
+        bids.add(partnerBids(Bid._2H, RespondTwoHeartsBid1::twoHearts));
+        bids.add(partnerBids(Bid._2S, RespondTwoSpidersBid1::twoSpiders));
         //2NT
         //1C
         return bids;
@@ -107,6 +109,7 @@ public class OpenWJ2025 extends WJ2025 {
         rules.add(partnerBids(RespondNoTrump1::oneNT));
         return rules;
     }
+
     private static List<CallFeature> openSuitWeak(PositionState ps) {
         List<CallFeature> rules = new ArrayList<>();
         rules.add(shows(Bid._3S, shape(7, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuitWeak _3S")));
