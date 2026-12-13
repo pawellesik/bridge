@@ -336,7 +336,8 @@ pass pass
 [Deal "N:AKJT8.Q5.Q.A5T76 862.K86.AQ4.K753 A9.Q7.KQJ876.QJ6 753.5.J742.J9862"]
 [Auction "N"]
 1S Pass 2D Pass
-3C pass 5C pass
+3C pass 4NT pass
+5H pass 6C pass
 pass pass
 
 [Event "WJ Deal pik 39"]
@@ -355,8 +356,9 @@ pass pass
 [Deal "N:AKJT8.AQ65.Q7.5T 862.K86.AQ4.K753 A9.Q7.KQJ876.QJ6 753.5.J742.J9862"]
 [Auction "N"]
 1S Pass 2D Pass
-2H pass 3D pass
-5D pass pass pass
+2H pass 4NT pass
+5S pass 6NT pass
+pass pass
 
 [Event "WJ Deal pik 41"]
 [Dealer "N"]
@@ -394,7 +396,8 @@ pass pass
 [Deal "N:AKJT8.T8.AQ764.Q 862.K86.AQ4.K753 A9.Q7.QJ6.KQJ876 753.5.J742.J9862"]
 [Auction "N"]
 1S Pass 2C Pass
-3D pass 5D pass
+3D pass 4NT pass
+5H pass 6D pass
 pass pass
 
 [Event "WJ Deal pik 45"]
@@ -413,8 +416,9 @@ pass pass
 [Deal "N:AKJT8.AQ64.T87.Q 862.K86.AQ4.K753 A9.Q7.QJ6.KQJ876 753.5.J742.J9862"]
 [Auction "N"]
 1S Pass 2C Pass
-2H pass 3C pass
-3NT pass pass pass
+2H pass 4NT pass
+5S pass 6NT pass
+pass pass
 
 [Event "WJ Deal pik 47"]
 [Dealer "N"]
