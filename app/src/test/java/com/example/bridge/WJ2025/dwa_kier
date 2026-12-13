@@ -206,7 +206,7 @@ pass pass
 [Auction "N"]
 2H Pass 2NT Pass
 3D pass 3H pass
-pass pass
+4H pass pass pass
 
 [Event "WJ Deal 2H 24"]
 [Dealer "N"]
@@ -251,7 +251,7 @@ pass pass
 [Auction "N"]
 2H Pass 2NT Pass
 3C pass 3H pass
-pass pass
+4H pass pass pass
 
 [Event "WJ Deal 2H 29"]
 [Dealer "N"]

@@ -43,9 +43,9 @@ public class RespondTwoSpadesBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._4D, shape(Suit.Diamonds, 3,13), shape(Suit.Spades, 0, 2), RESPOND_17_34, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _4D")),
-                shows(Bid._3S, shape(Suit.Spades, 3, 13), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _3S")),
+                shows(Bid._3S, shape(Suit.Spades, 3, 13), setTrumpColor(Suit.Spades), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 2), RESPOND_17_34, ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _3H")),
-                shows(Bid._3S, betterThan(Suit.Spades,  Suit.Diamonds), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _3S")),
+                shows(Bid._3S, betterThan(Suit.Spades,  Suit.Diamonds), setTrumpColor(Suit.Spades), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _3S")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -58,10 +58,10 @@ public class RespondTwoSpadesBid2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4C, fit(8), shape(Suit.Spades, 0, 2), RESPOND_17_34, setTrumpColor(Suit.Clubs), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3C _4C")),
-                shows(Bid._3S, shape(Suit.Spades, 3, 13), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3C _3S")),
+                shows(Bid._3S, shape(Suit.Spades, 3, 13), setTrumpColor(Suit.Spades), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3C _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 2), RESPOND_17_34, ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3C _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 0, 2), RESPOND_17_34, ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3C _3D")),
-                shows(Bid._3S, betterThan(Suit.Spades,  Suit.Clubs), id("RespondTwoSpadesBid2.twoSpades_2NT_3C _3S")),
+                shows(Bid._3S, betterThan(Suit.Spades,  Suit.Clubs), setTrumpColor(Suit.Spades), id("RespondTwoSpadesBid2.twoSpades_2NT_3C _3S")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
