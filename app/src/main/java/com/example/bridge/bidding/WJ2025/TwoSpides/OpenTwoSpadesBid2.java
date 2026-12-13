@@ -47,8 +47,8 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
     public static PositionCalls twoSpades_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Call.PASS, shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoSpades2.twoSpades_3C _pass")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoSpades2.twoSpades_3C _pass")),
+                shows(Call.PASS, shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_3C _pass")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_3C _pass")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -58,10 +58,10 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
     public static PositionCalls twoSpades_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3S, OPEN_9_11, shape(Suit.Spades, 5, 13), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoSpades2.twoSpades_2NT _3S")),
-                shows(Bid._3H, OPEN_9_11, shape(Suit.Spades, 5, 13), shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoSpades2.twoSpades_2NT _3H")),
-                shows(Bid._3D, OPEN_6_8, shape(Suit.Spades, 5, 13), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoSpades2.twoSpades_2NT _3D")),
-                shows(Bid._3C, OPEN_6_8, shape(Suit.Spades, 5, 13), shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoSpades2.twoSpades_2NT _3C")),
+                shows(Bid._3S, OPEN_9_11, shape(Suit.Spades, 5, 13), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3S")),
+                shows(Bid._3H, OPEN_9_11, shape(Suit.Spades, 5, 13), shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3H")),
+                shows(Bid._3D, OPEN_6_8, shape(Suit.Spades, 5, 13), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3D")),
+                shows(Bid._3C, OPEN_6_8, shape(Suit.Spades, 5, 13), shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3C")),
 
                 properties(new Call[]{Bid._3S}, RespondTwoSpadesBid2::twoSpades_2NT_3S, true),
                 properties(new Call[]{Bid._3H}, RespondTwoSpadesBid2::twoSpades_2NT_3H, true),

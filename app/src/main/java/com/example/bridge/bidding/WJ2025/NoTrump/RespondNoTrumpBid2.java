@@ -24,8 +24,8 @@ public class RespondNoTrumpBid2 extends WJ2025 {
     public static PositionCalls oneNT_3H_4NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5D, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
-                shows(Bid._5C, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+                shows(Bid._5D, betterThan(Suit.Clubs), id("RespondNoTrumpBid2.oneNT_3H_4NT _5D")),
+                shows(Bid._5C, betterThan(Suit.Diamonds), id("RespondNoTrumpBid2.oneNT_3H_4NT _5C")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -35,11 +35,11 @@ public class RespondNoTrumpBid2 extends WJ2025 {
     public static PositionCalls oneNT_3H_4H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
-                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), id("RespondNoTrumpBid2.oneNT_3H_4NT _5D")),
+                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), id("RespondNoTrumpBid2.oneNT_3H_4NT _5C")),
 
-                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _6D")),
-                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _6C")),
+                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), id("RespondNoTrumpBid2.oneNT_3H_4NT _6D")),
+                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), id("RespondNoTrumpBid2.oneNT_3H_4NT _6C")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -70,8 +70,8 @@ public class RespondNoTrumpBid2 extends WJ2025 {
     public static PositionCalls oneNT_3H_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4S, fit(7), id("RespondNoTrump2.oneNT_3S_4NT _4S")),
-                shows(Bid._3NT, id("RespondNoTrump2.oneNT_3S_4NT _3NT")),
+                shows(Bid._4S, fit(7), id("RespondNoTrumpBid2.oneNT_3S_4NT _4S")),
+                shows(Bid._3NT, id("RespondNoTrumpBid2.oneNT_3S_4NT _3NT")),
                 properties(new Call[]{Bid._3NT}, OpenNoTrumpBid3::oneNT_3H_3S_3NT, false)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -81,8 +81,8 @@ public class RespondNoTrumpBid2 extends WJ2025 {
     public static PositionCalls oneNT_3S_4NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5D, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3S_4NT _5D")),
-                shows(Bid._5C, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3S_4NT _5C")),
+                shows(Bid._5D, betterThan(Suit.Clubs), id("RespondNoTrumpBid2.oneNT_3S_4NT _5D")),
+                shows(Bid._5C, betterThan(Suit.Diamonds), id("RespondNoTrumpBid2.oneNT_3S_4NT _5C")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -92,11 +92,11 @@ public class RespondNoTrumpBid2 extends WJ2025 {
     public static PositionCalls oneNT_3S_4S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _5D")),
-                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _5C")),
+                shows(Bid._5D, RESPOND_9_12, betterThan(Suit.Clubs), id("RespondNoTrumpBid2.oneNT_3H_4NT _5D")),
+                shows(Bid._5C, RESPOND_9_12, betterThan(Suit.Diamonds), id("RespondNoTrumpBid2.oneNT_3H_4NT _5C")),
 
-                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), id("RespondNoTrump2.oneNT_3H_4NT _6D")),
-                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), id("RespondNoTrump2.oneNT_3H_4NT _6C")),
+                shows(Bid._6D, RESPOND_13_25, betterThan(Suit.Clubs), id("RespondNoTrumpBid2.oneNT_3H_4NT _6D")),
+                shows(Bid._6C, RESPOND_13_25, betterThan(Suit.Diamonds), id("RespondNoTrumpBid2.oneNT_3H_4NT _6C")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -128,7 +128,7 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4D, id("RespondNoTrump1.oneNT_3D_3NT _5D")),
+                shows(Bid._4D, id("RespondNoTrumpBid1.oneNT_3D_3NT _5D")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -139,10 +139,10 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Call.PASS, RESPOND_7_9, id("RespondNoTrump1.oneNT_3D_3NT _pass")),
-                shows(Bid._3H, shape(0, 1), RESPOND_10_25, ruleShow(1), id("RespondNoTrump1.oneNT_3C_3D _3H")),
-                shows(Bid._3S, shape(0, 1), RESPOND_10_25, ruleShow(1), id("RespondNoTrump1.oneNT_3C_3D _3S")),
-                shows(Bid._5D, RESPOND_10_25, ruleShow(1), id("RespondNoTrump1.oneNT_3D_3NT 5D")),
+                shows(Call.PASS, RESPOND_7_9, id("RespondNoTrumpBid1.oneNT_3D_3NT _pass")),
+                shows(Bid._3H, shape(0, 1), RESPOND_10_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_3C_3D _3H")),
+                shows(Bid._3S, shape(0, 1), RESPOND_10_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_3C_3D _3S")),
+                shows(Bid._5D, RESPOND_10_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_3D_3NT 5D")),
 
                 properties(new Call[]{Bid._3H}, OpenNoTrumpBid3::oneNT_3C_3D_3H, true),
                 properties(new Call[]{Bid._3S}, OpenNoTrumpBid3::oneNT_3C_3D_3S, true),
@@ -156,8 +156,8 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._3NT, RESPOND_7_9, BALANCED, id("RespondNoTrump1.oneNT_2S_2NT _3NT")),
-                shows(Bid._3C, RESPOND_0_8, id("RespondNoTrump1.oneNT_2S_2NT _3C")),
+                shows(Bid._3NT, RESPOND_7_9, BALANCED, id("RespondNoTrumpBid1.oneNT_2S_2NT _3NT")),
+                shows(Bid._3C, RESPOND_0_8, id("RespondNoTrumpBid1.oneNT_2S_2NT _3C")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -178,8 +178,8 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4S, RESPOND_9_25, id("RespondNoTrump1.oneNT_2S_2NT _4S")),
-                shows(Bid._3S, RESPOND_0_8, id("RespondNoTrump1.oneNT_2S_2NT _3S")),
+                shows(Bid._4S, RESPOND_9_25, id("RespondNoTrumpBid1.oneNT_2S_2NT _4S")),
+                shows(Bid._3S, RESPOND_0_8, id("RespondNoTrumpBid1.oneNT_2S_2NT _3S")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -210,8 +210,8 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4H, RESPOND_9_25, id("RespondNoTrump1.oneNT_2S_2NT _4H")),
-                shows(Bid._3H, RESPOND_0_8, id("RespondNoTrump1.oneNT_2S_2NT _3H")),
+                shows(Bid._4H, RESPOND_9_25, id("RespondNoTrumpBid1.oneNT_2S_2NT _4H")),
+                shows(Bid._3H, RESPOND_0_8, id("RespondNoTrumpBid1.oneNT_2S_2NT _3H")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -222,18 +222,18 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._3H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _3H")),
-                shows(Bid._3S, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _3S")),
+                shows(Bid._3H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3H")),
+                shows(Bid._3S, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3S")),
 
-                shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13),  RESPOND_0_8, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _2S")),
-                shows(Bid._2H, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 4, 13), RESPOND_0_8, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _2H")),
+                shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13),  RESPOND_0_8, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _2S")),
+                shows(Bid._2H, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 4, 13), RESPOND_0_8, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _2H")),
 
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _3D")),
-                shows(Bid._3C, shape(Suit.Clubs, 5, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _3C")),
-                shows(Bid._2NT, RESPOND_8_9, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2D _3C")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3C")),
+                shows(Bid._2NT, RESPOND_8_9, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3C")),
 
-                shows(Bid._6NT,  RESPOND_15_25, id("RespondNoTrump1.oneNT_2C_2D _6NT")),
-                shows(Bid._3NT,  id("RespondNoTrump1.oneNT_2C_2D _3NT")),
+                shows(Bid._6NT,  RESPOND_15_25, id("RespondNoTrumpBid1.oneNT_2C_2D _6NT")),
+                shows(Bid._3NT,  id("RespondNoTrumpBid1.oneNT_2C_2D _3NT")),
 
                 properties(new Call[]{Bid._3H}, OpenNoTrumpBid3::oneNT_2C_2D_3H, true),
                 properties(new Call[]{Bid._3S}, OpenNoTrumpBid3::oneNT_2C_2D_3S, true),
@@ -249,11 +249,11 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._3S, shape(Suit.Hearts, 4, 13), RESPOND_10_25, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrump1.oneNT_2C_2H _3S")),
-                shows(Bid._3H, shape(Suit.Hearts, 4, 13), RESPOND_8_9, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrump1.oneNT_2C_2H _3H")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2H _3D")),
-                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2H _3C")),
-                shows(Bid._2NT, shape(Suit.Spades, 4, 4), RESPOND_8_9, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2H _2NT")),
+                shows(Bid._3S, shape(Suit.Hearts, 4, 13), RESPOND_10_25, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 4, 13), RESPOND_8_9, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3H")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3C")),
+                shows(Bid._2NT, shape(Suit.Spades, 4, 4), RESPOND_8_9, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _2NT")),
 
                 properties(new Call[]{Bid._3S}, OpenNoTrumpBid3::oneNT_2C_2H_3S, true),
                 properties(new Call[]{Bid._3H}, OpenNoTrumpBid3::oneNT_2C_2H_3H, true),
@@ -267,11 +267,11 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._3S, shape(Suit.Spades, 4, 13), RESPOND_8_9, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrump1.oneNT_2C_2S _3S")),
-                shows(Bid._3H, shape(Suit.Spades, 4, 13), RESPOND_10_25, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrump1.oneNT_2C_2S _3H")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2S _3D")),
-                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2S _3C")),
-                shows(Bid._2NT, shape(Suit.Hearts, 4, 4), RESPOND_8_9, ruleShow(1), id("RespondNoTrump1.oneNT_2C_2S _2NT")),
+                shows(Bid._3S, shape(Suit.Spades, 4, 13), RESPOND_8_9, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3S")),
+                shows(Bid._3H, shape(Suit.Spades, 4, 13), RESPOND_10_25, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3H")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3C")),
+                shows(Bid._2NT, shape(Suit.Hearts, 4, 4), RESPOND_8_9, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _2NT")),
                 properties(new Call[]{Bid._3H}, OpenNoTrumpBid3::oneNT_2C_2S_3H, true),
                 properties(new Call[]{Bid._3S}, OpenNoTrumpBid3::oneNT_2C_2S_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)

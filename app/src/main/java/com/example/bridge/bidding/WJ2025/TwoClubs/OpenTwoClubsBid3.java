@@ -59,8 +59,8 @@ public class OpenTwoClubsBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._3H, betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5,13), ruleShow(1), id("OpenTwoClubs3.twoClubs_2NT_3C_3D _3H")),
-                shows(Bid._3S, betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5,13), ruleShow(1), id("OpenTwoClubs3.twoClubs_2NT_3C_3D _3S")),
+                shows(Bid._3H, betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5,13), ruleShow(1), id("OpenTwoClubsBid3.twoClubs_2NT_3C_3D _3H")),
+                shows(Bid._3S, betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5,13), ruleShow(1), id("OpenTwoClubsBid3.twoClubs_2NT_3C_3D _3S")),
 
                 properties(new Call[]{Bid._3H}, RespondTwoClubsBid3::twoClubs_2NT_3C_3D_3H, true),
                 properties(new Call[]{Bid._3S}, RespondTwoClubsBid3::twoClubs_2NT_3C_3D_3S, true),

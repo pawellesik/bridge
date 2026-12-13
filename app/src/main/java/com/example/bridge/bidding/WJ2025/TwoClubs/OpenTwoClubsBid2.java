@@ -18,8 +18,8 @@ public class OpenTwoClubsBid2 extends WJ2025 {
     public static PositionCalls twoClubs_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, OPEN_6_8, setTrumpColor(Suit.Spades), note("transfer"), ruleShow(1), id("OpenTwoClubs2.twoClubs_3D _3H")),
-                shows(Bid._4H, OPEN_9_11, setTrumpColor(Suit.Spades), note("transfer"), ruleShow(1), id("OpenTwoClubs2.twoClubs_3D _4H")),
+                shows(Bid._3H, OPEN_6_8, setTrumpColor(Suit.Spades), note("transfer"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_3D _3H")),
+                shows(Bid._4H, OPEN_9_11, setTrumpColor(Suit.Spades), note("transfer"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_3D _4H")),
                 properties(new Call[]{Bid._3H}, RespondTwoClubsBid2::twoClubs_3D_3H, true),
                 properties(new Call[]{Bid._4H}, RespondTwoClubsBid2::twoClubs_3D_4H, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
@@ -31,8 +31,8 @@ public class OpenTwoClubsBid2 extends WJ2025 {
     public static PositionCalls twoClubs_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3D, OPEN_6_8, setTrumpColor(Suit.Hearts), note("transfer"), ruleShow(1), id("OpenTwoClubs2.twoClubs_3C _3D")),
-                shows(Bid._4D, OPEN_9_11, setTrumpColor(Suit.Hearts), note("transfer"), ruleShow(1), id("OpenTwoClubs2.twoClubs_3C _4D")),
+                shows(Bid._3D, OPEN_6_8, setTrumpColor(Suit.Hearts), note("transfer"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_3C _3D")),
+                shows(Bid._4D, OPEN_9_11, setTrumpColor(Suit.Hearts), note("transfer"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_3C _4D")),
                 properties(new Call[]{Bid._3D}, RespondTwoClubsBid2::twoClubs_3C_3D, true),
                 properties(new Call[]{Bid._4D}, RespondTwoClubsBid2::twoClubs_3C_4D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
@@ -44,15 +44,15 @@ public class OpenTwoClubsBid2 extends WJ2025 {
     public static PositionCalls twoClubs_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4D, OPEN_9_11, shape(Suit.Diamonds, 0, 1), note("(splinter)"), ruleShow(1), id("OpenTwoClubs2.twoClubs_2NT _4D")),
-                shows(Bid._4C, OPEN_9_11, shape(Suit.Clubs, 0, 1), note("(splinter)"), ruleShow(1), id("OpenTwoClubs2.twoClubs_2NT _4C")),
+                shows(Bid._4D, OPEN_9_11, shape(Suit.Diamonds, 0, 1), note("(splinter)"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2NT _4D")),
+                shows(Bid._4C, OPEN_9_11, shape(Suit.Clubs, 0, 1), note("(splinter)"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2NT _4C")),
 
-                shows(Bid._3NT, OPEN_6_8, shape(Suit.Hearts, 4, 4), shape(Suit.Spades, 4, 4), ruleShow(1), id("OpenTwoClubs2.twoClubs_2NT _3NT")), //nigdy nie zajdzie
+                shows(Bid._3NT, OPEN_6_8, shape(Suit.Hearts, 4, 4), shape(Suit.Spades, 4, 4), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2NT _3NT")), //nigdy nie zajdzie
 
-                shows(Bid._3S, OPEN_6_8, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 5, 13), note("weak, 5-5"), ruleShow(1), id("OpenTwoClubs2.twoClubs_2NT _3H")),
-                shows(Bid._3H, OPEN_6_8, betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5, 13), note("weak, better spides"), ruleShow(1), id("OpenTwoClubs2.twoClubs_2NT _3H")),
-                shows(Bid._3D, OPEN_6_8, betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5, 13), note("weak, better hearts"), ruleShow(1), id("OpenTwoClubs2.twoClubs_2NT _3C")),
-                shows(Bid._3C, OPEN_9_11, ruleShow(1), id("OpenTwoClubs2.twoClubs_2NT _3C")),
+                shows(Bid._3S, OPEN_6_8, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 5, 13), note("weak, 5-5"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2NT _3H")),
+                shows(Bid._3H, OPEN_6_8, betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5, 13), note("weak, better spides"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2NT _3H")),
+                shows(Bid._3D, OPEN_6_8, betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5, 13), note("weak, better hearts"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2NT _3C")),
+                shows(Bid._3C, OPEN_9_11, ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2NT _3C")),
 
                 //properties(new Call[]{Bid._3NT}, RespondTwoClubsBid2::twoClubs_2NT_3NT, true), //nigdy nie zajdzie
                 properties(new Call[]{Bid._3S}, RespondTwoClubsBid2::twoClubs_2NT_3S, true),
@@ -67,8 +67,8 @@ public class OpenTwoClubsBid2 extends WJ2025 {
     public static PositionCalls twoClubs_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._2S, betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5, 13), ruleShow(1), id("OpenTwoClubs2.twoClubs_2D _2S")),
-                shows(Bid._2H, betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5, 13), ruleShow(1), id("OpenTwoClubs2.twoClubs_2D _2H")),
+                shows(Bid._2S, betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5, 13), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2D _2S")),
+                shows(Bid._2H, betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5, 13), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_2D _2H")),
                 //properties(new Call[]{Bid._2S}, RespondTwoClubsBid2::twoClubs_2D_2S, false), nie trzeba to juz comBids robi
                 // properties(new Call[]{Bid._2H}, RespondTwoClubsBid2::twoClubs_2D_2H, false), nie trzeba to juz comBids robi
 
