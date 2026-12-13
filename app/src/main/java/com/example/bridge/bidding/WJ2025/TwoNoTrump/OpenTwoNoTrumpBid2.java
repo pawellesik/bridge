@@ -14,7 +14,7 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenTwoNoTrumpBid2 extends WJ2025 {
 
-    public static PositionCalls twoNoTrump(PositionState ps) {
+    public static PositionCalls twoNoTrump_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
