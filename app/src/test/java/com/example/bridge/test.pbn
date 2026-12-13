@@ -1,9 +1,8 @@
-[Event "WJ Deal pik 46"]
+[Event "WJ Deal 2S 1"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKJT8.AQ64.T87.Q 862.K86.AQ4.K753 A9.Q7.QJ6.KQJ876 753.5.J742.J9862"]
+[Deal "N:KT865.A2.T7642.5 862.K86.AQ4.K753 QJ2.AK6.K4.AJ876 753.5.J742.J9862"]
 [Auction "N"]
-1S Pass 2C Pass
-2H pass 4NT pass
-5S pass 6NT pass
+2S Pass 2NT Pass
+3D pass 4D pass
 pass pass
