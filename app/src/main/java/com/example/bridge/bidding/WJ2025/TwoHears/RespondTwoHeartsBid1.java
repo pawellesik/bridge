@@ -8,7 +8,6 @@ import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
 import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
-import com.example.bridge.bidding.WJ2025.TwoDiamods.OpenTwoDiamonds2;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoHeartsBid1 extends WJ2025 {
@@ -30,12 +29,12 @@ public class RespondTwoHeartsBid1 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Clubs, 3, 13), shape(Suit.Hearts, 0, 2), RESPOND_7_9, note("show you suit, pass with clubs"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3C")),
                 shows(Bid._2NT, RESPOND_15_34, note("forcing question"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3C")),
 
-                properties(new Call[]{Bid._3S}, OpenTwoHearts2::twoHearts_3S, false),
-                properties(new Call[]{Bid._3H}, OpenTwoHearts2::twoHearts_3H, false),
-                properties(new Call[]{Bid._3D}, OpenTwoHearts2::twoHearts_3D, false),
+                properties(new Call[]{Bid._3S}, OpenTwoHeartsBid2::twoHearts_3S, false),
+                properties(new Call[]{Bid._3H}, OpenTwoHeartsBid2::twoHearts_3H, false),
+                properties(new Call[]{Bid._3D}, OpenTwoHeartsBid2::twoHearts_3D, false),
 
-                properties(new Call[]{Bid._3C}, OpenTwoHearts2::twoHearts_3C, false),
-                properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                properties(new Call[]{Bid._3C}, OpenTwoHeartsBid2::twoHearts_3C, false),
+                properties(new Call[]{Bid._2NT}, OpenTwoHeartsBid2::twoHearts_2NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

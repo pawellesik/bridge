@@ -11,7 +11,7 @@ import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class OpenNoTrump3 extends WJ2025 {
+public class OpenNoTrumpBid3 extends WJ2025 {
 
     public static final HandConstraint OPEN_15_16 = highCardPoints(15, 16);
     public static final HandConstraint OPEN_15_15 = highCardPoints(15, 15);
@@ -60,7 +60,7 @@ public class OpenNoTrump3 extends WJ2025 {
                 shows(Bid._3S, shape(Suit.Spades, 3, 4), setTrumpColor(Suit.Spades), OPEN_17_17, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3H _4S")),
                 shows(Bid._4S, shape(Suit.Spades, 3, 4), setTrumpColor(Suit.Spades), OPEN_15_16, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3H _4S")),
                 shows(Bid._3NT, shape(Suit.Spades, 2, 2), ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3H _3NT")),
-                properties(new Call[]{Bid._3S}, RespondNoTrump3::oneNT_2C_2D_3H_3S, false),
+                properties(new Call[]{Bid._3S}, RespondNoTrumpBid3::oneNT_2C_2D_3H_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -93,7 +93,7 @@ public class OpenNoTrump3 extends WJ2025 {
 
                 shows(Bid._3NT, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2D_3S _3NT")),
 
-                properties(new Call[]{Bid._3NT}, RespondNoTrump3::oneNT_2C_2H_3S_3NT, false),
+                properties(new Call[]{Bid._3NT}, RespondNoTrumpBid3::oneNT_2C_2H_3S_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -126,7 +126,7 @@ public class OpenNoTrump3 extends WJ2025 {
 
                 shows(Bid._3NT, ruleShow(1), id("RespondNoTrump2.oneNT_2C_2S_3H _3NT")),
 
-                properties(new Call[]{Bid._3NT}, RespondNoTrump3::oneNT_2C_2S_3H_3NT, false),
+                properties(new Call[]{Bid._3NT}, RespondNoTrumpBid3::oneNT_2C_2S_3H_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

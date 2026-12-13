@@ -9,10 +9,9 @@ import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
 import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
-import com.example.bridge.bidding.WJ2025.TwoDiamods.RespondTwoDiamondsBid2;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class OpenTwoHearts2 extends WJ2025 {
+public class OpenTwoHeartsBid2 extends WJ2025 {
     public static final HandConstraint OPEN_9_11 = highCardPoints(9, 11);
     public static final HandConstraint OPEN_6_8 = highCardPoints(6, 8);
 

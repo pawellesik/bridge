@@ -10,7 +10,6 @@ import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
 import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
-import com.example.bridge.bidding.WJ2025.TwoClubs.OpenTwoClubs2;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoDiamondsBid1 extends WJ2025 {
@@ -39,14 +38,14 @@ public class RespondTwoDiamondsBid1 extends WJ2025 {
                 shows(Bid._2H, RESPOND_0_9, betterThan(Suit.Hearts, Suit.Spades), note("pass with hearts"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2H")),
 
 
-                properties(new Call[]{Bid._4D}, OpenTwoDiamonds2::twoDiamonds_4D, true),
-                properties(new Call[]{Bid._4C}, OpenTwoDiamonds2::twoDiamonds_4C, true),
-                properties(new Call[]{Bid._3S}, OpenTwoDiamonds2::twoDiamonds_3S, false),
-                properties(new Call[]{Bid._3H}, OpenTwoDiamonds2::twoDiamonds_3H, false),
-                properties(new Call[]{Bid._3D}, OpenTwoDiamonds2::twoDiamonds_3D, true),
-                properties(new Call[]{Bid._3C}, OpenTwoDiamonds2::twoDiamonds_3C, true),
-                properties(new Call[]{Bid._2NT}, OpenTwoDiamonds2::twoDiamonds_2NT, true),
-                properties(new Call[]{Bid._2S}, OpenTwoDiamonds2::twoDiamonds_2S, true),
+                properties(new Call[]{Bid._4D}, OpenTwoDiamondsBid2::twoDiamonds_4D, true),
+                properties(new Call[]{Bid._4C}, OpenTwoDiamondsBid2::twoDiamonds_4C, true),
+                properties(new Call[]{Bid._3S}, OpenTwoDiamondsBid2::twoDiamonds_3S, false),
+                properties(new Call[]{Bid._3H}, OpenTwoDiamondsBid2::twoDiamonds_3H, false),
+                properties(new Call[]{Bid._3D}, OpenTwoDiamondsBid2::twoDiamonds_3D, true),
+                properties(new Call[]{Bid._3C}, OpenTwoDiamondsBid2::twoDiamonds_3C, true),
+                properties(new Call[]{Bid._2NT}, OpenTwoDiamondsBid2::twoDiamonds_2NT, true),
+                properties(new Call[]{Bid._2S}, OpenTwoDiamondsBid2::twoDiamonds_2S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

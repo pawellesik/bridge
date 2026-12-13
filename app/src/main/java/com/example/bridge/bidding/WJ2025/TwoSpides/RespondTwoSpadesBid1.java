@@ -29,12 +29,12 @@ public class RespondTwoSpadesBid1 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Clubs, 3, 13), shape(Suit.Spades, 0, 2), RESPOND_7_9, note("show you suit, pass with clubs"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3C")),
                 shows(Bid._2NT, RESPOND_15_34, note("forcing question"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3C")),
 
-                properties(new Call[]{Bid._3H}, OpenTwoSpades2::twoSpades_3H, false),
-                properties(new Call[]{Bid._3S}, OpenTwoSpades2::twoSpades_3S, false),
-                properties(new Call[]{Bid._3D}, OpenTwoSpades2::twoSpades_3D, false),
+                properties(new Call[]{Bid._3H}, OpenTwoSpadesBid2::twoSpades_3H, false),
+                properties(new Call[]{Bid._3S}, OpenTwoSpadesBid2::twoSpades_3S, false),
+                properties(new Call[]{Bid._3D}, OpenTwoSpadesBid2::twoSpades_3D, false),
 
-                properties(new Call[]{Bid._3C}, OpenTwoSpades2::twoSpades_3C, false),
-                properties(new Call[]{Bid._2NT}, OpenTwoSpades2::twoSpades_2NT, false),
+                properties(new Call[]{Bid._3C}, OpenTwoSpadesBid2::twoSpades_3C, false),
+                properties(new Call[]{Bid._2NT}, OpenTwoSpadesBid2::twoSpades_2NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

@@ -11,7 +11,7 @@ import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class OpenTwoSpades2 extends WJ2025 {
+public class OpenTwoSpadesBid2 extends WJ2025 {
     public static final HandConstraint OPEN_9_11 = highCardPoints(9, 11);
     public static final HandConstraint OPEN_6_8 = highCardPoints(6, 8);
 

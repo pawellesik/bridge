@@ -9,7 +9,7 @@ import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
 import com.example.bridge.bidding.WJ2025.Diamond.RespondDiamondBid1;
 import com.example.bridge.bidding.WJ2025.Heart.RespondHeartBid1;
-import com.example.bridge.bidding.WJ2025.NoTrump.RespondNoTrump1;
+import com.example.bridge.bidding.WJ2025.NoTrump.RespondNoTrumpBid1;
 import com.example.bridge.bidding.WJ2025.Spade.RespondSpadeBid1;
 import com.example.bridge.bidding.WJ2025.TwoClubs.RespondTwoClubsBid1;
 import com.example.bridge.bidding.WJ2025.TwoDiamods.RespondTwoDiamondsBid1;
@@ -107,7 +107,7 @@ public class OpenWJ2025 extends WJ2025 {
     private static List<CallFeature> open1NT(PositionState ps) {
         List<CallFeature> rules = new ArrayList<>();
         rules.add(shows(Bid._1NT, shape(Suit.Spades, 2, 4), shape(Suit.Hearts, 2, 4), OPEN_15_17, BALANCED, ruleShow(1), id("OpenWJ2025.open1NT 1NT")));
-        rules.add(partnerBids(RespondNoTrump1::oneNT));
+        rules.add(partnerBids(RespondNoTrumpBid1::oneNT));
         return rules;
     }
 

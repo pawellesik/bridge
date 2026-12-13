@@ -3,7 +3,6 @@ package com.example.bridge.bidding.WJ2025.TwoDiamods;
 import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
-import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
@@ -66,7 +65,7 @@ public class RespondTwoDiamondsBid2 extends WJ2025 {
 
                 shows(Bid._3D, note("show you color"), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3D")),
 
-                properties(new Call[]{Bid._3D}, OpenTwoDiamonds3::twoDiamonds_2NT_3C_3D, true),
+                properties(new Call[]{Bid._3D}, OpenTwoDiamondsBid3::twoDiamonds_2NT_3C_3D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

@@ -5,11 +5,9 @@ import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
-import com.example.bridge.bidding.Tools.Range;
 import com.example.bridge.bidding.Tools.Suit;
 import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
-import com.example.bridge.bidding.WJ2025.Spade.OpenSpadeBid2;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoClubsBid1 extends WJ2025 {
@@ -38,10 +36,10 @@ public class RespondTwoClubsBid1 extends WJ2025 {
 
                 shows(Call.PASS, shape(Suit.Clubs, 7, 13), RESPOND_0_7, note("long clubs"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2D")),
 
-                properties(new Call[]{Bid._3D}, OpenTwoClubs2::twoClubs_3D, true),
-                properties(new Call[]{Bid._3C}, OpenTwoClubs2::twoClubs_3C, true),
-                properties(new Call[]{Bid._2NT}, OpenTwoClubs2::twoClubs_2NT, true),
-                properties(new Call[]{Bid._2D}, OpenTwoClubs2::twoClubs_2D, true),
+                properties(new Call[]{Bid._3D}, OpenTwoClubsBid2::twoClubs_3D, true),
+                properties(new Call[]{Bid._3C}, OpenTwoClubsBid2::twoClubs_3C, true),
+                properties(new Call[]{Bid._2NT}, OpenTwoClubsBid2::twoClubs_2NT, true),
+                properties(new Call[]{Bid._2D}, OpenTwoClubsBid2::twoClubs_2D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
         );

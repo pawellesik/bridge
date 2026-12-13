@@ -74,8 +74,8 @@ public class RespondTwoClubsBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._4C, setTrumpColor(Suit.Hearts), betterThan(Suit.Hearts, Suit.Spades), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_3S _4C")),
                 shows(Bid._4D, setTrumpColor(Suit.Spades), betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_3S _4D")),
-                properties(new Call[]{Bid._4C}, OpenTwoClubs3::twoClubs_2NT_3S_4C, true),
-                properties(new Call[]{Bid._4D}, OpenTwoClubs3::twoClubs_2NT_3S_4D, true),
+                properties(new Call[]{Bid._4C}, OpenTwoClubsBid3::twoClubs_2NT_3S_4C, true),
+                properties(new Call[]{Bid._4D}, OpenTwoClubsBid3::twoClubs_2NT_3S_4D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
         );
@@ -89,8 +89,8 @@ public class RespondTwoClubsBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._4NT, setTrumpColor(Suit.Hearts), betterThan(Suit.Hearts, Suit.Spades), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_4C4D _4NT")),
                 shows(Bid._5C, setTrumpColor(Suit.Spades), betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_4C4D _5C")),
-                properties(new Call[]{Bid._4NT}, OpenTwoClubs3::twoClubs_2NT_4C4D_4NT, true),
-                properties(new Call[]{Bid._5C}, OpenTwoClubs3::twoClubs_2NT_4C4D_5C, true),
+                properties(new Call[]{Bid._4NT}, OpenTwoClubsBid3::twoClubs_2NT_4C4D_4NT, true),
+                properties(new Call[]{Bid._5C}, OpenTwoClubsBid3::twoClubs_2NT_4C4D_5C, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -103,7 +103,7 @@ public class RespondTwoClubsBid2 extends WJ2025 {
         choices.addRules(
 
                 shows(Bid._3D, note("second ask"), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_3C _3D")),
-                properties(new Call[]{Bid._3D}, OpenTwoClubs3::twoClubs_2NT_3C_3D, true),
+                properties(new Call[]{Bid._3D}, OpenTwoClubsBid3::twoClubs_2NT_3C_3D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
         );

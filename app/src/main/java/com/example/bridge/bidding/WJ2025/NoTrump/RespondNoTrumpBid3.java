@@ -9,7 +9,7 @@ import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class RespondNoTrump3 extends WJ2025 {
+public class RespondNoTrumpBid3 extends WJ2025 {
 
     public static PositionCalls oneNT_2C_2D_3H_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
