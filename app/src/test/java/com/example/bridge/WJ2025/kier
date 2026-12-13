@@ -87,7 +87,8 @@ pass pass
 [Auction "N"]
 1H Pass 1S Pass
 2H pass 2NT pass
-3D pass 3NT pass
+3D pass 4NT pass
+5C pass 6NT pass
 pass pass
 
 [Event "WJ Deal kier 10"]
@@ -281,7 +282,9 @@ pass pass
 [Deal "N:A.KJ8542..AQJT93 862.K86.AQ4.K753 KQJ7.K.A987.9862 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 1S Pass
-3C pass 5C pass
+3C pass 4NT pass
+5H pass 5NT pass
+6D pass 7C pass
 pass pass
 
 [Event "WJ Deal kier 27"]
@@ -698,7 +701,8 @@ pass pass
 [Auction "N"]
 1H Pass 2C Pass
 2D pass 2S pass
-3NT pass pass pass
+4NT pass 5S pass
+6NT pass pass pass
 
 [Event "WJ Deal kier 72"]
 [Dealer "N"]
@@ -773,7 +777,8 @@ pass pass
 [Deal "N:KQ.KQ978.K65.QJ2 862.K86.AQ4.K753 KQ2.K9.K54.AT876 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2C Pass
-2NT pass 3NT pass
+2NT pass 4NT pass
+5D pass 6NT pass
 pass pass
 
 [Event "WJ Deal kier 80"]
@@ -792,7 +797,9 @@ pass pass
 [Deal "N:KQ.KQ978.KJ762.Q 862.K86.AQ4.K753 KQ2.K9.K547.AT86 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2C Pass
-3D pass 5D pass
+3D pass 4NT pass
+5C pass 5NT pass
+6S pass 7D pass
 pass pass
 
 [Event "WJ Deal kier 82"]
@@ -811,7 +818,8 @@ pass pass
 [Deal "N:KQ63.KQ987.K94.Q 862.K86.AQ4.K753 KQ2.K9.K547.AT86 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2C Pass
-2S pass 3NT pass
+2S pass 4NT pass
+5C pass 6NT pass
 pass pass
 
 [Event "WJ Deal kier 84"]
@@ -820,7 +828,8 @@ pass pass
 [Deal "N:KQ63.KQ987.K94.Q 862.K86.AQ4.K753 KQ2.K9.K5476.AT8 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2D Pass
-2S pass 3NT pass
+2S pass 4NT pass
+5C pass 6NT pass
 pass pass
 
 [Event "WJ Deal kier 85"]
@@ -849,7 +858,8 @@ pass pass
 [Deal "N:K.KQ987.Q6.KQ963 862.K86.AQ4.K753 KQ2.K9.K5476.AT8 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2D Pass
-3C pass 3NT pass
+3C pass 4NT pass
+5C pass 6C pass
 pass pass
 
 [Event "WJ Deal kier 88"]
@@ -869,7 +879,8 @@ pass pass
 [Deal "N:K9.KQ987.Q67.KQ5 862.K86.AQ4.K753 KQ2.K9.K5476.AT8 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2D Pass
-2NT pass 3NT pass
+2NT pass 4NT pass
+5D pass 6NT pass
 pass pass
 
 [Event "WJ Deal kier 90"]
@@ -878,7 +889,8 @@ pass pass
 [Deal "N:KQ59.KQ987.Q67.K 862.K86.AQ4.K753 KQ2.K9.K5476.AT8 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2D Pass
-2S pass 3NT pass
+2S pass 4NT pass
+5C pass 6NT pass
 pass pass
 
 [Event "WJ Deal kier 91"]

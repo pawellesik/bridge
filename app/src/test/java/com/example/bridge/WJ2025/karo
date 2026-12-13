@@ -642,7 +642,8 @@ pass pass
 [Auction "N"]
 1D Pass 1H Pass
 3D Pass 4NT Pass
-5C pass 6NT pass
+5C pass 5NT pass
+6D pass 7NT pass
 pass pass
 
 [Event "WJ Deal karo 71"]
