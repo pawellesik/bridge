@@ -11,6 +11,8 @@ import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoNoTrumpBid2 extends WJ2025 {
+    public static final HandConstraint RESPOND_18_34 = highCardPoints(18, 34);
+    public static final HandConstraint RESPOND_15_17 = highCardPoints(15, 17);
 
     public static PositionCalls twoNoTrump_3H_4S(PositionState ps) {//todo
         PositionCalls choices = new PositionCalls(ps);
@@ -20,6 +22,7 @@ public class RespondTwoNoTrumpBid2 extends WJ2025 {
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;
     }
+
     public static PositionCalls twoNoTrump_3H_4H(PositionState ps) {//todo
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
@@ -29,5 +32,55 @@ public class RespondTwoNoTrumpBid2 extends WJ2025 {
         return choices;
     }
 
+    public static PositionCalls twoNoTrump_3H_4C(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoNoTrump_3H_4D(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoNoTrump_3H_3NT(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoNoTrump_3H_3S(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls twoNoTrump_3S_3NT(PositionState ps) {//todo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._4C, shape(Suit.Clubs, 3, 13), RESPOND_15_17, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _4C")),
+                shows(Bid._4D, shape(Suit.Diamonds, 3, 13), RESPOND_15_17, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _4D")),
+
+                shows(Bid._5C, shape(Suit.Clubs, 3, 13), RESPOND_18_34, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _5C")),
+                shows(Bid._5D, shape(Suit.Diamonds, 3, 13), RESPOND_18_34, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _5D")),
+
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
 
 }
