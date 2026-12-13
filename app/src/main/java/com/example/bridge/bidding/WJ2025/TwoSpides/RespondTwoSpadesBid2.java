@@ -42,7 +42,7 @@ public class RespondTwoSpadesBid2 extends WJ2025 {
     public static PositionCalls twoSpades_2NT_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4D, shape(Suit.Diamonds, 3,13), shape(Suit.Spades, 0, 2), RESPOND_17_34, setTrumpColor(Suit.Clubs), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _4D")),
+                shows(Bid._4D, shape(Suit.Diamonds, 3,13), shape(Suit.Spades, 0, 2), RESPOND_17_34, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _4D")),
                 shows(Bid._3S, shape(Suit.Spades, 3, 13), ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 2), RESPOND_17_34, ruleShow(1), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _3H")),
                 shows(Bid._3S, betterThan(Suit.Spades,  Suit.Diamonds), id("RespondTwoSpadesBid2.twoSpades_2NT_3D _3S")),
