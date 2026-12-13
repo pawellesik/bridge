@@ -159,11 +159,6 @@ public class BlackwoodWJ2025 extends Bidder {
         return false;
     }
 
-    private static boolean hasRealAgreedFit(PositionState ps, Suit suit) {
-        Suit fitSuit = findAnyFitSuit(ps);
-        if (fitSuit != null) return true;
-        else return false;
-    }
 
     private static Suit findAnyFitSuit(PositionState ps) {
         if (ps == null) return null;
@@ -174,7 +169,7 @@ public class BlackwoodWJ2025 extends Bidder {
         if (hs1 == null || hs2 == null) return null;
 
         Suit bestSuit = null;
-        int maxFit = 7;
+        int maxFit = 8;
 
         Suit[] preferredOrder = new Suit[]{Suit.Spades, Suit.Hearts, Suit.Clubs, Suit.Diamonds};
 
@@ -186,7 +181,7 @@ public class BlackwoodWJ2025 extends Bidder {
                 Range shape2 = ss2.getShape();
                 if (shape1 != null && shape2 != null) {
                     int total = shape1.getMin() + shape2.getMin();
-                    if (total > maxFit) {
+                    if (total >= maxFit) {
                         maxFit = total;
                         bestSuit = s;
                     }
