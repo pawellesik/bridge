@@ -19,7 +19,7 @@ public class RespondTwoHeartsBid2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4C, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), RESPOND_17_34, note("strong heart agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4C")),
-                shows(Bid._4D, shape(Suit.Diamonds, 3, 13), setTrumpColor(Suit.Diamonds), RESPOND_17_34, note("strong clubs agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4D")),
+                shows(Bid._4D, shape(Suit.Diamonds, 3, 13), shape(Suit.Hearts, 0, 2), setTrumpColor(Suit.Diamonds), RESPOND_17_34, note("strong clubs agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4D")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -31,7 +31,7 @@ public class RespondTwoHeartsBid2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4D, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), RESPOND_17_34, note("strong heart agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _4D")),
-                shows(Bid._4C, shape(Suit.Clubs, 3, 13), setTrumpColor(Suit.Clubs), RESPOND_17_34, note("strong clubs agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _4C")),
+                shows(Bid._4C, shape(Suit.Clubs, 3, 13), shape(Suit.Hearts, 0, 2), setTrumpColor(Suit.Clubs), RESPOND_17_34, note("strong clubs agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _4C")),
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), note("natural forcing"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _3S")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -46,7 +46,7 @@ public class RespondTwoHeartsBid2 extends WJ2025 {
                 shows(Bid._4D, fit(8), shape(Suit.Hearts, 0, 2), RESPOND_17_34, setTrumpColor(Suit.Clubs), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _4D")),
                 shows(Bid._3H, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _3H")),
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), RESPOND_17_34, ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _3S")),
-                 partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
         return choices;

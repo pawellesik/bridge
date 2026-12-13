@@ -1,4 +1,4 @@
-package com.example.bridge.bidding.WJ2025.TwoSpiders;
+package com.example.bridge.bidding.WJ2025.TwoSpides;
 
 import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
@@ -7,7 +7,7 @@ import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class OpenTwoSpiders2 extends WJ2025 {
+public class OpenTwoSpades3 extends WJ2025 {
     public static final HandConstraint OPEN_9_11 = highCardPoints(9, 11);
     public static final HandConstraint OPEN_6_8 = highCardPoints(6, 8);
 

@@ -59,7 +59,7 @@ public class OpenTwoHearts2 extends WJ2025 {
     public static PositionCalls twoHearts_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3S, OPEN_9_11, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoDiamonds2.twoDiamonds_2NT _3S")),
+                shows(Bid._3S, OPEN_9_11, shape(Suit.Hearts, 5, 13), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoDiamonds2.twoDiamonds_2NT _3S")),
                 shows(Bid._3H, OPEN_9_11, shape(Suit.Hearts, 5, 13), shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoDiamonds2.twoDiamonds_2NT _3H")),
                 shows(Bid._3D, OPEN_6_8, shape(Suit.Hearts, 5, 13), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoDiamonds2.twoHearts_2NT _3D")),
                 shows(Bid._3C, OPEN_6_8, shape(Suit.Hearts, 5, 13), shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoDiamonds2.twoHearts_2NT _3C")),
