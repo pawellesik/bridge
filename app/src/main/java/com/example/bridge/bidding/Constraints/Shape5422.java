@@ -36,8 +36,11 @@ public class Shape5422 {
         public boolean conforms(Call call, PositionState ps, HandSummary hs) {
             if (hs == null || hs.getSuits() == null) return false;
 
-            Suit s5 = getSuit(this.suit5, call);
-            Suit s4 = getSuit(this.suit4, call);
+            Suit s5 = this.suit5;
+            Suit s4 = this.suit4;
+            if (s5 == null && s4 == null) {
+                s5 = getSuit(null, call);
+            }
 
             if (ps != null && ps.hasHand() && hs == ps.getPrivateHandSummary()) {
                 int exact5 = 0;
@@ -97,8 +100,11 @@ public class Shape5422 {
         @Override
         public void showHand(Call call, PositionState ps, HandSummary.ShowState showHand) {
             if (showHand == null || showHand.getSuits() == null) return;
-            Suit s5 = getSuit(this.suit5, call);
-            Suit s4 = getSuit(this.suit4, call);
+            Suit s5 = this.suit5;
+            Suit s4 = this.suit4;
+            if (s5 == null && s4 == null) {
+                s5 = getSuit(null, call);
+            }
 
             for (Suit suit : Suit.values()) {
                 HandSummary.SuitSummary.ShowState ss = showHand.getSuits().get(suit);

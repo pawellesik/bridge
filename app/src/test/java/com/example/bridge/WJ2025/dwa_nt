@@ -69,3 +69,90 @@ pass pass
 3S pass 4H pass
 pass pass
 
+[Event "WJ Deal 2NT 9"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K.5.KT8652.J7642 862.K86.AQ4.K753 AKJ.QJ7642.T6.AK 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3H Pass
+4D pass 5D pass
+pass pass
+
+[Event "WJ Deal 2NT 10"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K.5.KT8652.J7642 862.K86.AQ4.K753 AKJ.AQJ7642.T6.K 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3H Pass
+4D pass 4H pass
+pass pass
+
+[Event "WJ Deal 2NT 11"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K.5.T8652.KJ7642 862.K86.AQ4.K753 AKJ2.AQJ74.T6.K6 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3H Pass
+4C pass pass pass
+
+[Event "WJ Deal 2NT 12"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K5..T8652.KJ7642 862.K86.AQ4.K753 AKJ2.AQJ74.T6.K6 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3H Pass
+4H pass 5C pass
+pass pass
+
+[Event "WJ Deal 2NT 12"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:.K5.T8652.KJ7642 862.K86.AQ4.K753 AKJ2.AQJ74.T6.K6 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3H Pass
+4S pass 5H pass
+pass pass
+
+[Event "WJ Deal 2NT 13"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K5..T8652.KJ7642 862.K86.AQ4.K753 AQJ74.AKJ2.T6.K6 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3H Pass
+4H pass 4S pass
+pass pass
+
+[Event "WJ Deal 2NT 14"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K5..T8652.KJ7642 862.K86.AQ4.K753 AQJ7.AKJ42.T6.K6 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3H Pass
+4H pass 5C pass
+pass pass
+
+[Event "WJ Deal 2NT 15"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K5..T8652.KJ7642 862.K86.AQ4.K753 AQJ7.AKJ42.K6.T6 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3H Pass
+4H pass 5D pass
+pass pass
+
+[Event "WJ Deal 2NT 16"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K5..T8652.KJ7642 862.K86.AQ4.K753 QJ76.AKJ42.K6.T6 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3D Pass
+pass pass pass
+
+[Event "WJ Deal 2NT 17"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:K5..T8652.KJ7642 862.K86.AQ4.K753 QJ76.K.K6.AT6J42 753.5.J742.J9862"]
+[Auction "N"]
+2NT Pass 3C Pass
+pass pass pass
+
