@@ -44,13 +44,13 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._3H, shape(4, 4), shape(Suit.Diamonds, 5, 13), highCardPoints(OPEN_15_17), setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenDiamondBid2.diamond_1H _3H")),
 
                 shows(Bid._3D, shape(6, 13), shape(Suit.Hearts, 0, 2), shape(Suit.Spades, 2, 13), shape(Suit.Clubs, 2, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1H _3D")),
-                shows(Bid._3C, shape(5, 13), shape(Suit.Diamonds, 5, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1H _3C")),
+                shows(Bid._3C, shape(5, 8), shape(Suit.Diamonds, 5, 8), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1H _3C")),
                 shows(Bid._2NT, shape(Suit.Diamonds, 6, 13), shape(Suit.Hearts, 0, 2), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1H _3C")),
                 shows(Bid._2S, shape(Suit.Diamonds, 6, 13), shape(Suit.Hearts, 3, 3), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1H _2S")),
 
                 shows(Bid._2H, shape(4, 4), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1H _2H")),
                 shows(Bid._2D, shape(6, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1H _2H")),
-                shows(Bid._2C, shape(4, 13), shape(Suit.Diamonds, 5, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1H _2C")),
+                shows(Bid._2C, shape(4, 8), shape(Suit.Diamonds, 5, 9), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1H _2C")),
                 shows(Bid._1NT, highCardPoints(openRange14(ps)), shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), ruleShow(1), id("OpenDiamondBid2.diamond_1H _1NT")),
                 shows(Bid._1S, shape(4, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1H _1S")),
 
@@ -91,12 +91,12 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._4C, shape(0, 1), shape(Suit.Spades, 4, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1S _4C")),
                 shows(Bid._3S, shape(4, 4), shape(Suit.Diamonds, 5, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1S _3H")),
                 shows(Bid._3D, shape(6, 13), shape(Suit.Spades, 0, 2), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1S _3D")),
-                shows(Bid._3C, shape(5, 13), shape(Suit.Diamonds, 5, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1S _3C")),
+                shows(Bid._3C, shape(5, 8), shape(Suit.Diamonds, 5, 8), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1S _3C")),
                 shows(Bid._2NT, shape(Suit.Diamonds, 6, 13), shape(Suit.Spades, 0, 2), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1S _3C")),
                 shows(Bid._2S, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 4), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1S _2S")),
 
                 shows(Bid._2D, shape(6, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1S _2H")),
-                shows(Bid._2C, shape(4, 13), shape(Suit.Diamonds, 5, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1S _2C")),
+                shows(Bid._2C, shape(4, 8), shape(Suit.Diamonds, 5, 9), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1S _2C")),
                 shows(Bid._1NT, highCardPoints(openRange14(ps)), shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), ruleShow(1), id("OpenDiamondBid2.diamond_1S _1NT")),
 
                 properties(new Call[]{Bid._1NT}, RespondDiamondBid2::diamond_1S_1NT, true),

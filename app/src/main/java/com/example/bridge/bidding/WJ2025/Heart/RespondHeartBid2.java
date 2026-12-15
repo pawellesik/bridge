@@ -33,7 +33,7 @@ public class RespondHeartBid2 extends WJ2025 {
                 shows(Bid._3S, shape(6, 13), highCardPoints(RESPOND_10_12), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _3S")),
                 shows(Bid._3H, shape(3, 13), highCardPoints(RESPOND_10_12), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _3H")),//to chyba niemozliwe
 
-                shows(Bid._3D, shape(5, 13), shape(Suit.Spades, 5, 13), highCardPoints(RESPOND_12_28), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _3D")),
+                shows(Bid._3D, shape(5, 8), shape(Suit.Spades, 5, 8), highCardPoints(RESPOND_12_28), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _3D")),
 
                 shows(Bid._3C, shape(6, 13), shape(Suit.Spades, 4, 13), highCardPoints(RESPOND_7_9), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _3D")),
 

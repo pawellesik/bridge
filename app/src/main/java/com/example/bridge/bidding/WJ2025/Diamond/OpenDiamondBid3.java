@@ -81,7 +81,7 @@ public class OpenDiamondBid3 extends WJ2025 {
                 shows(Bid._3S, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Hearts, 0, 2), not(stopped(Suit.Spades)), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3S")),
                 shows(Bid._3H, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Hearts, 3, 3), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 4), not(stopped(Suit.Spades)), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3D")),
-                shows(Bid._3C, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 5, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3D")),
+                shows(Bid._3C, shape(Suit.Diamonds, 5, 8), shape(Suit.Clubs, 5, 8), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3D")),
                 shows(Bid._2NT, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), stopped(Suit.Spades), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3D")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -149,7 +149,7 @@ public class OpenDiamondBid3 extends WJ2025 {
                 shows(Bid._3H, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Spades, 0, 2), not(stopped(Suit.Hearts)), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3S")),
                 shows(Bid._3S, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Spades, 3, 3), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 4), not(stopped(Suit.Hearts)), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3D")),
-                shows(Bid._3C, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 5, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3D")),
+                shows(Bid._3C, shape(Suit.Diamonds, 5, 8), shape(Suit.Clubs, 5, 8), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3D")),
                 shows(Bid._2NT, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), stopped(Suit.Hearts), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3D")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 

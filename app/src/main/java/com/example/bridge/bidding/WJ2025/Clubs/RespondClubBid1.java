@@ -10,12 +10,15 @@ import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondClubBid1 extends WJ2025 {
-
+    public static final HandConstraint OPEN_0_6 = highCardPoints(0, 6);
     public static final HandConstraint OPEN_3_6 = highCardPoints(3, 6);
     public static final HandConstraint OPEN_7_9 = highCardPoints(7, 9);
+    public static final HandConstraint OPEN_7_10 = highCardPoints(7, 10);
+    public static final HandConstraint OPEN_7_11 = highCardPoints(7, 11);
     public static final HandConstraint OPEN_9_11 = highCardPoints(9, 11);
     public static final HandConstraint OPEN_11_12 = highCardPoints(11, 12);
     public static final HandConstraint OPEN_13_29 = highCardPoints(13, 29);
+    public static final HandConstraint OPEN_7_29 = highCardPoints(7, 29);
 
 
     public static PositionCalls oneClub(PositionState ps) {
@@ -26,9 +29,16 @@ public class RespondClubBid1 extends WJ2025 {
                 shows(Bid._3D, shape(Suit.Diamonds, 6, 13), DECENT_PLUS_SUIT, OPEN_9_11, ruleShow(1), id("RespondClubBid1.oneClub _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 6, 13), DECENT_PLUS_SUIT, OPEN_9_11, ruleShow(1), id("RespondClubBid1.oneClub _3C")),
                 shows(Bid._2NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), OPEN_11_12, ruleShow(1), id("RespondClubBid1.oneClub _2NT")),
-                shows(Bid._2S, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), OPEN_13_29, ruleShow(1), id("RespondClubBid1.oneClub _2NT")),
-                shows(Bid._2H, shape(Suit.Hearts, 4, 8), shape(Suit.Spades, 5, 9), OPEN_7_9, ruleShow(1), id("RespondClubBid1.oneClub _2NT")),
+                shows(Bid._2S, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), OPEN_13_29, ruleShow(1), id("RespondClubBid1.oneClub _2S")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 8), shape(Suit.Spades, 5, 9), OPEN_7_9, ruleShow(1), id("RespondClubBid1.oneClub _2H")),
+                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), OPEN_13_29, ruleShow(1), id("RespondClubBid1.oneClub _2D")),
+                shows(Bid._1NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), OPEN_7_10, ruleShow(1), id("RespondClubBid1.oneClub _1NT")),
+                shows(Bid._1S, shape(Suit.Spades, 4, 13), OPEN_7_29, ruleShow(1), id("RespondClubBid1.oneClub _1S")),
+                shows(Bid._1H, shape(Suit.Hearts, 4, 13), OPEN_7_29, ruleShow(1), id("RespondClubBid1.oneClub _1H")),
 
+                shows(Bid._1D, OPEN_0_6, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
+                shows(Bid._1D, shape(Suit.Diamonds, 5,13), OPEN_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
+                shows(Bid._1D, shape(Suit.Clubs, 5,13), OPEN_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
 
                 //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)

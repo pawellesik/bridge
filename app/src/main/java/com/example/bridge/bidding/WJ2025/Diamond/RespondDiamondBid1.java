@@ -50,7 +50,7 @@ public class RespondDiamondBid1 extends WJ2025 {
 
                 shows(Bid._2S, highCardPoints(RESPOND_13_28), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2S")),
 
-                shows(Bid._2H, highCardPoints(RESPOND_7_9), shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2H")),
+                shows(Bid._2H, highCardPoints(RESPOND_7_9), shape(Suit.Spades, 5, 9), shape(Suit.Hearts, 4, 8), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2H")),
 
                 shows(Bid._2D, shape(4, 13), highCardPoints(RESPOND_10_28), setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2D")),
 

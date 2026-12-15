@@ -53,28 +53,28 @@ public class OpenWJ2025 extends WJ2025 {
             bids.add(shows(Bid._2S, shape(5, 8), shape(Suit.Diamonds, 5, 8), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
 
             bids.add(shows(Bid._2H, shape(5, 8), shape(Suit.Clubs, 5, 8), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
-            bids.add(shows(Bid._2H, shape(5, 13), shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
+            bids.add(shows(Bid._2H, shape(5, 8), shape(Suit.Diamonds, 5, 8), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
 
             bids.add(shows(Bid._2D, shape(Suit.Spades, 6, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
             bids.add(shows(Bid._2D, shape(Suit.Hearts, 6, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
 
-            bids.add(shows(Bid._2C, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
-            bids.add(shows(Bid._2C, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
+            bids.add(shows(Bid._2C, shape(Suit.Spades, 5, 9), shape(Suit.Hearts, 4, 8), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
+            bids.add(shows(Bid._2C, shape(Suit.Spades, 4, 8), shape(Suit.Hearts, 5, 9), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
 
         } else {
-            bids.add(shows(Bid._2NT, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2NT")));
+            bids.add(shows(Bid._2NT, shape(Suit.Clubs, 5, 8), shape(Suit.Diamonds, 5, 8), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2NT")));
 
-            bids.add(shows(Bid._2S, shape(5, 13), shape(Suit.Clubs, 5, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
-            bids.add(shows(Bid._2S, shape(5, 13), shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
+            bids.add(shows(Bid._2S, shape(5, 8), shape(Suit.Clubs, 5, 8), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
+            bids.add(shows(Bid._2S, shape(5, 8), shape(Suit.Diamonds, 5, 8), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
 
-            bids.add(shows(Bid._2H, shape(5, 13), shape(Suit.Clubs, 5, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
-            bids.add(shows(Bid._2H, shape(5, 13), shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
+            bids.add(shows(Bid._2H, shape(5, 8), shape(Suit.Clubs, 5, 8), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
+            bids.add(shows(Bid._2H, shape(5, 8), shape(Suit.Diamonds, 5, 8), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
 
             bids.add(shows(Bid._2D, shape(Suit.Spades, 6, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
             bids.add(shows(Bid._2D, shape(Suit.Hearts, 6, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
 
-            bids.add(shows(Bid._2C, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
-            bids.add(shows(Bid._2C, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 5, 13), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
+            bids.add(shows(Bid._2C, shape(Suit.Spades, 5, 9), shape(Suit.Hearts, 4, 8), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
+            bids.add(shows(Bid._2C, shape(Suit.Spades, 4, 8), shape(Suit.Hearts, 5, 9), OPEN_BIDDING_8_11, ruleShow(1), id("OpenWJ2025.openSuit _2C")));
 
         }
 

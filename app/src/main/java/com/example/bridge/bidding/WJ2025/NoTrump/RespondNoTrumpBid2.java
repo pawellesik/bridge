@@ -222,11 +222,11 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._3H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3H")),
-                shows(Bid._3S, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3S")),
+                shows(Bid._3H, shape(Suit.Spades, 5, 9), shape(Suit.Hearts, 4, 8), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3H")),
+                shows(Bid._3S, shape(Suit.Hearts, 5, 9), shape(Suit.Spades, 4, 8), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3S")),
 
-                shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 4, 13),  RESPOND_0_8, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _2S")),
-                shows(Bid._2H, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 4, 13), RESPOND_0_8, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _2H")),
+                shows(Bid._2S, shape(Suit.Spades, 5, 9), shape(Suit.Hearts, 4, 8),  RESPOND_0_8, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _2S")),
+                shows(Bid._2H, shape(Suit.Spades, 4, 8), shape(Suit.Hearts, 4, 8), RESPOND_0_8, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _2H")),
 
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2D _3C")),
@@ -251,8 +251,8 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Hearts, 4, 13), RESPOND_10_25, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 4, 13), RESPOND_8_9, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3H")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3D")),
-                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3C")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 9), shape(Suit.Spades, 4, 8), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 9), shape(Suit.Spades, 4, 8), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _3C")),
                 shows(Bid._2NT, shape(Suit.Spades, 4, 4), RESPOND_8_9, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2H _2NT")),
 
                 properties(new Call[]{Bid._3S}, OpenNoTrumpBid3::oneNT_2C_2H_3S, true),
@@ -269,8 +269,8 @@ public class RespondNoTrumpBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 4, 13), RESPOND_8_9, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3S")),
                 shows(Bid._3H, shape(Suit.Spades, 4, 13), RESPOND_10_25, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3H")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3D")),
-                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 13), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3C")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 9), shape(Suit.Hearts, 4, 8), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 9), shape(Suit.Hearts, 4, 8), RESPOND_9_25, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _3C")),
                 shows(Bid._2NT, shape(Suit.Hearts, 4, 4), RESPOND_8_9, ruleShow(1), id("RespondNoTrumpBid1.oneNT_2C_2S _2NT")),
                 properties(new Call[]{Bid._3H}, OpenNoTrumpBid3::oneNT_2C_2S_3H, true),
                 properties(new Call[]{Bid._3S}, OpenNoTrumpBid3::oneNT_2C_2S_3S, false),

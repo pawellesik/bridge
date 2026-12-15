@@ -133,7 +133,7 @@ public class OpenSpadeBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3H, shape(0, 1), shape(Suit.Diamonds, 4, 13), setTrumpColor(Suit.Diamonds), highCardPoints(OPEN_15_17), ruleShow(1), note("splinter"), id("OpenSpadeBid2.spade_2D _3H")),
                 shows(Bid._3S, shape(6, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_2D _3S")),
-                shows(Bid._3C, shape(5, 13), shape(Suit.Spades, 5, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_2D _3C")),
+                shows(Bid._3C, shape(5, 8), shape(Suit.Spades, 5, 8), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_2D _3C")),
                 shows(Bid._3D, shape(4, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_2D _3H")),
                 shows(Bid._2NT, highCardPoints(OPEN_15_17), BALANCED, ruleShow(1), id("OpenSpadeBid2.spade_2D _2NT")),
                 shows(Bid._2H, shape(4, 13), highCardPoints(OPEN_15_17), ruleShow(1), DECENT_PLUS_SUIT, id("OpenSpadeBid2.spade_2D _2H")),
@@ -152,7 +152,7 @@ public class OpenSpadeBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3H, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(OPEN_15_17), ruleShow(1), note("splinter"), id("OpenSpadeBid2.diamond_1H _3H")),
                 shows(Bid._3S, shape(6, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.diamond_1H _3S")),
-                shows(Bid._3D, shape(5, 13), shape(Suit.Spades, 5, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.diamond_1H _3D")),
+                shows(Bid._3D, shape(5, 8), shape(Suit.Spades, 5, 8), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.diamond_1H _3D")),
                 shows(Bid._3C, shape(4, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.diamond_1H _3C")),
                 shows(Bid._2NT, highCardPoints(OPEN_15_17), BALANCED, ruleShow(1), id("OpenSpadeBid2.diamond_1H _2NT")),
                 shows(Bid._2H, shape(4, 13), highCardPoints(OPEN_15_17), ruleShow(1), DECENT_PLUS_SUIT, id("OpenSpadeBid2.diamond_1H _2H")),
@@ -173,16 +173,16 @@ public class OpenSpadeBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3S, shape(6, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_1NT _3S")),
 
-                shows(Bid._3C, shape(5, 13), shape(Suit.Spades, 5, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_1NT _3C")),
-                shows(Bid._3D, shape(5, 13), shape(Suit.Spades, 5, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_1NT _3D")),
+                shows(Bid._3C, shape(5, 8), shape(Suit.Spades, 5, 8), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_1NT _3C")),
+                shows(Bid._3D, shape(5, 8), shape(Suit.Spades, 5, 8), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_1NT _3D")),
 
                 shows(Bid._2NT, shape5332(), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_1NT _3D")),
-                shows(Bid._2H, shape(4, 13), shape(Suit.Spades, 5, 13), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_1NT _2H")),
+                shows(Bid._2H, shape(4, 8), shape(Suit.Spades, 5, 9), highCardPoints(OPEN_15_17), ruleShow(1), id("OpenSpadeBid2.spade_1NT _2H")),
 
                 shows(Bid._2S, shape(6, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenSpadeBid2.spade_1NT _2S")),
 
-                shows(Bid._2C, shape(4, 13), shape(Suit.Spades, 5, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenSpadeBid2.spade_1NT _2C")),
-                shows(Bid._2D, shape(4, 13), shape(Suit.Spades, 5, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenSpadeBid2.spade_1NT _2D")),
+                shows(Bid._2C, shape(4, 8), shape(Suit.Spades, 5, 9), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenSpadeBid2.spade_1NT _2C")),
+                shows(Bid._2D, shape(4, 8), shape(Suit.Spades, 5, 9), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenSpadeBid2.spade_1NT _2D")),
 
                 shows(Call.PASS, shape(4, 13), shape5332(), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenSpadeBid2.spade_1NT _pass")),
 
