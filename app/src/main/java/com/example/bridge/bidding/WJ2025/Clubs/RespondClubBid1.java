@@ -38,10 +38,21 @@ public class RespondClubBid1 extends WJ2025 {
                 shows(Bid._1H, shape(Suit.Hearts, 4, 13), OPEN_7_29, ruleShow(1), id("RespondClubBid1.oneClub _1H")),
 
                 shows(Bid._1D, OPEN_0_6, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
-                shows(Bid._1D, shape(Suit.Diamonds, 5,13), OPEN_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
-                shows(Bid._1D, shape(Suit.Clubs, 5,13), OPEN_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
+                shows(Bid._1D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), OPEN_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
+                shows(Bid._1D, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), OPEN_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
 
-                 properties(new Call[]{Bid._3S}, OpenClubBid2::oneClub_3S, false),
+                properties(new Call[]{Bid._3S}, OpenClubBid2::oneClub_3S, false),
+                properties(new Call[]{Bid._3H}, OpenClubBid2::oneClub_3H, false),
+                properties(new Call[]{Bid._3D}, OpenClubBid2::oneClub_3D, false),
+                properties(new Call[]{Bid._3C}, OpenClubBid2::oneClub_3C, false),
+                properties(new Call[]{Bid._2NT}, OpenClubBid2::oneClub_2NT, false),
+                properties(new Call[]{Bid._2S}, OpenClubBid2::oneClub_2S, false),
+                properties(new Call[]{Bid._2H}, OpenClubBid2::oneClub_2H, false),
+                properties(new Call[]{Bid._2D}, OpenClubBid2::oneClub_2D, false),
+                properties(new Call[]{Bid._1NT}, OpenClubBid2::oneClub_1NT, false),
+                properties(new Call[]{Bid._1S}, OpenClubBid2::oneClub_1S, false),
+                properties(new Call[]{Bid._1H}, OpenClubBid2::oneClub_1H, false),
+                properties(new Call[]{Bid._1D}, OpenClubBid2::oneClub_1D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
