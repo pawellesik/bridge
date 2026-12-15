@@ -7,6 +7,7 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
+import com.example.bridge.bidding.WJ2025.Clubs.RespondClubBid1;
 import com.example.bridge.bidding.WJ2025.Diamond.RespondDiamondBid1;
 import com.example.bridge.bidding.WJ2025.Heart.RespondHeartBid1;
 import com.example.bridge.bidding.WJ2025.NoTrump.RespondNoTrumpBid1;
@@ -46,12 +47,12 @@ public class OpenWJ2025 extends WJ2025 {
     public static Iterable<CallFeature> openSuit(PositionState ps) {
         List<CallFeature> bids = new ArrayList<>();
         if (ps.getSeat() < 3) {
-            bids.add(shows(Bid._2NT, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2NT")));
+            bids.add(shows(Bid._2NT, shape(Suit.Clubs, 5, 8), shape(Suit.Diamonds, 5, 8), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2NT")));
 
-            bids.add(shows(Bid._2S, shape(5, 13), shape(Suit.Clubs, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
-            bids.add(shows(Bid._2S, shape(5, 13), shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
+            bids.add(shows(Bid._2S, shape(5, 8), shape(Suit.Clubs, 5, 8), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
+            bids.add(shows(Bid._2S, shape(5, 8), shape(Suit.Diamonds, 5, 8), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2S")));
 
-            bids.add(shows(Bid._2H, shape(5, 13), shape(Suit.Clubs, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
+            bids.add(shows(Bid._2H, shape(5, 8), shape(Suit.Clubs, 5, 8), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
             bids.add(shows(Bid._2H, shape(5, 13), shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2H")));
 
             bids.add(shows(Bid._2D, shape(Suit.Spades, 6, 13), OPEN_BIDDING_6_11, ruleShow(1), id("OpenWJ2025.openSuit _2D")));
@@ -109,7 +110,7 @@ public class OpenWJ2025 extends WJ2025 {
 
         bids.add(shows(Call.PASS, OPEN_BIDDING_0_10, id("OpenWJ2025.openSuit _PASS")));
 
-
+        bids.add(partnerBids(Bid._1C, RespondClubBid1::oneClub));
         bids.add(partnerBids(Bid._1D, RespondDiamondBid1::oneDiamond));
         bids.add(partnerBids(Bid._1H, RespondHeartBid1::oneHeart));
         bids.add(partnerBids(Bid._1S, RespondSpadeBid1::oneSpade));
@@ -118,7 +119,6 @@ public class OpenWJ2025 extends WJ2025 {
         bids.add(partnerBids(Bid._2H, RespondTwoHeartsBid1::twoHearts));
         bids.add(partnerBids(Bid._2S, RespondTwoSpadesBid1::twoSpades));
         bids.add(partnerBids(Bid._2NT, RespondTwoNoTrumpBid1::twoNoTrump));
-        //1C
         return bids;
     }
 
