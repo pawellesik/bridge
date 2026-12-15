@@ -14,7 +14,7 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenClubBid2 extends WJ2025 {
 
-    public static PositionCalls club_(PositionState ps) {
+    public static PositionCalls oneClub_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(

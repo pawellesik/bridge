@@ -1,6 +1,7 @@
 package com.example.bridge.bidding.WJ2025.Clubs;
 
 import com.example.bridge.bidding.Tools.Bid;
+import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
@@ -40,7 +41,7 @@ public class RespondClubBid1 extends WJ2025 {
                 shows(Bid._1D, shape(Suit.Diamonds, 5,13), OPEN_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
                 shows(Bid._1D, shape(Suit.Clubs, 5,13), OPEN_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
 
-                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                 properties(new Call[]{Bid._3S}, OpenClubBid2::oneClub_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
