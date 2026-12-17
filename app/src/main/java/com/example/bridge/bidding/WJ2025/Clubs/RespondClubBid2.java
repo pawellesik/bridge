@@ -133,6 +133,7 @@ public class RespondClubBid2 extends WJ2025 {
                 shows(Bid._1NT, shape(Suit.Hearts, 0, 3), OPEN_BIDDING_4_6, ruleShow(1), id("RespondClubBid2.oneClub_1D_1S _2D")),
 
                 properties(new Call[]{Bid._1NT}, OpenClubBid3::oneClub_1D_1S_1NT, false),
+                properties(new Call[]{Bid._2C}, OpenClubBid3::oneClub_1D_1S_2C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -155,6 +156,7 @@ public class RespondClubBid2 extends WJ2025 {
                 shows(Bid._1S, shape(Suit.Spades, 4, 13), OPEN_BIDDING_4_6, ruleShow(1), id("RespondClubBid2.oneClub_1D_1H _2D")),
 
                 properties(new Call[]{Bid._1NT}, OpenClubBid3::oneClub_1D_1H_1NT, false),
+                properties(new Call[]{Bid._2C}, OpenClubBid3::oneClub_1D_1H_2C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
