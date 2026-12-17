@@ -37,6 +37,7 @@ import com.example.bridge.bidding.Constraints.SetTrumpSuit;
 import com.example.bridge.bidding.Constraints.Shape;
 import com.example.bridge.bidding.Constraints.Shape4441;
 import com.example.bridge.bidding.Constraints.Shape5422;
+import com.example.bridge.bidding.Constraints.Shape5431;
 import com.example.bridge.bidding.Constraints.Shape6511;
 import com.example.bridge.bidding.Constraints.SumPairAcesAndKings;
 import com.example.bridge.bidding.Constraints.TakeoutSuit;
@@ -690,6 +691,20 @@ public abstract class Bidder {
 
     public static HandConstraint shape6511(Suit suit6, Suit suit5) {
         return new Shape6511.Shows6511(suit6, suit5);
+    }
+
+    public static final HandConstraint SHAPE_5431 = new com.example.bridge.bidding.Constraints.Shape5431.Shows5431();
+
+    public static HandConstraint shape5431() {
+        return SHAPE_5431;
+    }
+
+    public static HandConstraint shape5431(Suit suit5) {
+        return new com.example.bridge.bidding.Constraints.Shape5431.Shows5431(suit5);
+    }
+
+    public static HandConstraint shape5431(Suit suit5, Suit suit4) {
+        return new com.example.bridge.bidding.Constraints.Shape5431.Shows5431(suit5, suit4);
     }
 
     public static HandConstraint longerThan(Suit worse) {

@@ -13,6 +13,9 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 public class RespondClubBid2 extends WJ2025 {
 
     public static final HandConstraint OPEN_BIDDING_9_11 = highCardPoints(9, 11);
+    public static final HandConstraint OPEN_BIDDING_8_11 = highCardPoints(8, 11);
+
+    public static final HandConstraint OPEN_BIDDING_6_11 = highCardPoints(6, 11);
     public static final HandConstraint OPEN_BIDDING_4_6 = highCardPoints(4, 6);
     public static final HandConstraint OPEN_BIDDING_4_8 = highCardPoints(4, 8);
 
@@ -69,7 +72,23 @@ public class RespondClubBid2 extends WJ2025 {
     public static PositionCalls oneClub_1D_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                shows(Bid._4C, shape(Suit.Clubs, 5, 13), OPEN_BIDDING_8_11, ruleShow(1), id("RespondClubBid2.oneClub_1D_2NT _4C")),
+                shows(Bid._4D, shape(Suit.Diamonds, 5, 13), OPEN_BIDDING_8_11, ruleShow(1), id("RespondClubBid2.oneClub_1D_2NT _4D")),
+
+                shows(Bid._3S, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), OPEN_BIDDING_6_11, ruleShow(1), id("RespondClubBid2.oneClub_1D_2NT _3C")),
+                shows(Bid._3S, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 4, 13), OPEN_BIDDING_6_11, ruleShow(1), id("RespondClubBid2.oneClub_1D_2NT _3C")),
+
+
+                shows(Bid._3H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 4), transferSuit(Suit.Spades), note("Spades Transfer"), ruleShow(1), id("RespondClubBid2.oneClub_1D_2NT _3H")),
+                shows(Bid._3D, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 4), transferSuit(Suit.Hearts), note("Hearts Transfer"), ruleShow(1), id("RespondClubBid2.oneClub_1D_2NT _3D")),
+
+                shows(Bid._3C, shape(Suit.Spades, 4, 13), OPEN_BIDDING_4_6, note("Stayman"), ruleShow(1), id("RespondClubBid2.oneClub_1D_2NT _3D")),
+                shows(Bid._3C, shape(Suit.Hearts, 4, 13), OPEN_BIDDING_4_6, note("Stayman"), ruleShow(1), id("RespondClubBid2.oneClub_1D_2NT _3D")),
+
+
+                properties(new Call[]{Bid._3H}, OpenClubBid3::oneClub_1D_2NT_3H, false),
+                properties(new Call[]{Bid._3D}, OpenClubBid3::oneClub_1D_2NT_3D, false),
+                properties(new Call[]{Bid._3C}, OpenClubBid3::oneClub_1D_2NT_3C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -110,6 +129,34 @@ public class RespondClubBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1D_1NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._3H, shape5431(Suit.Hearts), OPEN_BIDDING_4_6, ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _3D")),
+                shows(Bid._3S, shape5431(Suit.Spades), OPEN_BIDDING_4_6, ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _3D")),
+
+                shows(Bid._2H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 3), transferSuit(Suit.Spades), note("Spades Transfer"), ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _2H")),
+                shows(Bid._2D, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 3), transferSuit(Suit.Hearts), note("Hearts Transfer"), ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _2D")),
+
+                shows(Bid._2C, shape(Suit.Spades, 4, 13), note("Stayman"), ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _2C")),
+                shows(Bid._2C, shape(Suit.Hearts, 4, 13), note("Stayman"), ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _2C")),
+
+                shows(Bid._3C, shape(Suit.Diamonds, 6, 13), transferSuit(Suit.Diamonds), note("Diamonds Transfer"), ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _3C")),
+                shows(Bid._2S, shape(Suit.Clubs, 6, 13), transferSuit(Suit.Clubs), note("Clubs Transfer"), ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _2S")),
+
+                shows(Bid._3D, OPEN_BIDDING_4_6, note("invit"), ruleShow(1), id("RespondClubBid2.oneClub_1D_1NT _3D")),
+
+                properties(new Call[]{Bid._2H}, OpenClubBid3::oneClub_1D_1NT_2H, false),
+                properties(new Call[]{Bid._2D}, OpenClubBid3::oneClub_1D_1NT_2D, false),
+                properties(new Call[]{Bid._3C}, OpenClubBid3::oneClub_1D_1NT_3C, false),
+                properties(new Call[]{Bid._2S}, OpenClubBid3::oneClub_1D_1NT_2S, false),
+                properties(new Call[]{Bid._2C}, OpenClubBid3::oneClub_1D_1NT_2C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
