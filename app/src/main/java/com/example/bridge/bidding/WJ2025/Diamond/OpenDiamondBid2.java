@@ -39,8 +39,8 @@ public class OpenDiamondBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3NT, shape(Suit.Diamonds, 7, 13), quality(Suit.Diamonds, SuitQuality.Excellent, SuitQuality.Solid), highCardPoints(BID_14_17), ruleShow(1), id("OpenDiamondBid2.diamond_1H _3NT")),
 
-                shows(Bid._3S, shape(0, 1), shape(Suit.Hearts, 4, 13), highCardPoints(BID_15_17), setTrumpColor(Suit.Hearts), ruleShow(1), note("(splinter)"), id("OpenDiamondBid2.diamond_1H _3S")),
-                shows(Bid._4C, shape(0, 1), shape(Suit.Hearts, 4, 13), highCardPoints(BID_15_17), setTrumpColor(Suit.Hearts), ruleShow(1), note("(splinter)"), id("OpenDiamondBid2.diamond_1H _4C")),
+                shows(Bid._3S, shape(0, 1), shape(Suit.Hearts, 4, 13), highCardPoints(BID_15_17), setTrumpColor(Suit.Hearts), ruleShow(1), note("Splinter"), id("OpenDiamondBid2.diamond_1H _3S")),
+                shows(Bid._4C, shape(0, 1), shape(Suit.Hearts, 4, 13), highCardPoints(BID_15_17), setTrumpColor(Suit.Hearts), ruleShow(1), note("Splinter"), id("OpenDiamondBid2.diamond_1H _4C")),
                 shows(Bid._3H, shape(4, 4), shape(Suit.Diamonds, 5, 13), highCardPoints(BID_15_17), setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenDiamondBid2.diamond_1H _3H")),
 
                 shows(Bid._3D, shape(6, 13), shape(Suit.Hearts, 0, 2), shape(Suit.Spades, 2, 13), shape(Suit.Clubs, 2, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_1H _3D")),
@@ -150,8 +150,8 @@ public class OpenDiamondBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3H, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), note("(splinter)"), id("OpenDiamondBid2.diamond_2C _3H")), //splinter
-                shows(Bid._3S, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), note("(splinter)"), id("OpenDiamondBid2.diamond_2C _3S")), //splinter
+                shows(Bid._3H, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenDiamondBid2.diamond_2C _3H")), //splinter
+                shows(Bid._3S, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenDiamondBid2.diamond_2C _3S")), //splinter
 
                 shows(Bid._3D, shape(6, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_2C _3D")),
                 shows(Bid._3C, shape(3, 13), highCardPoints(BID_15_17), not(hasShortness(0, 1)), setTrumpColor(Suit.Clubs), ruleShow(1), id("OpenDiamondBid2.diamond_2C _3D")),
@@ -190,8 +190,8 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._2H, shape(4, 4), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2D _2H")),
                 shows(Bid._2S, shape(4, 4), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2D _2H")),
 
-                shows(Bid._3H, shape(0, 1), highCardPoints(BID_15_17), ruleShow(1), note("(splinter)"), id("OpenDiamondBid2.diamond_2D _3H")), //splinter
-                shows(Bid._3S, shape(0, 1), highCardPoints(BID_15_17), ruleShow(1), note("(splinter)"), id("OpenDiamondBid2.diamond_2D _3S")), //splinter
+                shows(Bid._3H, shape(0, 1), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenDiamondBid2.diamond_2D _3H")), //splinter
+                shows(Bid._3S, shape(0, 1), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenDiamondBid2.diamond_2D _3S")), //splinter
 
                 shows(Bid._3D, NOT_PAIR_BALANCED, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2D _3D")),
                 shows(Bid._2NT, PAIR_BALANCED, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2D _2NT")),

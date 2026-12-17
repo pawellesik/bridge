@@ -30,9 +30,9 @@ public class RespondHeartBid1 extends WJ2025 {
 
         choices.addRules(
                 //shows(Bid._3NT, shape(Suit.Hearts, 4, 13), highCardPoints(BID_9_14), DECENT_PLUS_SUIT, ruleShow(1), id("RespondHeartBid1.oneHeart _3NT")),
-                shows(Bid._3S, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 0, 1), setTrumpColor(Suit.Hearts), highCardPoints(BID_12_16), ruleShow(1), note("(splinter)"), id("RespondHeartBid1.oneHeart _3S")),
-                shows(Bid._4C, shape(Suit.Hearts, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Hearts), highCardPoints(BID_12_16), ruleShow(1), note("(splinter)"), id("RespondHeartBid1.oneHeart _4C")),
-                shows(Bid._4D, shape(Suit.Hearts, 4, 13), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Hearts), highCardPoints(BID_12_16), ruleShow(1), note("(splinter)"), id("RespondHeartBid1.oneHeart _4D")),
+                shows(Bid._3S, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 0, 1), setTrumpColor(Suit.Hearts), highCardPoints(BID_12_16), ruleShow(1), note("Splinter"), id("RespondHeartBid1.oneHeart _3S")),
+                shows(Bid._4C, shape(Suit.Hearts, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Hearts), highCardPoints(BID_12_16), ruleShow(1), note("Splinter"), id("RespondHeartBid1.oneHeart _4C")),
+                shows(Bid._4D, shape(Suit.Hearts, 4, 13), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Hearts), highCardPoints(BID_12_16), ruleShow(1), note("Splinter"), id("RespondHeartBid1.oneHeart _4D")),
 
                 shows(Bid._4H, highCardPoints(BID_12_14), FIT_8_PLUS, setTrumpColor(Suit.Hearts), id("RespondSpadeBid1.oneHeart _4H")),
 
@@ -48,7 +48,7 @@ public class RespondHeartBid1 extends WJ2025 {
                 shows(Bid._1S, shape(5, 13), highCardPoints(BID_7_28), id("RespondHeartBid1.oneHeart _1S")),
 
                 shows(Bid._2D, shape(5, 13), highCardPoints(BID_15_28),  id("RespondHeartBid1.oneHeart _2D")),
-                shows(Bid._2C, shape(2, 13), highCardPoints(BID_15_28), note("forcing"), id("RespondHeartBid1.oneHeart _2C")),
+                shows(Bid._2C, shape(2, 13), highCardPoints(BID_15_28), note("Forcing"), id("RespondHeartBid1.oneHeart _2C")),
 
                 shows(Bid._1S, shape(4, 13), highCardPoints(BID_7_28), ruleShow(1), id("RespondHeartBid1.oneHeart _1S")),
 

@@ -102,7 +102,7 @@ public class RespondTwoClubsBid2 extends WJ2025 {
 
         choices.addRules(
 
-                shows(Bid._3D, note("second ask"), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_3C _3D")),
+                shows(Bid._3D, note("Second ask"), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_2NT_3C _3D")),
                 properties(new Call[]{Bid._3D}, OpenTwoClubsBid3::twoClubs_2NT_3C_3D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 

@@ -40,8 +40,8 @@ public class RespondHeartBid2 extends WJ2025 {
                 shows(Bid._2S, shape(5, 13), highCardPoints(BID_7_9), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2S")),
                 shows(Bid._2H, shape(3, 13), shape(Suit.Spades, 5, 13), highCardPoints(BID_7_9), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2H")),//to chyba niemozliwe
 
-                shows(Bid._2D, highCardPoints(BID_13_28), note("strong checkback"), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2D")),
-                shows(Bid._2C, highCardPoints(BID_10_12), note("weak checkback"), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2C")),
+                shows(Bid._2D, highCardPoints(BID_13_28), note("Strong checkback"), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2D")),
+                shows(Bid._2C, highCardPoints(BID_10_12), note("Weak checkback"), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2C")),
 
                 properties(new Call[]{Bid._2C}, OpenHeartBid3::heart_1S_1NT_2C, true),
                 properties(new Call[]{Bid._2D}, OpenHeartBid3::heart_1S_1NT_2D, true),
@@ -142,7 +142,7 @@ public class RespondHeartBid2 extends WJ2025 {
                 shows(Bid._2H, fit(), highCardPoints(BID_12_28), ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _2H")),
                 shows(Bid._3C, shape(6, 13), highCardPoints(BID_12_28), ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _3C")),
                 shows(Bid._2S, shape(4, 13), ruleShow(1), DECENT_PLUS_SUIT, highCardPoints(BID_12_28), id("RespondHeartBid2.heart_2C_2D2H _2NT")),
-                shows(Bid._2NT, highCardPoints(BID_12_28), ruleShow(1), note("forcing"), id("RespondHeartBid2.heart_2C_2D2H _2NT")),
+                shows(Bid._2NT, highCardPoints(BID_12_28), ruleShow(1), note("Forcing"), id("RespondHeartBid2.heart_2C_2D2H _2NT")),
                 properties(new Call[]{Bid._2NT}, OpenHeartBid3::heart_2C_2D_2NT, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -156,7 +156,7 @@ public class RespondHeartBid2 extends WJ2025 {
                 shows(Bid._3H, fit(), shape(Suit.Clubs, 5, 13), ruleShow(1), id("RespondHeartBid2.heart_2C_2H _3H")),
                 shows(Bid._3C, shape(6, 13), highCardPoints(BID_12_28), ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _3C")),
                 shows(Bid._2S, shape(4, 13), ruleShow(1), highCardPoints(BID_12_28), id("RespondHeartBid2.heart_2C_2D2H _2S")),
-                shows(Bid._2NT, highCardPoints(BID_12_28), ruleShow(1), note("forcing"), id("RespondHeartBid2.heart_2C_2D2H _2NT")),
+                shows(Bid._2NT, highCardPoints(BID_12_28), ruleShow(1), note("Forcing"), id("RespondHeartBid2.heart_2C_2D2H _2NT")),
                 properties(new Call[]{Bid._2NT}, OpenHeartBid3::heart_2C_2H_2NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -170,7 +170,7 @@ public class RespondHeartBid2 extends WJ2025 {
                 shows(Bid._3H, fit(), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondHeartBid2.heart_2D_2H _3H")),
                 shows(Bid._3D, shape(6, 13), highCardPoints(BID_12_28), ruleShow(1), id("RespondHeartBid2.heart_2D_2H _3D")),
                 shows(Bid._2S, shape(4, 13), ruleShow(1), highCardPoints(BID_12_28), id("RespondHeartBid2.heart_2D_2H _2S")),
-                shows(Bid._2NT, highCardPoints(BID_12_28), ruleShow(1), note("forcing"), id("RespondHeartBid2.heart_2D_2H _2NT")),
+                shows(Bid._2NT, highCardPoints(BID_12_28), ruleShow(1), note("Forcing"), id("RespondHeartBid2.heart_2D_2H _2NT")),
                 properties(new Call[]{Bid._2NT}, OpenHeartBid3::heart_2D_2H_2NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );

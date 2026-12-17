@@ -21,20 +21,20 @@ public class RespondTwoClubsBid1 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3H, shape(Suit.Hearts, 4, 13), BID_8_13, setTrumpColor(Suit.Hearts), note("block"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3H")),
-                shows(Bid._3S, shape(Suit.Spades, 4, 13), BID_8_13, setTrumpColor(Suit.Spades), note("block"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 4, 13), BID_8_13, setTrumpColor(Suit.Hearts), note("Block"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3H")),
+                shows(Bid._3S, shape(Suit.Spades, 4, 13), BID_8_13, setTrumpColor(Suit.Spades), note("Block"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3S")),
 
-                shows(Bid._3D, shape(Suit.Spades, 4, 13), BID_14_16, setTrumpColor(Suit.Spades), note("invit with 4 spades"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3S")),
-                shows(Bid._3C, shape(Suit.Hearts, 4, 13), BID_14_16, setTrumpColor(Suit.Hearts), note("invit with 4 hearts"),  ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3H")),
+                shows(Bid._3D, shape(Suit.Spades, 4, 13), BID_14_16, setTrumpColor(Suit.Spades), note("Invite with 4 spades"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3S")),
+                shows(Bid._3C, shape(Suit.Hearts, 4, 13), BID_14_16, setTrumpColor(Suit.Hearts), note("Invite with 4 hearts"),  ruleShow(1), id("RespondTwoClubsBid1.twoClubs _3H")),
 
-                shows(Bid._2NT, BID_17_34, note("forcing"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2NT")),
+                shows(Bid._2NT, BID_17_34, note("Forcing"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2NT")),
 
-                shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_0_7, setTrumpColor(Suit.Hearts), note("to game"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2H")),
-                shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_0_7, setTrumpColor(Suit.Spades), note("to game"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2S")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_0_7, setTrumpColor(Suit.Hearts), note("To game"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2H")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_0_7, setTrumpColor(Suit.Spades), note("To game"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2S")),
 
-                shows(Bid._2D, BID_8_16, note("ask"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2D")),
+                shows(Bid._2D, BID_8_16, note("Ask"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2D")),
 
-                shows(Call.PASS, shape(Suit.Clubs, 7, 13), BID_0_7, note("long clubs"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2D")),
+                shows(Call.PASS, shape(Suit.Clubs, 7, 13), BID_0_7, note("Long clubs"), ruleShow(1), id("RespondTwoClubsBid1.twoClubs _2D")),
 
                 properties(new Call[]{Bid._3D}, OpenTwoClubsBid2::twoClubs_3D, true),
                 properties(new Call[]{Bid._3C}, OpenTwoClubsBid2::twoClubs_3C, true),

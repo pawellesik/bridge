@@ -20,14 +20,14 @@ public class RespondTwoSpadesBid1 extends WJ2025 {
     public static PositionCalls twoSpades(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 2), BID_10_14, note("natural invite"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3H")),
-                shows(Bid._3S, fit(8), setTrumpColor(Suit.Spades), BID_6_7, note("block"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3S")),
-                shows(Bid._3D, shape(Suit.Spades, 3, 13), setTrumpColor(Suit.Spades), BID_10_14, note("invite with support"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3D")),
+                shows(Bid._3H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 2), BID_10_14, note("Natural invite"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3H")),
+                shows(Bid._3S, fit(8), setTrumpColor(Suit.Spades), BID_6_7, note("Block"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3S")),
+                shows(Bid._3D, shape(Suit.Spades, 3, 13), setTrumpColor(Suit.Spades), BID_10_14, note("Invite with support"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3D")),
 
-                shows(Bid._2H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 2), BID_7_9, note("natural with my color"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3D")),
+                shows(Bid._2H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 2), BID_7_9, note("Natural with my suit"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3D")),
 
-                shows(Bid._3C, shape(Suit.Clubs, 3, 13), shape(Suit.Spades, 0, 2), BID_7_9, note("show you suit, pass with clubs"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3C")),
-                shows(Bid._2NT, BID_15_34, note("forcing question"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3C")),
+                shows(Bid._3C, shape(Suit.Clubs, 3, 13), shape(Suit.Spades, 0, 2), BID_7_9, note("Show your suit, pass with clubs"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3C")),
+                shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondTwoSpadesBid1.twoSpades _3C")),
 
                 properties(new Call[]{Bid._3H}, OpenTwoSpadesBid2::twoSpades_3H, false),
                 properties(new Call[]{Bid._3S}, OpenTwoSpadesBid2::twoSpades_3S, false),

@@ -20,14 +20,14 @@ public class RespondTwoHeartsBid1 extends WJ2025 {
     public static PositionCalls twoHearts(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_10_14, note("natural invite"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3S")),
-                shows(Bid._3H, fit(8), setTrumpColor(Suit.Hearts), BID_6_7, note("block"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3H")),
-                shows(Bid._3D, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), BID_10_14, note("invite with support"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3D")),
+                shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_10_14, note("Natural invite"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3S")),
+                shows(Bid._3H, fit(8), setTrumpColor(Suit.Hearts), BID_6_7, note("Block"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3H")),
+                shows(Bid._3D, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), BID_10_14, note("Invite with support"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3D")),
 
-                shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_7_9, note("natural with my color"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3D")),
+                shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_7_9, note("Natural with my suit"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3D")),
 
-                shows(Bid._3C, shape(Suit.Clubs, 3, 13), shape(Suit.Hearts, 0, 2), BID_7_9, note("show you suit, pass with clubs"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3C")),
-                shows(Bid._2NT, BID_15_34, note("forcing question"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3C")),
+                shows(Bid._3C, shape(Suit.Clubs, 3, 13), shape(Suit.Hearts, 0, 2), BID_7_9, note("Show your suit, pass with clubs"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3C")),
+                shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondTwoHeartsBid1.twoHearts _3C")),
 
                 properties(new Call[]{Bid._3S}, OpenTwoHeartsBid2::twoHearts_3S, false),
                 properties(new Call[]{Bid._3H}, OpenTwoHeartsBid2::twoHearts_3H, false),

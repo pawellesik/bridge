@@ -30,9 +30,9 @@ public class RespondSpadeBid1 extends WJ2025 {
 
         choices.addRules(
                 //shows(Bid._3NT, shape(Suit.Spades, 4, 13), highCardPoints(BID_9_14), DECENT_PLUS_SUIT, ruleShow(1), id("RespondSpadeBid1.oneSpade _3NT")),
-                shows(Bid._4H, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_12_16), ruleShow(1), note("(splinter)"), id("RespondSpadeBid1.oneSpade _4H")),
-                shows(Bid._4C, shape(Suit.Spades, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_12_16), ruleShow(1), note("(splinter)"), id("RespondSpadeBid1.oneSpade _4C")),
-                shows(Bid._4D, shape(Suit.Spades, 4, 13), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_12_16), ruleShow(1), note("(splinter)"), id("RespondSpadeBid1.oneSpade _4D")),
+                shows(Bid._4H, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_12_16), ruleShow(1), note("Splinter"), id("RespondSpadeBid1.oneSpade _4H")),
+                shows(Bid._4C, shape(Suit.Spades, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_12_16), ruleShow(1), note("Splinter"), id("RespondSpadeBid1.oneSpade _4C")),
+                shows(Bid._4D, shape(Suit.Spades, 4, 13), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_12_16), ruleShow(1), note("Splinter"), id("RespondSpadeBid1.oneSpade _4D")),
 
                 shows(Bid._4S, highCardPoints(BID_12_14), FIT_8_PLUS, setTrumpColor(Suit.Spades), id("RespondSpadeBid1.oneSpade _4S")),
 
@@ -47,7 +47,7 @@ public class RespondSpadeBid1 extends WJ2025 {
                 shows(Bid._2H, shape(5, 13), highCardPoints(BID_12_28), ruleShow(1), id("RespondSpadeBid1.oneSpade _2S")),
 
                 shows(Bid._2D, shape(5, 13), highCardPoints(BID_15_28), id("RespondSpadeBid1.oneSpade _2D")),
-                shows(Bid._2C, shape(2, 13), highCardPoints(BID_15_28), note("forcing"), id("RespondSpadeBid1.oneSpade _2C")),
+                shows(Bid._2C, shape(2, 13), highCardPoints(BID_15_28), note("Forcing"), id("RespondSpadeBid1.oneSpade _2C")),
 
                 shows(Bid._2D, shape(5, 13), highCardPoints(BID_12_28), ruleShow(1), id("RespondSpadeBid1.oneSpade _2D")),
 

@@ -38,9 +38,9 @@ public class RespondDiamondBid1 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), highCardPoints(BID_13_16), PAIR_BALANCED, stopped(Suit.Clubs), ruleShow(1), id("RespondDiamondBid1.oneDiamond _3NT")),
 
-                shows(Bid._3H, shape(Suit.Diamonds, 4, 13), shape(Suit.Hearts, 0, 1), setTrumpColor(Suit.Diamonds), highCardPoints(BID_13_16), ruleShow(1), note("(splinter)"), id("RespondDiamondBid1.oneDiamond _3H")),
-                shows(Bid._3S, shape(Suit.Diamonds, 4, 13), shape(Suit.Spades, 0, 1), setTrumpColor(Suit.Diamonds), highCardPoints(BID_13_16), ruleShow(1), note("(splinter)"), id("RespondDiamondBid1.oneDiamond _3S")),
-                shows(Bid._4C, shape(Suit.Diamonds, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Diamonds), highCardPoints(BID_13_16), ruleShow(1), note("(splinter)"), id("RespondDiamondBid1.oneDiamond _4C")),
+                shows(Bid._3H, shape(Suit.Diamonds, 4, 13), shape(Suit.Hearts, 0, 1), setTrumpColor(Suit.Diamonds), highCardPoints(BID_13_16), ruleShow(1), note("Splinter"), id("RespondDiamondBid1.oneDiamond _3H")),
+                shows(Bid._3S, shape(Suit.Diamonds, 4, 13), shape(Suit.Spades, 0, 1), setTrumpColor(Suit.Diamonds), highCardPoints(BID_13_16), ruleShow(1), note("Splinter"), id("RespondDiamondBid1.oneDiamond _3S")),
+                shows(Bid._4C, shape(Suit.Diamonds, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Diamonds), highCardPoints(BID_13_16), ruleShow(1), note("Splinter"), id("RespondDiamondBid1.oneDiamond _4C")),
 
                 shows(Bid._3D, shape(4, 13), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), highCardPoints(BID_7_9), ruleShow(1), id("RespondDiamondBid1.oneDiamond _3D")),
 

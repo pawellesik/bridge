@@ -105,8 +105,8 @@ public class OpenSpadeBid2 extends WJ2025 {
                 shows(Bid._4H, fit(), highCardPoints(openRange14(ps)), shape(Suit.Diamonds, 2, 13), shape(Suit.Clubs, 2, 13), setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenSpadeBid2.spade_2H _4H")),
                 //shows(Bid._4H, fit(), highCardPoints(BID_12_14), setTrumpColor(Suit.Hearts), id("OpenSpadeBid2.spade_2H _4H")),
 
-                shows(Bid._4C, shape(Suit.Hearts, 4, 13), highCardPoints(BID_15_17), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Hearts), ruleShow(1), note("splinter"), id("OpenSpadeBid2.spade_2H _4C")),
-                shows(Bid._4D, shape(Suit.Hearts, 4, 13), highCardPoints(BID_15_17), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Hearts), ruleShow(1), note("splinter"), id("OpenSpadeBid2.spade_2H _4C")),
+                shows(Bid._4C, shape(Suit.Hearts, 4, 13), highCardPoints(BID_15_17), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Hearts), ruleShow(1), note("Splinter"), id("OpenSpadeBid2.spade_2H _4C")),
+                shows(Bid._4D, shape(Suit.Hearts, 4, 13), highCardPoints(BID_15_17), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Hearts), ruleShow(1), note("Splinter"), id("OpenSpadeBid2.spade_2H _4C")),
 
                 shows(Bid._3NT, shape(Suit.Hearts, 3, 13), highCardPoints(openRange14(ps)), shape(Suit.Diamonds, 0, 1), ruleShow(1), id("OpenSpadeBid2.spade_2H _3NT")),
                 shows(Bid._3NT, shape(Suit.Hearts, 3, 13), highCardPoints(openRange14(ps)), shape(Suit.Clubs, 0, 1), ruleShow(1), id("OpenSpadeBid2.spade_2H _3NT")),
@@ -131,7 +131,7 @@ public class OpenSpadeBid2 extends WJ2025 {
     public static PositionCalls spade_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, shape(0, 1), shape(Suit.Diamonds, 4, 13), setTrumpColor(Suit.Diamonds), highCardPoints(BID_15_17), ruleShow(1), note("splinter"), id("OpenSpadeBid2.spade_2D _3H")),
+                shows(Bid._3H, shape(0, 1), shape(Suit.Diamonds, 4, 13), setTrumpColor(Suit.Diamonds), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenSpadeBid2.spade_2D _3H")),
                 shows(Bid._3S, shape(6, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenSpadeBid2.spade_2D _3S")),
                 shows(Bid._3C, shape(5, 8), shape(Suit.Spades, 5, 8), highCardPoints(BID_15_17), ruleShow(1), id("OpenSpadeBid2.spade_2D _3C")),
                 shows(Bid._3D, shape(4, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenSpadeBid2.spade_2D _3H")),
@@ -150,7 +150,7 @@ public class OpenSpadeBid2 extends WJ2025 {
     public static PositionCalls spade_2C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), note("splinter"), id("OpenSpadeBid2.diamond_1H _3H")),
+                shows(Bid._3H, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenSpadeBid2.diamond_1H _3H")),
                 shows(Bid._3S, shape(6, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenSpadeBid2.diamond_1H _3S")),
                 shows(Bid._3D, shape(5, 8), shape(Suit.Spades, 5, 8), highCardPoints(BID_15_17), ruleShow(1), id("OpenSpadeBid2.diamond_1H _3D")),
                 shows(Bid._3C, shape(4, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenSpadeBid2.diamond_1H _3C")),

@@ -63,7 +63,7 @@ public class RespondTwoDiamondsBid2 extends WJ2025 {
                 shows(Bid._4D, shape(Suit.Diamonds, 7, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _4D")),
                 shows(Bid._4C, shape(Suit.Clubs, 7, 13), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _4C")),
 
-                shows(Bid._3D, note("show you color"), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3D")),
+                shows(Bid._3D, note("Show your suit"), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3D")),
 
                 properties(new Call[]{Bid._3D}, OpenTwoDiamondsBid3::twoDiamonds_2NT_3C_3D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)

@@ -103,7 +103,7 @@ public class OpenHeartBid2 extends WJ2025 {
     public static PositionCalls heart_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3S, shape(0, 1), shape(Suit.Diamonds, 4, 13), setTrumpColor(Suit.Diamonds), highCardPoints(BID_15_17), ruleShow(1), note("splinter"), id("OpenHeartBid2.heart_2D _3S")),
+                shows(Bid._3S, shape(0, 1), shape(Suit.Diamonds, 4, 13), setTrumpColor(Suit.Diamonds), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenHeartBid2.heart_2D _3S")),
                 shows(Bid._3H, shape(6, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid2.heart_2D _3H")),
                 shows(Bid._3C, shape(5, 8), shape(Suit.Hearts, 5, 8), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid2.heart_2D _3C")),
                 shows(Bid._3D, shape(4, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid2.heart_2D _3H")),
@@ -122,7 +122,7 @@ public class OpenHeartBid2 extends WJ2025 {
     public static PositionCalls heart_2C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3S, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), note("splinter"), id("OpenHeartBid2.diamond_1H _3S")),
+                shows(Bid._3S, shape(0, 1), shape(Suit.Clubs, 4, 13), setTrumpColor(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenHeartBid2.diamond_1H _3S")),
                 shows(Bid._3H, shape(6, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid2.diamond_1H _3H")),
                 shows(Bid._3D, shape(5, 8), shape(Suit.Hearts, 5, 8), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid2.diamond_1H _3H")),
                 shows(Bid._3C, shape(4, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid2.diamond_1H _3C")),
@@ -169,8 +169,8 @@ public class OpenHeartBid2 extends WJ2025 {
     public static PositionCalls heart_1S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4C, shape(Suit.Spades, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_15_17), ruleShow(1), note("(splinter)"), id("OpenHeartBid2.heart_1S _4C")),
-                shows(Bid._4D, shape(Suit.Spades, 4, 13), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_15_17), ruleShow(1), note("(splinter)"), id("OpenHeartBid2.heart_1S _4D")),
+                shows(Bid._4C, shape(Suit.Spades, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenHeartBid2.heart_1S _4C")),
+                shows(Bid._4D, shape(Suit.Spades, 4, 13), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Spades), highCardPoints(BID_15_17), ruleShow(1), note("Splinter"), id("OpenHeartBid2.heart_1S _4D")),
 
                 shows(Bid._3S, fit(), highCardPoints(BID_15_17), setTrumpColor(Suit.Spades), ruleShow(1), id("OpenHeartBid2.heart_1S _3S")),
 

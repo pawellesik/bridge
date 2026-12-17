@@ -12,7 +12,7 @@ public class RespondTwoHeartsBid3 extends WJ2025 {
     public static PositionCalls twoHearts(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                //shows(Bid._2H, BID_0_9, betterThan(Suit.Hearts, Suit.Spades), note("pass with hearts"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2H")),
+                //shows(Bid._2H, BID_0_9, betterThan(Suit.Hearts, Suit.Spades), note("Pass with hearts"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2H")),
                 //properties(new Call[]{Bid._2S}, OpenTwoDiamonds2::twoDiamonds_2S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
