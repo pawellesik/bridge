@@ -11,10 +11,9 @@ import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondClubBid2 extends WJ2025 {
-
+    public static final HandConstraint OPEN_BIDDING_5_6 = highCardPoints(5, 6);
     public static final HandConstraint OPEN_BIDDING_9_11 = highCardPoints(9, 11);
     public static final HandConstraint OPEN_BIDDING_8_11 = highCardPoints(8, 11);
-
     public static final HandConstraint OPEN_BIDDING_6_11 = highCardPoints(6, 11);
     public static final HandConstraint OPEN_BIDDING_4_6 = highCardPoints(4, 6);
     public static final HandConstraint OPEN_BIDDING_4_8 = highCardPoints(4, 8);
@@ -118,7 +117,13 @@ public class RespondClubBid2 extends WJ2025 {
     public static PositionCalls oneClub_1D_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                shows(Bid._3H, shape(Suit.Hearts, 5, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid2.oneClub_1D_2D _3H")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid2.oneClub_1D_2D _3H")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid2.oneClub_1D_2D _3H")),
+                shows(Bid._2S, shape(Suit.Spades, 5, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid2.oneClub_1D_2D _3H")),
+                shows(Bid._2NT, BALANCED, OPEN_BIDDING_5_6, ruleShow(1), id("RespondClubBid2.oneClub_1D_2D _3H")),
+                shows(Bid._2H, note("nothing interesting"), ruleShow(1), id("RespondClubBid2.oneClub_1D_2D _3H")),
+
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
