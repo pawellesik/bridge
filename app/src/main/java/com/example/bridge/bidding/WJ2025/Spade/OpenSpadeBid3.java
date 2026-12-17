@@ -12,9 +12,9 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenSpadeBid3 extends WJ2025 {
 
-    public static final Range OPEN_12_14 = new Range(12, 14);
-    public static final Range OPEN_15_17 = new Range(15, 17);
-    public static final Range OPEN_12_17 = new Range(12, 17);
+    public static final Range BID_12_14 = new Range(12, 14);
+    public static final Range BID_15_17 = new Range(15, 17);
+    public static final Range BID_12_17 = new Range(12, 17);
 
     public static PositionCalls spade_2C_2D_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);

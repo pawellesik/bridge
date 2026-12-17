@@ -12,8 +12,8 @@ import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenTwoSpadesBid2 extends WJ2025 {
-    public static final HandConstraint OPEN_9_11 = highCardPoints(9, 11);
-    public static final HandConstraint OPEN_6_8 = highCardPoints(6, 8);
+    public static final HandConstraint BID_9_11 = highCardPoints(9, 11);
+    public static final HandConstraint BID_6_8 = highCardPoints(6, 8);
 
     public static PositionCalls twoSpades_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -58,10 +58,10 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
     public static PositionCalls twoSpades_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3S, OPEN_9_11, shape(Suit.Spades, 5, 8), shape(Suit.Diamonds, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3S")),
-                shows(Bid._3H, OPEN_9_11, shape(Suit.Spades, 5, 8), shape(Suit.Clubs, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3H")),
-                shows(Bid._3D, OPEN_6_8, shape(Suit.Spades, 5, 8), shape(Suit.Diamonds, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3D")),
-                shows(Bid._3C, OPEN_6_8, shape(Suit.Spades, 5, 8), shape(Suit.Clubs, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3C")),
+                shows(Bid._3S, BID_9_11, shape(Suit.Spades, 5, 8), shape(Suit.Diamonds, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3S")),
+                shows(Bid._3H, BID_9_11, shape(Suit.Spades, 5, 8), shape(Suit.Clubs, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3H")),
+                shows(Bid._3D, BID_6_8, shape(Suit.Spades, 5, 8), shape(Suit.Diamonds, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3D")),
+                shows(Bid._3C, BID_6_8, shape(Suit.Spades, 5, 8), shape(Suit.Clubs, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3C")),
 
                 properties(new Call[]{Bid._3S}, RespondTwoSpadesBid2::twoSpades_2NT_3S, true),
                 properties(new Call[]{Bid._3H}, RespondTwoSpadesBid2::twoSpades_2NT_3H, true),

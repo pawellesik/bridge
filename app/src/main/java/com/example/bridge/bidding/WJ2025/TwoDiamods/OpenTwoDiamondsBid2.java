@@ -11,8 +11,8 @@ import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenTwoDiamondsBid2 extends WJ2025 {
-    public static final HandConstraint OPEN_9_11 = highCardPoints(9, 11);
-    public static final HandConstraint OPEN_6_8 = highCardPoints(6, 8);
+    public static final HandConstraint BID_9_11 = highCardPoints(9, 11);
+    public static final HandConstraint BID_6_8 = highCardPoints(6, 8);
 
     public static PositionCalls twoDiamonds_4D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -60,10 +60,10 @@ public class OpenTwoDiamondsBid2 extends WJ2025 {
     public static PositionCalls twoDiamonds_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4S, shape(Suit.Spades, 6, 13), OPEN_9_11, id("OpenTwoDiamondsBid2.twoDiamonds_3D _4S")),
-                shows(Bid._4H, shape(Suit.Hearts, 6, 13), OPEN_9_11, id("OpenTwoDiamondsBid2.twoDiamonds_3D _4H")),
-                shows(Bid._3S, shape(Suit.Spades, 6, 13), OPEN_6_8, id("OpenTwoDiamondsBid2.twoDiamonds_3D _3S")),
-                shows(Bid._3H, shape(Suit.Hearts, 6, 13), OPEN_6_8, id("OpenTwoDiamondsBid2.twoDiamonds_3D _3H")),
+                shows(Bid._4S, shape(Suit.Spades, 6, 13), BID_9_11, id("OpenTwoDiamondsBid2.twoDiamonds_3D _4S")),
+                shows(Bid._4H, shape(Suit.Hearts, 6, 13), BID_9_11, id("OpenTwoDiamondsBid2.twoDiamonds_3D _4H")),
+                shows(Bid._3S, shape(Suit.Spades, 6, 13), BID_6_8, id("OpenTwoDiamondsBid2.twoDiamonds_3D _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 6, 13), BID_6_8, id("OpenTwoDiamondsBid2.twoDiamonds_3D _3H")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -87,9 +87,9 @@ public class OpenTwoDiamondsBid2 extends WJ2025 {
     public static PositionCalls twoDiamonds_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3C, OPEN_9_11, ruleShow(1), id("OpenTwoDiamondsBid2.twoDiamonds_2NT _3C")),
-                shows(Bid._3D, OPEN_6_8, shape(Suit.Hearts, 6, 13), ruleShow(1), id("OpenTwoDiamondsBid2.twoDiamonds_2NT _3D")),
-                shows(Bid._3H, OPEN_6_8, shape(Suit.Spades, 6, 13), ruleShow(1), id("OpenTwoDiamondsBid2.twoDiamonds_2NT _3H")),
+                shows(Bid._3C, BID_9_11, ruleShow(1), id("OpenTwoDiamondsBid2.twoDiamonds_2NT _3C")),
+                shows(Bid._3D, BID_6_8, shape(Suit.Hearts, 6, 13), ruleShow(1), id("OpenTwoDiamondsBid2.twoDiamonds_2NT _3D")),
+                shows(Bid._3H, BID_6_8, shape(Suit.Spades, 6, 13), ruleShow(1), id("OpenTwoDiamondsBid2.twoDiamonds_2NT _3H")),
 
                 properties(new Call[]{Bid._3C}, RespondTwoDiamondsBid2::twoDiamonds_2NT_3C, true),
                 properties(new Call[]{Bid._3D}, RespondTwoDiamondsBid2::twoDiamonds_2NT_3D, true),

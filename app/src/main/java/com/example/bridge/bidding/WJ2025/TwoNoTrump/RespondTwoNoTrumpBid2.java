@@ -12,8 +12,8 @@ import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoNoTrumpBid2 extends WJ2025 {
-    public static final HandConstraint RESPOND_18_34 = highCardPoints(18, 34);
-    public static final HandConstraint RESPOND_15_17 = highCardPoints(15, 17);
+    public static final HandConstraint BID_18_34 = highCardPoints(18, 34);
+    public static final HandConstraint BID_15_17 = highCardPoints(15, 17);
 
     public static PositionCalls twoNoTrump_3H_4S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -102,11 +102,11 @@ public class RespondTwoNoTrumpBid2 extends WJ2025 {
     public static PositionCalls twoNoTrump_3S_3NT(PositionState ps) {//todo
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4C, shape(Suit.Clubs, 3, 13), RESPOND_15_17, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _4C")),
-                shows(Bid._4D, shape(Suit.Diamonds, 3, 13), RESPOND_15_17, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _4D")),
+                shows(Bid._4C, shape(Suit.Clubs, 3, 13), BID_15_17, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _4C")),
+                shows(Bid._4D, shape(Suit.Diamonds, 3, 13), BID_15_17, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _4D")),
 
-                shows(Bid._5C, shape(Suit.Clubs, 3, 13), RESPOND_18_34, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _5C")),
-                shows(Bid._5D, shape(Suit.Diamonds, 3, 13), RESPOND_18_34, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _5D")),
+                shows(Bid._5C, shape(Suit.Clubs, 3, 13), BID_18_34, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _5C")),
+                shows(Bid._5D, shape(Suit.Diamonds, 3, 13), BID_18_34, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _5D")),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
