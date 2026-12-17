@@ -32,7 +32,7 @@ public class RespondTwoDiamondsBid1 extends WJ2025 {
                 shows(Bid._3D, BID_10_14, shape(Suit.Spades, 2, 13), shape(Suit.Hearts, 2, 13), note("Invite with support for both majors"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _3D")),
                 shows(Bid._3C, BID_10_14, note("Show your suit with a transfer"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _3C")),
 
-                shows(Bid._2NT, BID_15_34, note("Forcing bid"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2NT")),
+                shows(Bid._2NT, BID_15_34, note("Forcing"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2NT")),
 
                 shows(Bid._2S, BID_0_9, betterThan(Suit.Spades, Suit.Hearts), note("Pass with spades"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2S")),
                 shows(Bid._2H, BID_0_9, betterThan(Suit.Hearts, Suit.Spades), note("Pass with hearts"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2H")),
