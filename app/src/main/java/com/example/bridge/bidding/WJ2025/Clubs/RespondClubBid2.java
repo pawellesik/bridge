@@ -335,7 +335,7 @@ public class RespondClubBid2 extends WJ2025 {
         return choices;
     }
 
-    public static PositionCalls oneClub_1H_1S(PositionState ps) {
+    public static PositionCalls oneClub_1H_1S(PositionState ps) {//todo
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._1NT, ruleShow(1), id("RespondClubBid2.oneClub_1H_1S _1NT")),
