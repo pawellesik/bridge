@@ -36,7 +36,7 @@ public class PositionState {
     }
 
     public boolean isForcedToBid() {
-        return pairState.isForcedToBid(this) && !getRHO().isPassed(); // C# says !RightHandOpponent._bids.Last().Equals(Call.Pass)
+        return pairState.isForcedToBid(this) ;//&& !getRHO().isPassed(); // C# says !RightHandOpponent._bids.Last().Equals(Call.Pass) plesik, w sumie i tak nie uzywam
     }
 
     public boolean isPassed() {

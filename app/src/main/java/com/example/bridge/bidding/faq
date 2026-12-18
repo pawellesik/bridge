@@ -138,3 +138,5 @@ choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
 decentPlusSuit(Suit.Diamonds),
 partner(new Shape.HasMinShape(Suit.Hearts, 6))
 transferSuit(Suit.Spades)
+
+IS_FORCED_TO_BID można użyć jako parametr gdy tam true w properties
