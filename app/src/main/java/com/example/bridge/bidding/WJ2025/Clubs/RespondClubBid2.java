@@ -338,7 +338,8 @@ public class RespondClubBid2 extends WJ2025 {
     public static PositionCalls oneClub_1H_1S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                shows(Bid._1NT, ruleShow(1), id("RespondClubBid2.oneClub_1H_1S _1NT")),
+                properties(new Call[]{Bid._1NT}, OpenClubBid3::oneClub_1H_1S_1NT, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

@@ -182,4 +182,15 @@ public class OpenClubBid3 extends WJ2025 {
         return choices;
     }
 
+    public static PositionCalls oneClub_1H_1S_1NT(PositionState ps) { //tpodo
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._3D, shape(Suit.Hearts, 2, 3), shape(Suit.Spades, 2, 3), ruleShow(1), id("OpenClubBid3.oneClub_1D_2NT_3C _3D")),
+                //properties(new Call[]{Bid._3S}, RespondClubBid4::oneClub_1D_2NT_3C_3S, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
 }
