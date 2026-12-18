@@ -13,10 +13,13 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 public class RespondClubBid2 extends WJ2025 {
     public static final HandConstraint BID_5_6 = highCardPoints(5, 6);
     public static final HandConstraint BID_9_11 = highCardPoints(9, 11);
+    public static final HandConstraint BID_7_9 = highCardPoints(7, 9);
+    public static final HandConstraint BID_10_12 = highCardPoints(10, 12);
     public static final HandConstraint BID_8_11 = highCardPoints(8, 11);
     public static final HandConstraint BID_6_11 = highCardPoints(6, 11);
     public static final HandConstraint BID_4_6 = highCardPoints(4, 6);
     public static final HandConstraint BID_4_8 = highCardPoints(4, 8);
+    public static final HandConstraint BID_13_29 = highCardPoints(13, 29);
 
     public static PositionCalls oneClub_1D_4C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -335,10 +338,19 @@ public class RespondClubBid2 extends WJ2025 {
         return choices;
     }
 
-    public static PositionCalls oneClub_1H_1S(PositionState ps) {//todo
+    public static PositionCalls oneClub_1H_1S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
+                shows(Bid._3C, shape(Suit.Clubs, 6, 13), BID_7_9, ruleShow(1), id("RespondClubBid2.oneClub_1H_1S _3C")),
+                shows(Bid._2D, shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_13_29, note("Strong checkback"), ruleShow(1), id("RespondClubBid2.oneClub_1H_1S _2D")),
+                shows(Bid._2C, shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid2.oneClub_1H_1S _2C")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_7_9, id("RespondClubBid2.oneClub_1H_1S _2S")),
                 shows(Bid._1NT, ruleShow(1), id("RespondClubBid2.oneClub_1H_1S _1NT")),
+
+                properties(new Call[]{Bid._3C}, OpenClubBid3::oneClub_1H_1S_3C, true),
+                properties(new Call[]{Bid._2D}, OpenClubBid3::oneClub_1H_1S_2D, true),
+                properties(new Call[]{Bid._2C}, OpenClubBid3::oneClub_1H_1S_2C, true),
+                properties(new Call[]{Bid._2S}, OpenClubBid3::oneClub_1H_1S_2S, true),
                 properties(new Call[]{Bid._1NT}, OpenClubBid3::oneClub_1H_1S_1NT, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
