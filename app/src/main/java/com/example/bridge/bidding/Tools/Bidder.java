@@ -35,6 +35,7 @@ import com.example.bridge.bidding.Constraints.RuleOf17;
 import com.example.bridge.bidding.Constraints.RuleOf9;
 import com.example.bridge.bidding.Constraints.SetTrumpSuit;
 import com.example.bridge.bidding.Constraints.Shape;
+import com.example.bridge.bidding.Constraints.Shape4333;
 import com.example.bridge.bidding.Constraints.Shape4441;
 import com.example.bridge.bidding.Constraints.Shape5422;
 import com.example.bridge.bidding.Constraints.Shape5431;
@@ -705,6 +706,16 @@ public abstract class Bidder {
 
     public static HandConstraint shape5431(Suit suit5, Suit suit4) {
         return new com.example.bridge.bidding.Constraints.Shape5431.Shows5431(suit5, suit4);
+    }
+
+    public static final HandConstraint SHAPE_4333 = new Shape4333.Shows4333();
+
+    public static HandConstraint shape4333() {
+        return SHAPE_4333;
+    }
+
+    public static HandConstraint shape4333(Suit fourCardSuit) {
+        return new Shape4333.Shows4333(fourCardSuit);
     }
 
     public static HandConstraint longerThan(Suit worse) {

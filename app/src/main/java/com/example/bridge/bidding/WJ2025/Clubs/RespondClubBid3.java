@@ -1,5 +1,6 @@
 package com.example.bridge.bidding.WJ2025.Clubs;
 
+import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
@@ -303,13 +304,20 @@ public class RespondClubBid3 extends WJ2025 {
 
     public static PositionCalls oneClub_1H_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4D, shape(Suit.Diamonds, 0, 1), BID_15_28, note("Splinter"), ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _4D")),
                 shows(Bid._4C, shape(Suit.Clubs, 0, 1), BID_15_28, note("Splinter"), ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _4D")),
                 shows(Bid._3S, shape(Suit.Spades, 0, 1), BID_15_28, note("Splinter"), ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _3S")),
-                shows(Bid._3NT, shape4333(Suit.Hearts), ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _3NT")),
+                shows(Bid._3NT, shape4333(Suit.Hearts), ruleShow(1), BID_11_28, id("RespondClubBid2.oneClub_1H_2H _3NT")),
+                shows(Bid._3H, BID_10_12, note("Invite"), ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _3H")),
+                shows(Bid._2NT, BALANCED, BID_11_28, ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _2NT")),
 
-
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), BID_11_28, ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _3D")),
+                shows(Bid._3C, shape(Suit.Diamonds, 5, 13), BID_11_28, ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _3C")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_11_28, ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _2S")),
+                properties(new Call[]{Bid._2NT}, OpenClubBid4::oneClub_1H_2H_2NT, false),
+                shows(Call.PASS), BID_7_10, ruleShow(1), id("RespondClubBid2.oneClub_1H_2H _pass"),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
