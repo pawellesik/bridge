@@ -292,16 +292,6 @@ public class RespondClubBid3 extends WJ2025 {
         return choices;
     }
 
-    public static PositionCalls oneClub_1H_2S(PositionState ps) {
-        PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(
-                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
-        );
-        choices.addRules(CompeteWJ2025.compBids(ps));
-        return choices;
-    }
-
     public static PositionCalls oneClub_1H_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
@@ -405,6 +395,22 @@ public class RespondClubBid3 extends WJ2025 {
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1S_2C, true),
                 properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1H_1S_2S, true),
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1H_1S_1NT, true),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+
+    //-----------------------------------------------------------------------------------------------------------------
+    //----------------------------------------------- bez rules -------------------------------------------------------
+    //-----------------------------------------------------------------------------------------------------------------
+
+    public static PositionCalls oneClub_1H_2S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                shows(Bid._3S, shape(Suit.Spades, 2, 13), id("RespondClubBid2.oneClub_1H_2S _3S")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
