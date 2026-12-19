@@ -24,6 +24,9 @@ public class RespondClubBid3 extends WJ2025 {
     public static final HandConstraint BID_11_28 = highCardPoints(11, 28);
     public static final HandConstraint BID_7_10 = highCardPoints(7, 10);
     public static final HandConstraint BID_15_28 = highCardPoints(15, 28);
+    public static final HandConstraint BID_12_22 = highCardPoints(12, 22);
+    public static final HandConstraint BID_10_22 = highCardPoints(10, 22);
+    public static final HandConstraint BID_7_11 = highCardPoints(7, 11);
 
     public static PositionCalls oneClub_1D_4C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -284,8 +287,18 @@ public class RespondClubBid3 extends WJ2025 {
 
     public static PositionCalls oneClub_1H_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                // shows(Bid._4NT, BALANCED, BID_12_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4NT")),
+                shows(Bid._4S, shape(Suit.Spades, 0, 1), shape(Suit.Hearts, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4S")),
+                shows(Bid._4D, shape(Suit.Diamonds, 0, 1), shape(Suit.Hearts, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4D")),
+                shows(Bid._4C, shape(Suit.Clubs, 0, 1), shape(Suit.Hearts, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
+                shows(Bid._3NT, BALANCED, BID_7_11, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
+                shows(Bid._3S, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 6, 13), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3H")),
+                shows(Bid._3D, shape(Suit.Diamonds, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3C")),
+                properties(new Call[]{Bid._3NT}, OpenClubBid4::oneClub_1H_2NT_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
