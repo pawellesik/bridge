@@ -18,6 +18,10 @@ public class RespondClubBid4 extends WJ2025 {
     public static final HandConstraint BID_11_12 = highCardPoints(11, 12);
     public static final HandConstraint BID_10_12 = highCardPoints(10, 12);
     public static final HandConstraint BID_7_9 = highCardPoints(7, 9);
+    public static final HandConstraint BID_14_17 = highCardPoints(14, 17);
+    public static final HandConstraint BID_15_17 = highCardPoints(15, 17);
+    public static final HandConstraint BID_12_14 = highCardPoints(12, 14);
+    public static final HandConstraint BID_12_13 = highCardPoints(12, 13);
 
 
     public static PositionCalls oneClub_1D_2NT_3C_3D(PositionState ps) {
@@ -335,6 +339,127 @@ public class RespondClubBid4 extends WJ2025 {
         choices.addRules(
                 //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
                 //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2D_3C(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2D_2NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2D_2S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2D_2H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2C_3H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2C_2H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2C_3C(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2C_2NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2C_2S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                //shows(Bid._2NT, BID_15_34, note("Forcing question"), ruleShow(1), id("RespondClubBid4.twoHearts _3C")),
+                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1H_1NT_2C_2D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._3H, shape(Suit.Hearts, 3, 3), BID_14_17, ruleShow(1), id("RespondClubBid4.oneClub_1H_1NT_2C_2D _3H")),
+                shows(Bid._3D, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 4, 13), BID_15_17, ruleShow(1), id("RespondClubBid4.oneClub_1H_1NT_2C_2D _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), BID_12_14, ruleShow(1), id("RespondClubBid4.oneClub_1H_1NT_2C_2D _3D")),
+                shows(Bid._2NT, shape(Suit.Hearts, 0, 2), shape(Suit.Clubs, 0, 4), BID_12_14, ruleShow(1), id("RespondClubBid4.oneClub_1H_1NT_2C_2D _2NT")),
+                shows(Bid._2S, shape(Suit.Clubs, 6, 13), BID_15_17, ruleShow(1), id("RespondClubBid4.oneClub_1H_1NT_2C_2D _2S")),
+                shows(Bid._2H, shape(Suit.Hearts, 3, 3), BID_12_13, ruleShow(1), id("RespondClubBid4.oneClub_1H_1NT_2C_2D _2H")),
+
+                properties(new Call[]{Bid._3H}, OpenClubBid4::oneClub_1H_1NT_2C_2D_3H, false),
+                properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1H_1NT_2C_2D_3D, false),
+                properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_1NT_2C_2D_3C, false),
+                properties(new Call[]{Bid._2NT}, OpenClubBid4::oneClub_1H_1NT_2C_2D_2NT, false),
+                properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1H_1NT_2C_2D_2S, false),
+                properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1H_1NT_2C_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
