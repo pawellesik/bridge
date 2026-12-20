@@ -121,6 +121,31 @@ public class OpenClubBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
+                shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Diamonds), ruleShow(1), id("OpenClubBid2.oneClub_1S _3NT")),
+                shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_1S _3NT")),
+
+                shows(Bid._3H, shape(Suit.Hearts, 0, 1), shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_15_17, note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_1S _3H")),
+                shows(Bid._4D, shape(Suit.Diamonds, 0, 1), shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_15_17, note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_1S _4D")),
+
+                shows(Bid._3S, shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_15_17, ruleShow(1), id("OpenClubBid2.oneClub_1S _3S")),
+                shows(Bid._3S, shape(Suit.Spades, 4, 13), shape(Suit.Clubs, 5, 13), setTrumpColor(Suit.Spades), BID_12_17, ruleShow(1), id("OpenClubBid2.oneClub_1S _3S")),
+
+                shows(Bid._3D, shape(Suit.Diamonds, 6, 13), shape(Suit.Spades, 0, 3), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_1S _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 6, 13), shape(Suit.Spades, 0, 3), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_1S _3D")),
+                shows(Bid._2NT, shape(Suit.Spades, 0, 3), shape(Suit.Spades, 0, 3), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_1S _2NT")),
+
+                shows(Bid._2S, shape(Suit.Spades, 4, 4), BID_12_14, setTrumpColor(Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1S _2S")),
+                shows(Bid._2D, shape(Suit.Spades, 3, 13), BID_18_40, note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1S _2D")),
+                shows(Bid._2C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_12_17, ruleShow(1), id("OpenClubBid2.oneClub_1S _2C")),
+                shows(Bid._1NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_1S _1NT")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 0, 3), BID_12_33, ruleShow(1), id("OpenClubBid2.oneClub_1S _2H")),
+
+                properties(new Call[]{Bid._3H}, RespondClubBid3::oneClub_1S_3S, false),
+                properties(new Call[]{Bid._2NT}, RespondClubBid3::oneClub_1S_2NT, false),
+                properties(new Call[]{Bid._2S}, RespondClubBid3::oneClub_1S_2S, false),
+                properties(new Call[]{Bid._2H}, RespondClubBid3::oneClub_1S_2D, false),
+                properties(new Call[]{Bid._2D}, RespondClubBid3::oneClub_1S_2C, false),
+                properties(new Call[]{Bid._1NT}, RespondClubBid3::oneClub_1S_1NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -149,9 +174,9 @@ public class OpenClubBid2 extends WJ2025 {
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_1H _1NT")),
                 shows(Bid._1S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 3), BID_12_33, ruleShow(1), id("OpenClubBid2.oneClub_1H _1S")),
 
-                properties(new Call[]{Bid._3NT}, RespondClubBid3::oneClub_1H_3NT, false),
-                properties(new Call[]{Bid._3S}, RespondClubBid3::oneClub_1H_3S, false),
-                properties(new Call[]{Bid._4D}, RespondClubBid3::oneClub_1H_4D, false),
+                //properties(new Call[]{Bid._3NT}, RespondClubBid3::oneClub_1H_3NT, false),
+                //properties(new Call[]{Bid._3S}, RespondClubBid3::oneClub_1H_3S, false),
+                //properties(new Call[]{Bid._4D}, RespondClubBid3::oneClub_1H_4D, false),
                 properties(new Call[]{Bid._3H}, RespondClubBid3::oneClub_1H_3H, false),
                 //properties(new Call[]{Bid._3D}, RespondClubBid3::oneClub_1H_3D, false),
                 //properties(new Call[]{Bid._3C}, RespondClubBid3::oneClub_1H_3C, false),
@@ -159,7 +184,7 @@ public class OpenClubBid2 extends WJ2025 {
                 properties(new Call[]{Bid._2S}, RespondClubBid3::oneClub_1H_2S, false),
                 properties(new Call[]{Bid._2H}, RespondClubBid3::oneClub_1H_2H, false),
                 properties(new Call[]{Bid._2D}, RespondClubBid3::oneClub_1H_2D, false),
-                //properties(new Call[]{Bid._2C}, RespondClubBid3::oneClub_1H_2C, false),
+                properties(new Call[]{Bid._2C}, RespondClubBid3::oneClub_1H_2C, false),
                 properties(new Call[]{Bid._1NT}, RespondClubBid3::oneClub_1H_1NT, false),
                 properties(new Call[]{Bid._1S}, RespondClubBid3::oneClub_1H_1S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
