@@ -266,13 +266,13 @@ public class RespondClubBid5 extends WJ2025 {
                 shows(Bid._2S, shape(Suit.Spades, 4, 4), BID_10_11, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 4), BID_10_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2H")),
                 shows(Call.PASS, shape(Suit.Diamonds, 5, 13), BID_7_9, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D pass")),
-                properties(new Call[]{Bid._3NT}, OpenClubBid6::oneClub_1H_1S_2C_2D_3NT, false),
-                properties(new Call[]{Bid._3H}, OpenClubBid6::oneClub_1H_1S_2C_2D_3H, false),
-                properties(new Call[]{Bid._3D}, OpenClubBid6::oneClub_1H_1S_2C_2D_3D, false),
-                properties(new Call[]{Bid._3C}, OpenClubBid6::oneClub_1H_1S_2C_2D_3C, false),
-                properties(new Call[]{Bid._2NT}, OpenClubBid6::oneClub_1H_1S_2C_2D_2NT, false),
-                properties(new Call[]{Bid._2S}, OpenClubBid6::oneClub_1H_1S_2C_2D_2S, false),
-                properties(new Call[]{Bid._2H}, OpenClubBid6::oneClub_1H_1S_2C_2D_2H, false),
+                //properties(new Call[]{Bid._3NT}, OpenClubBid6::oneClub_1H_1S_2C_2D_3NT, false),
+                //properties(new Call[]{Bid._3H}, OpenClubBid6::oneClub_1H_1S_2C_2D_3H, false),
+                //properties(new Call[]{Bid._3D}, OpenClubBid6::oneClub_1H_1S_2C_2D_3D, false),
+                //properties(new Call[]{Bid._3C}, OpenClubBid6::oneClub_1H_1S_2C_2D_3C, false),
+                //properties(new Call[]{Bid._2NT}, OpenClubBid6::oneClub_1H_1S_2C_2D_2NT, false),
+                //properties(new Call[]{Bid._2S}, OpenClubBid6::oneClub_1H_1S_2C_2D_2S, false),
+                //properties(new Call[]{Bid._2H}, OpenClubBid6::oneClub_1H_1S_2C_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -454,12 +454,12 @@ public class RespondClubBid5 extends WJ2025 {
                 shows(Bid._2S, shape(Suit.Clubs, 6, 13), BID_15_17, ruleShow(1), id("RespondClubBid5.oneClub_1H_1NT_2C_2D _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 3, 3), BID_12_13, ruleShow(1), id("RespondClubBid5.oneClub_1H_1NT_2C_2D _2H")),
 
-                properties(new Call[]{Bid._3H}, OpenClubBid6::oneClub_1H_1NT_2C_2D_3H, false),
-                properties(new Call[]{Bid._3D}, OpenClubBid6::oneClub_1H_1NT_2C_2D_3D, false),
-                properties(new Call[]{Bid._3C}, OpenClubBid6::oneClub_1H_1NT_2C_2D_3C, false),
-                properties(new Call[]{Bid._2NT}, OpenClubBid6::oneClub_1H_1NT_2C_2D_2NT, false),
-                properties(new Call[]{Bid._2S}, OpenClubBid6::oneClub_1H_1NT_2C_2D_2S, false),
-                properties(new Call[]{Bid._2H}, OpenClubBid6::oneClub_1H_1NT_2C_2D_2H, false),
+                //properties(new Call[]{Bid._3H}, OpenClubBid6::oneClub_1H_1NT_2C_2D_3H, false),
+                //properties(new Call[]{Bid._3D}, OpenClubBid6::oneClub_1H_1NT_2C_2D_3D, false),
+                //properties(new Call[]{Bid._3C}, OpenClubBid6::oneClub_1H_1NT_2C_2D_3C, false),
+                //properties(new Call[]{Bid._2NT}, OpenClubBid6::oneClub_1H_1NT_2C_2D_2NT, false),
+                //properties(new Call[]{Bid._2S}, OpenClubBid6::oneClub_1H_1NT_2C_2D_2S, false),
+                //properties(new Call[]{Bid._2H}, OpenClubBid6::oneClub_1H_1NT_2C_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -553,13 +553,13 @@ public class RespondClubBid5 extends WJ2025 {
                 shows(Bid._3H, shape(Suit.Clubs,4,13), shape(Suit.Diamonds,4,13), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds,5,13), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3D")),
                 shows(Bid._3C, shape(Suit.Diamonds,5,13), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3C")),
-                properties(new Call[]{Bid._4D}, OpenClubBid6::oneClub_1H_2D_2H_2NT_4D, false),
-                properties(new Call[]{Bid._4C}, OpenClubBid6::oneClub_1H_2D_2H_2NT_4C, false),
-                properties(new Call[]{Bid._3NT}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3NT, false),
-                properties(new Call[]{Bid._3S}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3S, false),
-                properties(new Call[]{Bid._3H}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3H, false),
-                properties(new Call[]{Bid._3D}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3D, false),
-                properties(new Call[]{Bid._3C}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3C, false),
+                //properties(new Call[]{Bid._4D}, OpenClubBid6::oneClub_1H_2D_2H_2NT_4D, false),
+                //properties(new Call[]{Bid._4C}, OpenClubBid6::oneClub_1H_2D_2H_2NT_4C, false),
+                //properties(new Call[]{Bid._3NT}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3NT, false),
+                //properties(new Call[]{Bid._3S}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3S, false),
+                //properties(new Call[]{Bid._3H}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3H, false),
+                //properties(new Call[]{Bid._3D}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3D, false),
+                //properties(new Call[]{Bid._3C}, OpenClubBid6::oneClub_1H_2D_2H_2NT_3C, false),
 
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)

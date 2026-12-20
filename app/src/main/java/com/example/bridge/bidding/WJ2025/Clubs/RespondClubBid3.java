@@ -257,8 +257,20 @@ public class RespondClubBid3 extends WJ2025 {
 
     public static PositionCalls oneClub_1H_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                //properties(new Call[]{Bid._2NT}, OpenTwoHearts2::twoHearts_2NT, false),
+                shows(Bid._4D, shape(Suit.Diamonds, 1, 2), stopped(Suit.Diamonds), BID_13_28, note("Cue bid"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4D")),
+                shows(Bid._4D, shape(Suit.Diamonds, 0, 0), BID_13_28, note("Cue bid"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4D")),
+
+                shows(Bid._4C, shape(Suit.Clubs, 1, 2), stopped(Suit.Clubs), BID_13_28, note("Cue bid"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
+                shows(Bid._4C, shape(Suit.Clubs, 0, 0), BID_13_28, note("Cue bid"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
+
+                shows(Bid._3NT, shape(Suit.Spades, 1, 2), stopped(Suit.Spades), BID_13_28, note("Cue bid"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3NT")),
+                shows(Bid._3NT, shape(Suit.Spades, 0, 0), BID_13_28, note("Cue bid"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3NT")),
+
+                shows(Bid._3S, BID_13_28, note("Asking for shortness"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3S")),
+
+                properties(new Call[]{Bid._3S}, OpenClubBid4::oneClub_1H_3H_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -339,13 +351,13 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2NT, shape(Suit.Hearts, 5, 13), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2D _2NT")),
                 shows(Bid._2S, shape(Suit.Hearts, 4, 13), BID_11_28, ruleShow(1), id("RespondClubBid3.oneClub_1H_2D _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2D _2H")),
-                properties(new Call[]{Bid._3NT}, OpenClubBid4::oneClub_1H_2D_3NT, false),
-                properties(new Call[]{Bid._3S}, OpenClubBid4::oneClub_1H_2D_3S, false),
-                properties(new Call[]{Bid._3H}, OpenClubBid4::oneClub_1H_2D_3H, false),
-                properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1H_2D_3D, false),
-                properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_2D_3C, false),
-                properties(new Call[]{Bid._2NT}, OpenClubBid4::oneClub_1H_2D_2NT, false),
-                properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1H_2D_2S, false),
+                //properties(new Call[]{Bid._3NT}, OpenClubBid4::oneClub_1H_2D_3NT, false),
+                //properties(new Call[]{Bid._3S}, OpenClubBid4::oneClub_1H_2D_3S, false),
+                //properties(new Call[]{Bid._3H}, OpenClubBid4::oneClub_1H_2D_3H, false),
+                //properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1H_2D_3D, false),
+                //properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_2D_3C, false),
+                //properties(new Call[]{Bid._2NT}, OpenClubBid4::oneClub_1H_2D_2NT, false),
+                //properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1H_2D_2S, false),
                 properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1H_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -378,13 +390,13 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2H, shape(Suit.Hearts, 6, 13), BID_7_9, note("Sign off"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2H")),
                 shows(Bid._2D, BID_13_28, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
                 shows(Bid._2C, BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
-                properties(new Call[]{Bid._4C}, OpenClubBid4::oneClub_1H_1NT_4C, false),
-                properties(new Call[]{Bid._4D}, OpenClubBid4::oneClub_1H_1NT_4D, false),
-                properties(new Call[]{Bid._3S}, OpenClubBid4::oneClub_1H_1NT_3S, false),
-                properties(new Call[]{Bid._3H}, OpenClubBid4::oneClub_1H_1NT_3H, false),
-                properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1H_1NT_3D, false),
+                //properties(new Call[]{Bid._4C}, OpenClubBid4::oneClub_1H_1NT_4C, false),
+                //properties(new Call[]{Bid._4D}, OpenClubBid4::oneClub_1H_1NT_4D, false),
+                //properties(new Call[]{Bid._3S}, OpenClubBid4::oneClub_1H_1NT_3S, false),
+                //properties(new Call[]{Bid._3H}, OpenClubBid4::oneClub_1H_1NT_3H, false),
+                //properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1H_1NT_3D, false),
                 properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_1NT_3C, false),
-                properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1H_1NT_2S, false),
+                //properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1H_1NT_2S, false),
                 properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1H_1NT_2H, false),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_1NT_2D, false),
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1NT_2C, false),
@@ -403,10 +415,10 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_7_9, id("RespondClubBid3.oneClub_1H_1S _2S")),
                 shows(Bid._1NT, ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _1NT")),
 
-                properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_1S_3C, true),
+                //properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_1S_3C, true),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_1S_2D, true),
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1S_2C, true),
-                properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1H_1S_2S, true),
+                //properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1H_1S_2S, true),
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1H_1S_1NT, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
