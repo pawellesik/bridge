@@ -91,7 +91,7 @@ public class OpenNoTrumpBid3 extends WJ2025 {
                 shows(Bid._4D, BID_17_17, shape(Suit.Diamonds, 1, 2), stopped(Suit.Diamonds), ruleShow(1), note("Cue bid"), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _4D")),
                 shows(Bid._4D, BID_17_17, shape(Suit.Diamonds, 0, 0), ruleShow(1), note("Cue bid"), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _4D")),
 
-                shows(Bid._3NT, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _3NT")),
+                //shows(Bid._3NT, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _3NT")),
 
                 properties(new Call[]{Bid._3NT}, RespondNoTrumpBid3::oneNT_2C_2H_3S_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
@@ -116,8 +116,7 @@ public class OpenNoTrumpBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4S, BID_15_16, stopped(Suit.Spades), shape(1,2), ruleShow(1), note("Cue bid"), id("OpenNoTrumpBid3.oneNT_2C_2S_3H _4S")),
-                shows(Bid._4S, BID_15_16, shape(0,0), ruleShow(1), note("Cue bid"), id("OpenNoTrumpBid3.oneNT_2C_2S_3H _4S")),
+                shows(Bid._4S, BID_15_16, ruleShow(1), note("Cue bid"), id("OpenNoTrumpBid3.oneNT_2C_2S_3H _4S")),
 
                 shows(Bid._4C, BID_17_17, stopped(Suit.Clubs), shape(Suit.Clubs, 1, 2), ruleShow(1), note("Cue bid"), id("RespondNoTrumpBid2.oneNT_2C_2S_3H _4C")),
                 shows(Bid._4C, BID_17_17, shape(Suit.Clubs, 0, 0), ruleShow(1), note("Cue bid"), id("RespondNoTrumpBid2.oneNT_2C_2S_3H _4C")),
@@ -125,7 +124,7 @@ public class OpenNoTrumpBid3 extends WJ2025 {
                 shows(Bid._4D, BID_17_17, stopped(Suit.Diamonds), shape(Suit.Diamonds, 1, 2), ruleShow(1), note("Cue bid"), id("RespondNoTrumpBid2.oneNT_2C_2S_3H _4D")),
                 shows(Bid._4D, BID_17_17, shape(Suit.Diamonds, 0, 0), ruleShow(1), note("Cue bid"), id("RespondNoTrumpBid2.oneNT_2C_2S_3H _4D")),
 
-                shows(Bid._3NT, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2S_3H _3NT")),
+                //shows(Bid._3NT, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2S_3H _3NT")),
 
                 properties(new Call[]{Bid._3NT}, RespondNoTrumpBid3::oneNT_2C_2S_3H_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
