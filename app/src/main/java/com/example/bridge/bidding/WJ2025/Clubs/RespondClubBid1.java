@@ -49,6 +49,7 @@ public class RespondClubBid1 extends WJ2025 {
                 properties(new Call[]{Bid._2S}, OpenClubBid2::oneClub_2S, false),
                 properties(new Call[]{Bid._2H}, OpenClubBid2::oneClub_2H, false),
                 properties(new Call[]{Bid._2D}, OpenClubBid2::oneClub_2D, false),
+                properties(new Call[]{Bid._2C}, OpenClubBid2::oneClub_2C, false),
                 properties(new Call[]{Bid._1NT}, OpenClubBid2::oneClub_1NT, false),
                 properties(new Call[]{Bid._1S}, OpenClubBid2::oneClub_1S, false),
                 properties(new Call[]{Bid._1H}, OpenClubBid2::oneClub_1H, false),
