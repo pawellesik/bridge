@@ -329,12 +329,35 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._4S, shape(Suit.Spades, 0, 1), shape(Suit.Hearts, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4S")),
                 shows(Bid._4D, shape(Suit.Diamonds, 0, 1), shape(Suit.Hearts, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4D")),
                 shows(Bid._4C, shape(Suit.Clubs, 0, 1), shape(Suit.Hearts, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
-                shows(Bid._3NT, BALANCED, BID_7_11, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
+                shows(Bid._3NT, BALANCED, BID_7_11, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
                 shows(Bid._3S, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 6, 13), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3C")),
                 properties(new Call[]{Bid._3NT}, OpenClubBid4::oneClub_1H_2NT_3NT, false),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1S_2NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                shows(Bid._4H, shape(Suit.Hearts, 0, 1), shape(Suit.Spades, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4H")),
+                shows(Bid._4D, shape(Suit.Diamonds, 0, 1), shape(Suit.Spades, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4D")),
+                shows(Bid._4C, shape(Suit.Clubs, 0, 1), shape(Suit.Spades, 6, 13), BID_10_22, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
+
+                shows(Bid._3NT, BALANCED, BID_7_11, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _4C")),
+
+                shows(Bid._3S, shape(Suit.Spades, 6, 13), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3H")),
+
+                shows(Bid._3H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3S")),
+
+                shows(Bid._3D, shape(Suit.Diamonds, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 4, 13), BID_10_22, ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3C")),
+                properties(new Call[]{Bid._3NT}, OpenClubBid4::oneClub_1S_2NT_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

@@ -632,6 +632,18 @@ public class OpenClubBid4 extends WJ2025 {
         return choices;
     }
 
+    public static PositionCalls oneClub_1S_2NT_3NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._4D, shape(Suit.Diamonds, 5, 13), BID_21_33, ruleShow(1), id("OpenClubBid4.oneClub_1H_2NT_3NT _4D")),
+                shows(Bid._4C, shape(Suit.Clubs, 5, 13), BID_21_33, ruleShow(1), id("OpenClubBid4.oneClub_1H_2NT_3NT _4C")),
+                shows(Bid._4NT, BALANCED, BID_22_24, ruleShow(1), id("OpenClubBid4.oneClub_1H_2NT_3NT _4NT")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
     public static PositionCalls oneClub_1H_3H_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
