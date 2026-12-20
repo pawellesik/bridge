@@ -132,7 +132,9 @@ public class OpenClubBid2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Diamonds), stopped(Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1H _3NT")),
+                shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Diamonds), ruleShow(1), id("OpenClubBid2.oneClub_1H _3NT")),
+                shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1H _3NT")),
+
                 shows(Bid._3S, shape(Suit.Spades, 0, 1), shape(Suit.Hearts, 4, 13), setTrumpColor(Suit.Hearts), BID_15_17, note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_1H _3S")),
                 shows(Bid._4D, shape(Suit.Diamonds, 0, 1), shape(Suit.Hearts, 4, 13), setTrumpColor(Suit.Hearts), BID_15_17, note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_1H _4D")),
                 shows(Bid._3H, shape(Suit.Hearts, 4, 13), setTrumpColor(Suit.Hearts), BID_15_17, ruleShow(1), id("OpenClubBid2.oneClub_1H _3H")),
