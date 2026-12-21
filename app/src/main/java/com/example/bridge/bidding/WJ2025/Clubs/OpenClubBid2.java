@@ -92,6 +92,16 @@ public class OpenClubBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
+                shows(Bid._3S, shape(Suit.Spades, 3, 13), BID_15_17, ruleShow(1), id("OpenClubBid2.oneClub_2H _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 4, 13), BID_15_17, ruleShow(1), id("OpenClubBid2.oneClub_2H _3H")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 2), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_2H _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 2), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_2H _3C")),
+                shows(Bid._2NT, BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_2H _2NT")),
+                shows(Call.PASS, shape(Suit.Hearts, 3, 3), shape(Suit.Spades, 0, 2), BID_12_14, setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_2H _pass")),
+                shows(Call.PASS, shape(Suit.Hearts, 4, 13), BID_12_14, setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_2H _pass")),
+                shows(Call.PASS, betterThan(Suit.Hearts, Suit.Spades), BID_12_14, setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_2H _pass")),
+                shows(Bid._2S, betterThan(Suit.Spades, Suit.Hearts), setTrumpColor(Suit.Spades), BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_2H _2S")),
+                properties(new Call[]{Bid._2NT}, RespondClubBid3::oneClub_2H_2NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -188,7 +198,6 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_1H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Diamonds), ruleShow(1), id("OpenClubBid2.oneClub_1H _3NT")),
