@@ -460,8 +460,8 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2H, shape(Suit.Hearts, 6, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _2H")),
                 shows(Bid._3C, shape(Suit.Clubs, 3, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _3C")),
                 shows(Bid._2NT, BALANCED, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _3C")),
-                shows(Bid._2S, shape(Suit.Spades,4,13), BID_13_28, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _2S")),
-                shows(Bid._2D,  BID_11_28, shape(Suit.Spades,0,3), note("Artificial, forcing for one round"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _2D")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_13_28, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _2S")),
+                shows(Bid._2D, BID_11_28, shape(Suit.Spades, 0, 3), note("Artificial, forcing for one round"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _2D")),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_2C_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -476,8 +476,8 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2S, shape(Suit.Spades, 6, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2S")),
                 shows(Bid._3C, shape(Suit.Clubs, 3, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
                 shows(Bid._2NT, BALANCED, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
-                shows(Bid._2H, shape(Suit.Hearts,4,13), shape(Suit.Spades,5,13), BID_10_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2H")),
-                shows(Bid._2D, BID_11_28, shape(Suit.Hearts,0,3), note("Artificial, forcing for one round"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2D")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 5, 13), BID_10_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2H")),
+                shows(Bid._2D, BID_11_28, shape(Suit.Hearts, 0, 3), note("Artificial, forcing for one round"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2D")),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1S_2C_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -564,6 +564,16 @@ public class RespondClubBid3 extends WJ2025 {
         return choices;
     }
 
+    public static PositionCalls oneClub_2C_2D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("RespondClubBid3.oneClub_2C_2D _2S")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 13), betterThan(Suit.Hearts, Suit.Spades), ruleShow(1), id("RespondClubBid3.oneClub_2C_2D _2H")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
 
     //-----------------------------------------------------------------------------------------------------------------
     //----------------------------------------------- bez rules -------------------------------------------------------

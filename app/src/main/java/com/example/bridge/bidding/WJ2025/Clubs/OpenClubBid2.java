@@ -26,6 +26,7 @@ public class OpenClubBid2 extends WJ2025 {
     public static final HandConstraint BID_12_17 = highCardPoints(12, 17);
     public static final HandConstraint BID_12_14 = highCardPoints(12, 14);
     public static final HandConstraint BID_12_33 = highCardPoints(12, 33);
+    public static final HandConstraint BID_12_40 = highCardPoints(12, 40);
 
     public static PositionCalls oneClub_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -101,6 +102,13 @@ public class OpenClubBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
+                shows(Bid._3S, shape(Suit.Spades, 0, 1), shape(Suit.Diamonds, 3, 13), BID_15_17, setTrumpColor(Suit.Diamonds), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2D _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 0, 1), shape(Suit.Diamonds, 3, 13), BID_15_17, setTrumpColor(Suit.Diamonds), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2D _3H")),
+                shows(Bid._3D, shape(Suit.Diamonds, 3, 13), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_40, setTrumpColor(Suit.Diamonds), ruleShow(1), id("OpenClubBid2.oneClub_2D _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 0, 2), BID_12_40, ruleShow(1), id("OpenClubBid2.oneClub_2D _3C")),
+                shows(Bid._2NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BALANCED, BID_12_40, ruleShow(1), id("OpenClubBid2.oneClub_2D _2NT")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_12_40, betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_2C _2S")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_12_40, betterThan(Suit.Hearts, Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_2C _2H")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -111,6 +119,16 @@ public class OpenClubBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
+                shows(Bid._3S, shape(Suit.Spades, 0, 1), shape(Suit.Clubs, 3, 13), BID_15_17, setTrumpColor(Suit.Clubs), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2C _3S")),
+                shows(Bid._3H, shape(Suit.Hearts, 0, 1), shape(Suit.Clubs, 3, 13), BID_15_17, setTrumpColor(Suit.Clubs), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2C _3H")),
+                shows(Bid._3D, shape(Suit.Diamonds, 0, 1), shape(Suit.Clubs, 3, 13), BID_15_17, setTrumpColor(Suit.Clubs), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2C _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 4, 13), BID_12_14, setTrumpColor(Suit.Clubs), ruleShow(1), id("OpenClubBid2.oneClub_2C _3C")),
+                shows(Bid._2NT, BALANCED, BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_2C _2NT")),
+                shows(Bid._2S, shape(Suit.Spades, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_2C _2S")),
+                shows(Bid._2H, shape(Suit.Hearts, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_2C _2H")),
+                shows(Bid._2D, BALANCED, BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_2C _2D")),
+
+                properties(new Call[]{Bid._2D}, RespondClubBid3::oneClub_2C_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
