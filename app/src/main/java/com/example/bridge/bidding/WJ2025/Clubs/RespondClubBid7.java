@@ -8,6 +8,10 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondClubBid7 extends WJ2025 {
 
+    //-----------------------------------------------------------------------------------------------------------------
+    //----------------------------------------------- bez rules -------------------------------------------------------
+    //-----------------------------------------------------------------------------------------------------------------
+
     public static PositionCalls oneClub(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
