@@ -11,7 +11,7 @@ import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class OpenDiamondBid3 extends WJ2025 {
+public class OpenDiamondBid4 extends WJ2025 {
     public static final Range BID_15_17 = new Range(15, 17);
     public static final Range BID_12_14 = new Range(12, 14);
     public static final Range BID_12_17 = new Range(12, 17);
@@ -33,7 +33,7 @@ public class OpenDiamondBid3 extends WJ2025 {
 
         choices.addRules(
                 shows(Bid._2D, ruleShow(1), id("OpenDiamondBid3.oneHeart_oneSpade1NT_twoClub _2D")),
-                properties(new Call[]{Bid._2D}, RespondDiamondBid3::diamond_1H_1NT1S_2C_2D, false),
+                properties(new Call[]{Bid._2D}, RespondDiamondBid5::diamond_1H_1NT1S_2C_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -58,7 +58,7 @@ public class OpenDiamondBid3 extends WJ2025 {
                 shows(Bid._2NT, shape(Suit.Hearts, 0, 2), stopped(Suit.Clubs), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2NT")),
                 shows(Bid._2S, shape(Suit.Hearts, 0, 2), not(stopped(Suit.Clubs)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2S")),
                 shows(Bid._2H, shape(3, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2H")),
-                properties(new Call[]{Bid._2S}, RespondDiamondBid3::diamond_1H_1NT1S_2D_2S, true),
+                properties(new Call[]{Bid._2S}, RespondDiamondBid5::diamond_1H_1NT1S_2D_2S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -102,7 +102,7 @@ public class OpenDiamondBid3 extends WJ2025 {
 
         choices.addRules(
                 shows(Bid._2D, ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2C _2D")),
-                properties(new Call[]{Bid._2D}, RespondDiamondBid3::diamond_1S_1NT_2C_2D, true),
+                properties(new Call[]{Bid._2D}, RespondDiamondBid5::diamond_1S_1NT_2C_2D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -126,7 +126,7 @@ public class OpenDiamondBid3 extends WJ2025 {
                 shows(Bid._2NT, shape(Suit.Spades, 0, 2), stopped(Suit.Clubs), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _2NT")),
                 shows(Bid._2S, shape(3, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _2S")),
                 shows(Bid._2H, shape(Suit.Spades, 0, 2), not(stopped(Suit.Clubs)), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _2H")),
-                properties(new Call[]{Bid._2S}, RespondDiamondBid3::diamond_1S_1NT_2D_2S, true),
+                properties(new Call[]{Bid._2S}, RespondDiamondBid5::diamond_1S_1NT_2D_2S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -277,7 +277,7 @@ public class OpenDiamondBid3 extends WJ2025 {
                 shows(Call.PASS, shape(Suit.Diamonds, 5, 13), id("RespondDiamondBid2.diamond_1NT_2H2S_3D pass")),
                 shows(Bid._3H, shape(4, 4), IS_NEW_SUIT, id("RespondDiamondBid2.diamond_1NT_2H2S_3D _3H")),
                 shows(Bid._3S, shape(4, 4), IS_NEW_SUIT, id("RespondDiamondBid2.diamond_1NT_2H2S_3D _3S")),
-                properties(new Call[]{Bid._3H, Bid._3S}, RespondDiamondBid3::diamond_1NT_2H2S_3D_3H3S, false),
+                properties(new Call[]{Bid._3H, Bid._3S}, RespondDiamondBid5::diamond_1NT_2H2S_3D_3H3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

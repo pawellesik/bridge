@@ -63,10 +63,10 @@ public class OpenTwoHeartsBid2 extends WJ2025 {
                 shows(Bid._3D, BID_6_8, shape(Suit.Hearts, 5, 8), shape(Suit.Diamonds, 5, 8), ruleShow(1), id("OpenTwoDiamondsBid2.twoHearts_2NT _3D")),
                 shows(Bid._3C, BID_6_8, shape(Suit.Hearts, 5, 8), shape(Suit.Clubs, 5, 8), ruleShow(1), id("OpenTwoDiamondsBid2.twoHearts_2NT _3C")),
 
-                properties(new Call[]{Bid._3S}, RespondTwoHeartsBid2::twoHearts_2NT_3S, true),
-                properties(new Call[]{Bid._3H}, RespondTwoHeartsBid2::twoHearts_2NT_3H, true),
-                properties(new Call[]{Bid._3D}, RespondTwoHeartsBid2::twoHearts_2NT_3D, false),
-                properties(new Call[]{Bid._3C}, RespondTwoHeartsBid2::twoHearts_2NT_3C, false),
+                properties(new Call[]{Bid._3S}, RespondTwoHeartsBid3::twoHearts_2NT_3S, true),
+                properties(new Call[]{Bid._3H}, RespondTwoHeartsBid3::twoHearts_2NT_3H, true),
+                properties(new Call[]{Bid._3D}, RespondTwoHeartsBid3::twoHearts_2NT_3D, false),
+                properties(new Call[]{Bid._3C}, RespondTwoHeartsBid3::twoHearts_2NT_3C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

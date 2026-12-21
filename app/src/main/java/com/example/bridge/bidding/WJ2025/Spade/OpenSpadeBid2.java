@@ -83,7 +83,7 @@ public class OpenSpadeBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._4S, highCardPoints(BID_15_17), ruleShow(1), id("OpenSpadeBid2.spade_2NT _4S")),
                 shows(Bid._3S, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenSpadeBid2.spade_2NT _3S")),
-                properties(new Call[]{Bid._3S}, RespondSpadeBid2::spade_2NT_3S, true),
+                properties(new Call[]{Bid._3S}, RespondSpadeBid3::spade_2NT_3S, true),
 
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -121,7 +121,7 @@ public class OpenSpadeBid2 extends WJ2025 {
 
                 shows(Bid._2S, highCardPoints(openRange14(ps)), shape(Suit.Hearts, 0, 2), ruleShow(1), id("OpenSpadeBid2.spade_2H _2S")),
 
-                properties(new Call[]{Bid._3NT}, RespondSpadeBid2::spade_2H_3NT, true),
+                properties(new Call[]{Bid._3NT}, RespondSpadeBid3::spade_2H_3NT, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -139,7 +139,7 @@ public class OpenSpadeBid2 extends WJ2025 {
                 shows(Bid._2H, shape(4, 13), highCardPoints(BID_15_17), ruleShow(1), DECENT_PLUS_SUIT, id("OpenSpadeBid2.spade_2D _2H")),
                 shows(Bid._2S, highCardPoints(openRange14(ps)), shape(Suit.Clubs, 0, 3), ruleShow(1), id("OpenSpadeBid2.spade_2D _2S")),
 
-                properties(new Call[]{Bid._2S}, RespondSpadeBid2::spade_2D_2S, false),
+                properties(new Call[]{Bid._2S}, RespondSpadeBid3::spade_2D_2S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
         );
@@ -159,8 +159,8 @@ public class OpenSpadeBid2 extends WJ2025 {
                 shows(Bid._2S, highCardPoints(openRange14(ps)), shape(Suit.Diamonds, 0, 3), ruleShow(1), id("OpenSpadeBid2.diamond_1H _2S")),
                 shows(Bid._2D, shape(4, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenSpadeBid2.diamond_1H _2D")),
 
-                properties(new Call[]{Bid._2D}, RespondSpadeBid2::spade_2C_2D, false),
-                properties(new Call[]{Bid._2S}, RespondSpadeBid2::spade_2C_2S, false),
+                properties(new Call[]{Bid._2D}, RespondSpadeBid3::spade_2C_2D, false),
+                properties(new Call[]{Bid._2S}, RespondSpadeBid3::spade_2C_2S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -186,8 +186,8 @@ public class OpenSpadeBid2 extends WJ2025 {
 
                 shows(Call.PASS, shape(4, 13), shape5332(), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenSpadeBid2.spade_1NT _pass")),
 
-                properties(new Call[]{Bid._2C}, RespondSpadeBid2::spade_1NT_2C, false),
-                properties(new Call[]{Bid._2D}, RespondSpadeBid2::spade_1NT_2D, false),
+                properties(new Call[]{Bid._2C}, RespondSpadeBid3::spade_1NT_2C, false),
+                properties(new Call[]{Bid._2D}, RespondSpadeBid3::spade_1NT_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

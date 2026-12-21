@@ -24,12 +24,12 @@ public class OpenTwoNoTrumpBid2 extends WJ2025 {
                 shows(Bid._3NT, shape(Suit.Hearts, 0, 1), note("Heart shortness"), ruleShow(1), id("RespondTwoNoTrumpBid1.twoNoTrump_3H _3NT")),
                 shows(Bid._3S, shape(Suit.Spades, 0, 1), note("Spade shortness"), ruleShow(1), id("RespondTwoNoTrumpBid1.twoNoTrump_3H _3S")),
 
-                properties(new Call[]{Bid._4S}, RespondTwoNoTrumpBid2::twoNoTrump_3H_4S, true),
-                properties(new Call[]{Bid._4H}, RespondTwoNoTrumpBid2::twoNoTrump_3H_4H, true),
-                properties(new Call[]{Bid._4C}, RespondTwoNoTrumpBid2::twoNoTrump_3H_4C, true),
-                properties(new Call[]{Bid._4D}, RespondTwoNoTrumpBid2::twoNoTrump_3H_4D, true),
-                properties(new Call[]{Bid._3NT}, RespondTwoNoTrumpBid2::twoNoTrump_3H_3NT, true),
-                properties(new Call[]{Bid._3S}, RespondTwoNoTrumpBid2::twoNoTrump_3H_3S, true),
+                properties(new Call[]{Bid._4S}, RespondTwoNoTrumpBid3::twoNoTrump_3H_4S, true),
+                properties(new Call[]{Bid._4H}, RespondTwoNoTrumpBid3::twoNoTrump_3H_4H, true),
+                properties(new Call[]{Bid._4C}, RespondTwoNoTrumpBid3::twoNoTrump_3H_4C, true),
+                properties(new Call[]{Bid._4D}, RespondTwoNoTrumpBid3::twoNoTrump_3H_4D, true),
+                properties(new Call[]{Bid._3NT}, RespondTwoNoTrumpBid3::twoNoTrump_3H_3NT, true),
+                properties(new Call[]{Bid._3S}, RespondTwoNoTrumpBid3::twoNoTrump_3H_3S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -40,7 +40,7 @@ public class OpenTwoNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._3NT, ruleShow(1), id("RespondTwoNoTrumpBid1.twoNoTrump_3S _3NT")),
-                properties(new Call[]{Bid._3NT}, RespondTwoNoTrumpBid2::twoNoTrump_3S_3NT, true),
+                properties(new Call[]{Bid._3NT}, RespondTwoNoTrumpBid3::twoNoTrump_3S_3NT, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

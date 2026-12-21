@@ -11,7 +11,7 @@ import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class RespondTwoNoTrumpBid2 extends WJ2025 {
+public class RespondTwoNoTrumpBid3 extends WJ2025 {
     public static final HandConstraint BID_18_34 = highCardPoints(18, 34);
     public static final HandConstraint BID_15_17 = highCardPoints(15, 17);
 

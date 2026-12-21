@@ -55,18 +55,18 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._1S, shape(4, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1H _1S")),
 
 
-                properties(new Call[]{Bid._1NT, Bid._1S}, RespondDiamondBid2::diamond_1H_1NT1S, false),
-                properties(new Call[]{Bid._2C}, RespondDiamondBid2::diamond_1H_2C, true),
-                properties(new Call[]{Bid._2D}, RespondDiamondBid2::diamond_1H_2D, false),
-                properties(new Call[]{Bid._2H}, RespondDiamondBid2::diamond_1H_2H, false),
-                properties(new Call[]{Bid._2S}, RespondDiamondBid2::diamond_1H_2S, true),
-                properties(new Call[]{Bid._2NT}, RespondDiamondBid2::diamond_1H_2NT, true),
-                properties(new Call[]{Bid._3C}, RespondDiamondBid2::diamond_1H_3C, true),
-                properties(new Call[]{Bid._3D}, RespondDiamondBid2::diamond_1H_3D, true),
-                properties(new Call[]{Bid._3H}, RespondDiamondBid2::diamond_1H_3H, true),
-                properties(new Call[]{Bid._3S}, RespondDiamondBid2::diamond_1H_3S, true),
-                properties(new Call[]{Bid._4C}, RespondDiamondBid2::diamond_1H_4C, true),
-                properties(new Call[]{Bid._3NT}, RespondDiamondBid2::diamond_1H_3NT, false),
+                properties(new Call[]{Bid._1NT, Bid._1S}, RespondDiamondBid3::diamond_1H_1NT1S, false),
+                properties(new Call[]{Bid._2C}, RespondDiamondBid3::diamond_1H_2C, true),
+                properties(new Call[]{Bid._2D}, RespondDiamondBid3::diamond_1H_2D, false),
+                properties(new Call[]{Bid._2H}, RespondDiamondBid3::diamond_1H_2H, false),
+                properties(new Call[]{Bid._2S}, RespondDiamondBid3::diamond_1H_2S, true),
+                properties(new Call[]{Bid._2NT}, RespondDiamondBid3::diamond_1H_2NT, true),
+                properties(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_1H_3C, true),
+                properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_1H_3D, true),
+                properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_1H_3H, true),
+                properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_1H_3S, true),
+                properties(new Call[]{Bid._4C}, RespondDiamondBid3::diamond_1H_4C, true),
+                properties(new Call[]{Bid._3NT}, RespondDiamondBid3::diamond_1H_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;
@@ -99,18 +99,18 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._2C, shape(4, 8), shape(Suit.Diamonds, 5, 9), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_1S _2C")),
                 shows(Bid._1NT, highCardPoints(openRange14(ps)), shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), ruleShow(1), id("OpenDiamondBid2.diamond_1S _1NT")),
 
-                properties(new Call[]{Bid._1NT}, RespondDiamondBid2::diamond_1S_1NT, true),
-                properties(new Call[]{Bid._2C}, RespondDiamondBid2::diamond_1S_2C, true),
-                properties(new Call[]{Bid._2D}, RespondDiamondBid2::diamond_1S_2D, false),
-                properties(new Call[]{Bid._2H}, RespondDiamondBid2::diamond_1S_2H, true),
-                properties(new Call[]{Bid._2S}, RespondDiamondBid2::diamond_1S_2S, false),
-                properties(new Call[]{Bid._2NT}, RespondDiamondBid2::diamond_1S_2NT, false),
-                properties(new Call[]{Bid._3C}, RespondDiamondBid2::diamond_1S_3C, false),
-                properties(new Call[]{Bid._3D}, RespondDiamondBid2::diamond_1S_3D, false),
-                properties(new Call[]{Bid._3S}, RespondDiamondBid2::diamond_1S_3S, false),
-                properties(new Call[]{Bid._3H}, RespondDiamondBid2::diamond_1S_3H, false),
-                properties(new Call[]{Bid._4C}, RespondDiamondBid2::diamond_1S_4C, false),
-                properties(new Call[]{Bid._3NT}, RespondDiamondBid2::diamond_1S_3NT, false),
+                properties(new Call[]{Bid._1NT}, RespondDiamondBid3::diamond_1S_1NT, true),
+                properties(new Call[]{Bid._2C}, RespondDiamondBid3::diamond_1S_2C, true),
+                properties(new Call[]{Bid._2D}, RespondDiamondBid3::diamond_1S_2D, false),
+                properties(new Call[]{Bid._2H}, RespondDiamondBid3::diamond_1S_2H, true),
+                properties(new Call[]{Bid._2S}, RespondDiamondBid3::diamond_1S_2S, false),
+                properties(new Call[]{Bid._2NT}, RespondDiamondBid3::diamond_1S_2NT, false),
+                properties(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_1S_3C, false),
+                properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_1S_3D, false),
+                properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_1S_3S, false),
+                properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_1S_3H, false),
+                properties(new Call[]{Bid._4C}, RespondDiamondBid3::diamond_1S_4C, false),
+                properties(new Call[]{Bid._3NT}, RespondDiamondBid3::diamond_1S_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;
@@ -131,8 +131,8 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._2H, shape(4, 4), highCardPoints(BID_15_17), GOOD_PLUS_SUIT, ruleShow(1), id("OpenDiamondBid2.diamond_1NT _2H")),
                 shows(Bid._2S, shape(4, 4), highCardPoints(BID_15_17), GOOD_PLUS_SUIT, ruleShow(1), id("OpenDiamondBid2.diamond_1NT _2S")),
                 shows(Bid._3C, shape(5, 13), shape(Suit.Diamonds, 5, 13), highCardPoints(BID_15_17), GOOD_PLUS_SUIT, ruleShow(1), id("OpenDiamondBid2.diamond_1NT _3C")),
-                properties(new Call[]{Bid._2H, Bid._2S}, RespondDiamondBid2::diamond_1NT_2H2S, true),
-                properties(new Call[]{Bid._3C}, RespondDiamondBid2::diamond_1NT_3C, true),
+                properties(new Call[]{Bid._2H, Bid._2S}, RespondDiamondBid3::diamond_1NT_2H2S, true),
+                properties(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_1NT_3C, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;
@@ -163,14 +163,14 @@ public class OpenDiamondBid2 extends WJ2025 {
 
                 shows(Bid._2D, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2C _2D")),
 
-                properties(new Call[]{Bid._2D}, RespondDiamondBid2::diamond_2C_2D, false),
-                properties(new Call[]{Bid._2H}, RespondDiamondBid2::diamond_2C_2H, false),
-                properties(new Call[]{Bid._2S}, RespondDiamondBid2::diamond_2C_2S, false),
-                properties(new Call[]{Bid._2NT}, RespondDiamondBid2::diamond_2C_2NT, false),
-                properties(new Call[]{Bid._3C}, RespondDiamondBid2::diamond_2C_3C, false),
-                properties(new Call[]{Bid._3D}, RespondDiamondBid2::diamond_2C_3D, false),
-                properties(new Call[]{Bid._3H}, RespondDiamondBid2::diamond_2C_3H, false),
-                properties(new Call[]{Bid._3S}, RespondDiamondBid2::diamond_2C_3S, false),
+                properties(new Call[]{Bid._2D}, RespondDiamondBid3::diamond_2C_2D, false),
+                properties(new Call[]{Bid._2H}, RespondDiamondBid3::diamond_2C_2H, false),
+                properties(new Call[]{Bid._2S}, RespondDiamondBid3::diamond_2C_2S, false),
+                properties(new Call[]{Bid._2NT}, RespondDiamondBid3::diamond_2C_2NT, false),
+                properties(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_2C_3C, false),
+                properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2C_3D, false),
+                properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_2C_3H, false),
+                properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_2C_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;
@@ -198,13 +198,13 @@ public class OpenDiamondBid2 extends WJ2025 {
 
                 shows(Bid._3C, shape(4, 4), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2D _3C")),
 
-                properties(new Call[]{Bid._2H}, RespondDiamondBid2::diamond_2D_2H, false),
-                properties(new Call[]{Bid._2S}, RespondDiamondBid2::diamond_2D_2S, false),
-                properties(new Call[]{Bid._2NT}, RespondDiamondBid2::diamond_2D_2NT, false),
-                properties(new Call[]{Bid._3C}, RespondDiamondBid2::diamond_2D_3C, false),
-                properties(new Call[]{Bid._3D}, RespondDiamondBid2::diamond_2D_3D, false),
-                properties(new Call[]{Bid._3H}, RespondDiamondBid2::diamond_2D_3H, false),
-                properties(new Call[]{Bid._3S}, RespondDiamondBid2::diamond_2D_3S, false),
+                properties(new Call[]{Bid._2H}, RespondDiamondBid3::diamond_2D_2H, false),
+                properties(new Call[]{Bid._2S}, RespondDiamondBid3::diamond_2D_2S, false),
+                properties(new Call[]{Bid._2NT}, RespondDiamondBid3::diamond_2D_2NT, false),
+                properties(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_2D_3C, false),
+                properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2D_3D, false),
+                properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_2D_3H, false),
+                properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_2D_3S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;
@@ -235,12 +235,12 @@ public class OpenDiamondBid2 extends WJ2025 {
 
                 shows(Bid._2S, noFit(7), shape(Suit.Spades, 3, 3), betterThan(Suit.Spades, Suit.Hearts), id("OpenDiamondBid2.diamond_2H _2S")), //bez ruleShow
 
-                properties(new Call[]{Bid._2S}, RespondDiamondBid2::diamond_2H_2S, false),
-                properties(new Call[]{Bid._2NT}, RespondDiamondBid2::diamond_2H_2NT, false),
-                properties(new Call[]{Bid._3C}, RespondDiamondBid2::diamond_2H_3C, true),
-                properties(new Call[]{Bid._3D}, RespondDiamondBid2::diamond_2H_3D, false),
-                properties(new Call[]{Bid._4H}, RespondDiamondBid2::diamond_2H_4H, false),
-                properties(new Call[]{Bid._4S}, RespondDiamondBid2::diamond_2H_4S, false),
+                properties(new Call[]{Bid._2S}, RespondDiamondBid3::diamond_2H_2S, false),
+                properties(new Call[]{Bid._2NT}, RespondDiamondBid3::diamond_2H_2NT, false),
+                properties(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_2H_3C, true),
+                properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2H_3D, false),
+                properties(new Call[]{Bid._4H}, RespondDiamondBid3::diamond_2H_4H, false),
+                properties(new Call[]{Bid._4S}, RespondDiamondBid3::diamond_2H_4S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;
@@ -264,12 +264,12 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._3S, shape(4, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2S _3S")),
                 shows(Bid._2NT, BALANCED, highCardPoints(BID_14_17), ruleShow(1), id("OpenDiamondBid2.diamond_2S _2NT")),
 
-                properties(new Call[]{Bid._2NT}, RespondDiamondBid2::diamond_2S_2NT, false),
-                properties(new Call[]{Bid._3C}, RespondDiamondBid2::diamond_2S_3C, false),
-                properties(new Call[]{Bid._3D}, RespondDiamondBid2::diamond_2S_3D, false),
-                properties(new Call[]{Bid._3H}, RespondDiamondBid2::diamond_2S_3H, false),
-                properties(new Call[]{Bid._3S}, RespondDiamondBid2::diamond_2S_3S, false),
-                properties(new Call[]{Bid._3NT}, RespondDiamondBid2::diamond_2S_3NT, false),
+                properties(new Call[]{Bid._2NT}, RespondDiamondBid3::diamond_2S_2NT, false),
+                properties(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_2S_3C, false),
+                properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2S_3D, false),
+                properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_2S_3H, false),
+                properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_2S_3S, false),
+                properties(new Call[]{Bid._3NT}, RespondDiamondBid3::diamond_2S_3NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;
@@ -289,8 +289,8 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._3D, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2S _3D")),
                 shows(Bid._3C, setTrumpColor(Suit.Diamonds), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid2.diamond_2S _3C")),
 
-                propertiesForcingToGame(new Call[]{Bid._3C}, RespondDiamondBid2::diamond_2NT_3C, true),
-                properties(new Call[]{Bid._3D}, RespondDiamondBid2::diamond_2NT_3D, true),
+                propertiesForcingToGame(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_2NT_3C, true),
+                properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2NT_3D, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;
@@ -313,10 +313,10 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._3D, shape(6, 13), noFit(), ruleShow(1), DECENT_PLUS_SUIT, id("OpenDiamondBid2.diamond_3C _3D")),
                 shows(Call.PASS, highCardPoints(openRange13(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_3C _PASS")),
 
-                properties(new Call[]{Bid._3D}, RespondDiamondBid2::diamond_3C_3D, false),
-                properties(new Call[]{Bid._3H}, RespondDiamondBid2::diamond_3C_3H, true),
-                properties(new Call[]{Bid._3S}, RespondDiamondBid2::diamond_3C_3S, true),
-                properties(new Call[]{Bid._4C}, RespondDiamondBid2::diamond_3C_4C, true),
+                properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_3C_3D, false),
+                properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_3C_3H, true),
+                properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_3C_3S, true),
+                properties(new Call[]{Bid._4C}, RespondDiamondBid3::diamond_3C_4C, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         return choices;

@@ -7,9 +7,7 @@ import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.Tools.SuitQuality;
 import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
-import com.example.bridge.bidding.WJ2025.Diamond.RespondDiamondBid2;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
@@ -77,7 +75,7 @@ public class OpenHeartBid2 extends WJ2025 {
         choices.addRules(
                 shows(Bid._4H, highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid2.heart_2NT _4H")),
                 shows(Bid._3H, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid2.heart_2NT _3H")),
-                properties(new Call[]{Bid._3H}, RespondHeartBid2::heart_2NT_3H, false),
+                properties(new Call[]{Bid._3H}, RespondHeartBid3::heart_2NT_3H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -111,7 +109,7 @@ public class OpenHeartBid2 extends WJ2025 {
                 shows(Bid._2S, shape(4, 13), highCardPoints(BID_15_17), DECENT_PLUS_SUIT, ruleShow(1), id("OpenHeartBid2.heart_2D _2S")),
                 shows(Bid._2H, highCardPoints(openRange14(ps)), shape(Suit.Clubs, 0, 3), ruleShow(1), id("OpenHeartBid2.heart_2D _2H")),
 
-                properties(new Call[]{Bid._2H}, RespondHeartBid2::heart_2D_2H, false),
+                properties(new Call[]{Bid._2H}, RespondHeartBid3::heart_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
         );
@@ -131,8 +129,8 @@ public class OpenHeartBid2 extends WJ2025 {
                 shows(Bid._2H, highCardPoints(openRange14(ps)), shape(Suit.Diamonds, 0, 3), DECENT_PLUS_SUIT, ruleShow(1), id("OpenHeartBid2.diamond_1H _2H")),
                 shows(Bid._2D, shape(4, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenHeartBid2.diamond_1H _2D")),
 
-                properties(new Call[]{Bid._2D}, RespondHeartBid2::heart_2C_2D, false),
-                properties(new Call[]{Bid._2H}, RespondHeartBid2::heart_2C_2H, false),
+                properties(new Call[]{Bid._2D}, RespondHeartBid3::heart_2C_2D, false),
+                properties(new Call[]{Bid._2H}, RespondHeartBid3::heart_2C_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -158,8 +156,8 @@ public class OpenHeartBid2 extends WJ2025 {
 
                 shows(Call.PASS, shape(4, 13), shape5332(), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid2.heart_1NT _pass")),
 
-                properties(new Call[]{Bid._2C}, RespondHeartBid2::heart_1NT_2C, false),
-                properties(new Call[]{Bid._2D}, RespondHeartBid2::heart_1NT_2D, false),
+                properties(new Call[]{Bid._2C}, RespondHeartBid3::heart_1NT_2C, false),
+                properties(new Call[]{Bid._2D}, RespondHeartBid3::heart_1NT_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
@@ -194,11 +192,11 @@ public class OpenHeartBid2 extends WJ2025 {
 
                 shows(Bid._1NT, noFit(), shape5332(Suit.Hearts), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid2.heart_1S _1NT")),
 
-                properties(new Call[]{Bid._1NT}, RespondHeartBid2::heart_1S_1NT, false),
-                properties(new Call[]{Bid._2C}, RespondHeartBid2::heart_1S_2C, true),
-                properties(new Call[]{Bid._2H}, RespondHeartBid2::heart_1S_2H, false),
-                properties(new Call[]{Bid._3C}, RespondHeartBid2::heart_1S_3C, false),
-                properties(new Call[]{Bid._3D}, RespondHeartBid2::heart_1S_3D, false),
+                properties(new Call[]{Bid._1NT}, RespondHeartBid3::heart_1S_1NT, false),
+                properties(new Call[]{Bid._2C}, RespondHeartBid3::heart_1S_2C, true),
+                properties(new Call[]{Bid._2H}, RespondHeartBid3::heart_1S_2H, false),
+                properties(new Call[]{Bid._3C}, RespondHeartBid3::heart_1S_3C, false),
+                properties(new Call[]{Bid._3D}, RespondHeartBid3::heart_1S_3D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
         );

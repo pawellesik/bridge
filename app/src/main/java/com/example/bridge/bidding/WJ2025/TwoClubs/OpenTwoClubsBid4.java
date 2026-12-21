@@ -10,7 +10,7 @@ import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class OpenTwoClubsBid3 extends WJ2025 {
+public class OpenTwoClubsBid4 extends WJ2025 {
     public static PositionCalls twoClubs_2NT_3S_4C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
@@ -62,8 +62,8 @@ public class OpenTwoClubsBid3 extends WJ2025 {
                 shows(Bid._3H, betterThan(Suit.Spades, Suit.Hearts), shape(Suit.Spades, 5,13), ruleShow(1), id("OpenTwoClubsBid3.twoClubs_2NT_3C_3D _3H")),
                 shows(Bid._3S, betterThan(Suit.Hearts, Suit.Spades), shape(Suit.Hearts, 5,13), ruleShow(1), id("OpenTwoClubsBid3.twoClubs_2NT_3C_3D _3S")),
 
-                properties(new Call[]{Bid._3H}, RespondTwoClubsBid3::twoClubs_2NT_3C_3D_3H, true),
-                properties(new Call[]{Bid._3S}, RespondTwoClubsBid3::twoClubs_2NT_3C_3D_3S, true),
+                properties(new Call[]{Bid._3H}, RespondTwoClubsBid5::twoClubs_2NT_3C_3D_3H, true),
+                properties(new Call[]{Bid._3S}, RespondTwoClubsBid5::twoClubs_2NT_3C_3D_3S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));

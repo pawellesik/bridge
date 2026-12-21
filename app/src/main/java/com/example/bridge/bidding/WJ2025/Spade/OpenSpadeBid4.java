@@ -1,7 +1,6 @@
 package com.example.bridge.bidding.WJ2025.Spade;
 
 import com.example.bridge.bidding.Tools.Bid;
-import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
@@ -10,7 +9,7 @@ import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
 import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class OpenSpadeBid3 extends WJ2025 {
+public class OpenSpadeBid4 extends WJ2025 {
 
     public static final Range BID_12_14 = new Range(12, 14);
     public static final Range BID_15_17 = new Range(15, 17);

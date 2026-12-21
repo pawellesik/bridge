@@ -63,10 +63,10 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
                 shows(Bid._3D, BID_6_8, shape(Suit.Spades, 5, 8), shape(Suit.Diamonds, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3D")),
                 shows(Bid._3C, BID_6_8, shape(Suit.Spades, 5, 8), shape(Suit.Clubs, 5, 8), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_2NT _3C")),
 
-                properties(new Call[]{Bid._3S}, RespondTwoSpadesBid2::twoSpades_2NT_3S, true),
-                properties(new Call[]{Bid._3H}, RespondTwoSpadesBid2::twoSpades_2NT_3H, true),
-                properties(new Call[]{Bid._3D}, RespondTwoSpadesBid2::twoSpades_2NT_3D, false),
-                properties(new Call[]{Bid._3C}, RespondTwoSpadesBid2::twoSpades_2NT_3C, false),
+                properties(new Call[]{Bid._3S}, RespondTwoSpadesBid3::twoSpades_2NT_3S, true),
+                properties(new Call[]{Bid._3H}, RespondTwoSpadesBid3::twoSpades_2NT_3H, true),
+                properties(new Call[]{Bid._3D}, RespondTwoSpadesBid3::twoSpades_2NT_3D, false),
+                properties(new Call[]{Bid._3C}, RespondTwoSpadesBid3::twoSpades_2NT_3C, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
