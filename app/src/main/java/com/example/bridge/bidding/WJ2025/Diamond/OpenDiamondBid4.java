@@ -58,7 +58,7 @@ public class OpenDiamondBid4 extends WJ2025 {
                 shows(Bid._3H, shape(3, 3), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _3H")),//plesik nigdy nie wystąpi !!!
                 shows(Bid._2NT, shape(Suit.Hearts, 0, 2), stopped(Suit.Clubs), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2NT")),
                 shows(Bid._2S, shape(Suit.Hearts, 0, 2), not(stopped(Suit.Clubs)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2S")),
-                shows(Bid._2H, shape(3, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2H")),
+                shows(Bid._2H, shape(3, 3), BID_12_14, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2H")),
                 properties(new Call[]{Bid._2S}, RespondDiamondBid5::diamond_1H_1NT1S_2D_2S, true),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
