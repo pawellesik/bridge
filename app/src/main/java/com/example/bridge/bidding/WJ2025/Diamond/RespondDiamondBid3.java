@@ -17,9 +17,9 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 public class RespondDiamondBid3 extends WJ2025 {
 
     public static final HandConstraint BID_10_12 = highCardPoints(10, 12);
-    public static final HandConstraint BID_13_28 = highCardPoints(13, 28);
+    public static final HandConstraint BID_13_40 = highCardPoints(13, 40);
     public static final HandConstraint BID_7_9 = highCardPoints(7, 9);
-    public static final HandConstraint BID_10_28 = highCardPoints(10, 28);
+    public static final HandConstraint BID_10_40 = highCardPoints(10, 40);
     public static final Range BID_PAIR_25_31 = new Range(25, 31);
 
     // =========================================================================
@@ -41,7 +41,7 @@ public class RespondDiamondBid3 extends WJ2025 {
                 shows(Bid._3H, shape(6, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid2.oneHeart_OneSpade1NT _3H")),
                 shows(Bid._3D, shape(4, 13), shape(Suit.Hearts, 4, 4), BID_10_12, ruleShow(1), id("RespondDiamondBid2.oneHeart_OneSpade1NT _3D")),
                 shows(Bid._3C, shape(6, 13), BID_7_9, ruleShow(1), id("RespondDiamondBid2.oneHeart_OneSpade1NT _3C")),
-                shows(Bid._2D, BID_13_28, ruleShow(1), note("Strong checkback"), id("RespondDiamondBid2.oneHeart_OneSpade1NT _2D")),
+                shows(Bid._2D, BID_13_40, ruleShow(1), note("Strong checkback"), id("RespondDiamondBid2.oneHeart_OneSpade1NT _2D")),
                 shows(Bid._2C, BID_10_12, ruleShow(1), note("Weak checkback"), id("RespondDiamondBid2.oneHeart_OneSpade1NT _2C")),
 
                 shows(Bid._1NT, noFit(7), id("RespondDiamondBid2.oneHeart_OneSpade1NT _1NT")), //plesik moje, moze dać 2D ?
@@ -71,7 +71,7 @@ public class RespondDiamondBid3 extends WJ2025 {
                 shows(Bid._3D, fit(), BID_10_12, ruleShow(1), id("RespondDiamondBid2.oneHeart_TwoClub _3D")),
                 shows(Bid._3C, fit(), BID_10_12, ruleShow(1), id("RespondDiamondBid2.oneHeart_TwoClub _3C")),
                 shows(Bid._2NT, BID_10_12, BALANCED, ruleShow(1), id("RespondDiamondBid2.oneHeart_TwoClub _2NT")),
-                shows(Bid._2S, shape(4, 13), BID_13_28, ruleShow(1), id("RespondDiamondBid2.oneHeart_TwoClub _2S")),
+                shows(Bid._2S, shape(4, 13), BID_13_40, ruleShow(1), id("RespondDiamondBid2.oneHeart_TwoClub _2S")),
                 shows(Bid._2D, shape(4, 13), betterThan(Suit.Diamonds, Suit.Clubs), BID_7_9, ruleShow(1), id("RespondDiamondBid2.oneHeart_TwoClub _2D")),
                 shows(Call.PASS, betterThan(Suit.Clubs, Suit.Diamonds), BID_7_9, ruleShow(1), id("RespondDiamondBid2.oneHeart_TwoClub _pass")),
 
@@ -99,7 +99,7 @@ public class RespondDiamondBid3 extends WJ2025 {
                 shows(Bid._3S, shape(6, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid2.oneSpade_OneSpade1NT _3H")),
                 shows(Bid._3D, shape(4, 13), shape(Suit.Spades, 4, 4), BID_10_12, ruleShow(1), id("RespondDiamondBid2.oneSpade_OneSpade1NT _3D")),
                 shows(Bid._3C, shape(6, 13), BID_7_9, ruleShow(1), id("RespondDiamondBid2.oneSpade_OneSpade1NT _3C")),
-                shows(Bid._2D, BID_13_28, ruleShow(1), note("Strong checkback"), id("RespondDiamondBid2.oneSpade_OneSpade1NT _2D")),
+                shows(Bid._2D, BID_13_40, ruleShow(1), note("Strong checkback"), id("RespondDiamondBid2.oneSpade_OneSpade1NT _2D")),
                 shows(Bid._2C, BID_10_12, ruleShow(1), note("Weak checkback"), id("RespondDiamondBid2.oneSpade_OneSpade1NT _2C")),
 
                 properties(new Call[]{Bid._2C}, OpenDiamondBid4::diamond_1S_1NT_2C, true),
@@ -127,7 +127,7 @@ public class RespondDiamondBid3 extends WJ2025 {
                 shows(Bid._3D, fit(), BID_10_12, ruleShow(1), id("RespondDiamondBid2.oneSpade_TwoClub _3D")),
                 shows(Bid._3C, fit(), BID_10_12, ruleShow(1), id("RespondDiamondBid2.oneSpade_TwoClub _3C")),
                 shows(Bid._2NT, BID_10_12, BALANCED, ruleShow(1), id("RespondDiamondBid2.oneSpade_TwoClub _2NT")),
-                shows(Bid._2H, shape(4, 13), BID_13_28, ruleShow(1), id("RespondDiamondBid2.oneSpade_TwoClub _2S")),
+                shows(Bid._2H, shape(4, 13), BID_13_40, ruleShow(1), id("RespondDiamondBid2.oneSpade_TwoClub _2S")),
                 shows(Bid._2D, shape(4, 13), betterThan(Suit.Diamonds, Suit.Clubs), BID_7_9, ruleShow(1), id("RespondDiamondBid2.oneSpade_TwoClub _2D")),
                 shows(Call.PASS, betterThan(Suit.Clubs, Suit.Diamonds), BID_7_9, ruleShow(1), id("RespondDiamondBid2.oneSpade_TwoClub _pass")),
 
@@ -151,9 +151,9 @@ public class RespondDiamondBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3H, shape(4, 13), shape(Suit.Spades, 5, 13), BID_10_28, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondDiamondBid2.oneSpade_twoHeard _3H")),
-                shows(Bid._3C, shape(Suit.Hearts, 0, 3), not(stopped(Suit.Clubs)), BID_10_28, ruleShow(1), ruleDescription("Ask for a stopper"), id("RespondDiamondBid2.oneSpade_twoHeard _3C")),
-                shows(Bid._2NT, shape(Suit.Hearts, 0, 3), BID_10_28, ruleShow(1), ruleDescription("Asking about shape"), id("RespondDiamondBid2.oneSpade_twoHeard _2NT")),
+                shows(Bid._3H, shape(4, 13), shape(Suit.Spades, 5, 13), BID_10_40, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondDiamondBid2.oneSpade_twoHeard _3H")),
+                shows(Bid._3C, shape(Suit.Hearts, 0, 3), not(stopped(Suit.Clubs)), BID_10_40, ruleShow(1), ruleDescription("Ask for a stopper"), id("RespondDiamondBid2.oneSpade_twoHeard _3C")),
+                shows(Bid._2NT, shape(Suit.Hearts, 0, 3), BID_10_40, ruleShow(1), ruleDescription("Asking about shape"), id("RespondDiamondBid2.oneSpade_twoHeard _2NT")),
                 shows(Bid._2S, shape(5, 13), BID_7_9, ruleShow(1), id("RespondDiamondBid2.oneSpade_twoHeard _2S")),
                 shows(Bid._3D, shape(2, 13), BID_7_9, ruleShow(1), id("RespondDiamondBid2.oneSpade_twoHeard _3D")),
 

@@ -15,9 +15,7 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenDiamondBid2 extends WJ2025 {
 
-    public static final HandConstraint BID_12_17 = highCardPoints(12, 17);
     public static final HandConstraint BID_12_14 = highCardPoints(12, 14);
-    public static final HandConstraint BID_12_13 = highCardPoints(12, 13);
     public static final HandConstraint BID_15_17 = highCardPoints(15, 17);
     public static final HandConstraint BID_16_17 = highCardPoints(16, 17);
     public static final HandConstraint BID_14_17 = highCardPoints(14, 17);

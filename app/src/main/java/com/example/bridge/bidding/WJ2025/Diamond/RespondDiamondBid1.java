@@ -13,15 +13,15 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondDiamondBid1 extends WJ2025 {
 
-    public static final HandConstraint BID_8_28 = highCardPoints(7, 28);
+    public static final HandConstraint BID_7_40 = highCardPoints(7, 40);
     public static final HandConstraint BID_7_10 = highCardPoints(7, 10);
     public static final HandConstraint BID_11_12 = highCardPoints(11, 12);
     public static final HandConstraint BID_13_16 = highCardPoints(13, 16);
-    public static final HandConstraint BID_13_28 = highCardPoints(13, 28);
-    public static final HandConstraint BID_12_28 = highCardPoints(12, 28);
+    public static final HandConstraint BID_13_40 = highCardPoints(13, 40);
+    public static final HandConstraint BID_12_40 = highCardPoints(12, 40);
     public static final HandConstraint BID_7_9 = highCardPoints(7, 9); // oryginalenie jest 5,9
     public static final HandConstraint BID_10_11 = highCardPoints(10, 11);
-    public static final HandConstraint BID_10_28 = highCardPoints(10, 28);
+    public static final HandConstraint BID_10_40 = highCardPoints(10, 40);
 
     // =========================================================================
     // WIEDZA PUBLICZNA (PublicHandSummary) W 1. OKRĄŻENIU ODPOWIADAJĄCEGO S (1D)
@@ -49,22 +49,22 @@ public class RespondDiamondBid1 extends WJ2025 {
 
                 shows(Bid._2NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_11_12, ruleShow(1), id("RespondDiamondBid1.oneDiamond _2NT")),
 
-                shows(Bid._2S, BID_13_28, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2S")),
+                shows(Bid._2S, BID_13_40, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2S")),
 
                 shows(Bid._2H, BID_7_9, shape(Suit.Spades, 5, 9), shape(Suit.Hearts, 4, 8), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2H")),
 
-                shows(Bid._2D, shape(4, 13), BID_10_28, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2D")),
+                shows(Bid._2D, shape(4, 13), BID_10_40, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondDiamondBid1.oneDiamond _2D")),
 
-                shows(Bid._2C, shape(5, 13), BID_12_28, ruleShow(1), id("RespondDiamondBid1.oneDiamond _2C")),
+                shows(Bid._2C, shape(5, 13), BID_12_40, ruleShow(1), id("RespondDiamondBid1.oneDiamond _2C")),
 
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_7_10, ruleShow(1), id("RespondDiamondBid1.oneDiamond _1NT")),
 
-                shows(Bid._1H, shape(6, 13), BID_8_28, id("RespondDiamondBid1.oneDiamond _1H")),
-                shows(Bid._1S, shape(6, 13), BID_8_28, id("RespondDiamondBid1.oneDiamond _1S")),
-                shows(Bid._1H, shape(5, 13), BID_8_28, id("RespondDiamondBid1.oneDiamond _1H")),
-                shows(Bid._1S, shape(5, 13), BID_8_28, id("RespondDiamondBid1.oneDiamond _1S")),
-                shows(Bid._1H, shape(4, 13), BID_8_28, ruleShow(1), id("RespondDiamondBid1.oneDiamond _1H")),
-                shows(Bid._1S, shape(4, 13), BID_8_28, ruleShow(1), id("RespondDiamondBid1.oneDiamond _1S")),
+                shows(Bid._1H, shape(6, 13), BID_7_40, id("RespondDiamondBid1.oneDiamond _1H")),
+                shows(Bid._1S, shape(6, 13), BID_7_40, id("RespondDiamondBid1.oneDiamond _1S")),
+                shows(Bid._1H, shape(5, 13), BID_7_40, id("RespondDiamondBid1.oneDiamond _1H")),
+                shows(Bid._1S, shape(5, 13), BID_7_40, id("RespondDiamondBid1.oneDiamond _1S")),
+                shows(Bid._1H, shape(4, 13), BID_7_40, ruleShow(1), id("RespondDiamondBid1.oneDiamond _1H")),
+                shows(Bid._1S, shape(4, 13), BID_7_40, ruleShow(1), id("RespondDiamondBid1.oneDiamond _1S")),
 
                 properties(new Call[]{Bid._1H}, OpenDiamondBid2::diamond_1H, true),
                 properties(new Call[]{Bid._1S}, OpenDiamondBid2::diamond_1S, true),

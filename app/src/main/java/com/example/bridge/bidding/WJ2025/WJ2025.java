@@ -12,10 +12,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class WJ2025 extends Bidder implements IBiddingSystem {
-
-    public static Range openRange17(PositionState ps) {
+    public static Range openRange13(PositionState ps) {
         int min = (ps != null && ps.getSeat() >= 3) ? 11 : 12;
-        return new Range(min, 17);
+        return new Range(min, 13);
     }
 
     public static Range openRange14(PositionState ps) {
@@ -23,10 +22,21 @@ public class WJ2025 extends Bidder implements IBiddingSystem {
         return new Range(min, 14);
     }
 
-    public static Range openRange13(PositionState ps) {
+    public static Range openRange15(PositionState ps) {
         int min = (ps != null && ps.getSeat() >= 3) ? 11 : 12;
-        return new Range(min, 13);
+        return new Range(min, 15);
     }
+
+    public static Range openRange16(PositionState ps) {
+        int min = (ps != null && ps.getSeat() >= 3) ? 11 : 12;
+        return new Range(min, 16);
+    }
+
+    public static Range openRange17(PositionState ps) {
+        int min = (ps != null && ps.getSeat() >= 3) ? 11 : 12;
+        return new Range(min, 17);
+    }
+
 
     @Override
     public PositionCalls getPositionCalls(PositionState ps) {
