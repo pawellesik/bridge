@@ -3,6 +3,7 @@ package com.example.bridge.bidding.WJ2025.Diamond;
 import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
+import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
@@ -12,9 +13,9 @@ import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
 import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenDiamondBid4 extends WJ2025 {
-    public static final Range BID_15_17 = new Range(15, 17);
-    public static final Range BID_12_14 = new Range(12, 14);
-    public static final Range BID_12_17 = new Range(12, 17);
+    public static final HandConstraint BID_15_17 = highCardPoints(15, 17);
+    public static final HandConstraint BID_12_14 = highCardPoints(12, 14);
+    public static final HandConstraint BID_12_17 = highCardPoints(12, 17);
 
     // =========================================================================
     // WIEDZA PUBLICZNA (PublicHandSummary) W 3. OKRĄŻENIU OTWIERAJĄCEGO N (1D)
@@ -53,8 +54,8 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3NT, shape(Suit.Hearts, 0, 2), stopped(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _3NT")),
-                shows(Bid._3H, shape(3, 3), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _3H")),//plesik nigdy nie wystąpi !!!
+                shows(Bid._3NT, shape(Suit.Hearts, 0, 2), stopped(Suit.Clubs), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _3NT")),
+                shows(Bid._3H, shape(3, 3), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _3H")),//plesik nigdy nie wystąpi !!!
                 shows(Bid._2NT, shape(Suit.Hearts, 0, 2), stopped(Suit.Clubs), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2NT")),
                 shows(Bid._2S, shape(Suit.Hearts, 0, 2), not(stopped(Suit.Clubs)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2S")),
                 shows(Bid._2H, shape(3, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_1NT1S_2D _2H")),
@@ -77,8 +78,8 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3NT, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), stopped(Suit.Spades), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3NT")),
-                shows(Bid._3S, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Hearts, 0, 2), not(stopped(Suit.Spades)), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3S")),
+                shows(Bid._3NT, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), stopped(Suit.Spades), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3NT")),
+                shows(Bid._3S, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Hearts, 0, 2), not(stopped(Suit.Spades)), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3S")),
                 shows(Bid._3H, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Hearts, 3, 3), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 4), not(stopped(Suit.Spades)), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3D")),
                 shows(Bid._3C, shape(Suit.Diamonds, 5, 8), shape(Suit.Clubs, 5, 8), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1H_2C_2S _3D")),
@@ -121,8 +122,8 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3NT, shape(Suit.Spades, 0, 2), stopped(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _3NT")),
-                shows(Bid._3S, shape(3, 3), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _3H")),
+                shows(Bid._3NT, shape(Suit.Spades, 0, 2), stopped(Suit.Clubs), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _3NT")),
+                shows(Bid._3S, shape(3, 3), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _3H")),
                 shows(Bid._2NT, shape(Suit.Spades, 0, 2), stopped(Suit.Clubs), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _2NT")),
                 shows(Bid._2S, shape(3, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _2S")),
                 shows(Bid._2H, shape(Suit.Spades, 0, 2), not(stopped(Suit.Clubs)), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_1NT_2D _2H")),
@@ -145,8 +146,8 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3NT, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), stopped(Suit.Hearts), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3NT")),
-                shows(Bid._3H, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Spades, 0, 2), not(stopped(Suit.Hearts)), highCardPoints(BID_15_17), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3S")),
+                shows(Bid._3NT, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), stopped(Suit.Hearts), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3NT")),
+                shows(Bid._3H, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Spades, 0, 2), not(stopped(Suit.Hearts)), BID_15_17, ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3S")),
                 shows(Bid._3S, shape(Suit.Diamonds, 5, 5), shape(Suit.Clubs, 4, 4), shape(Suit.Spades, 3, 3), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 4), not(stopped(Suit.Hearts)), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3D")),
                 shows(Bid._3C, shape(Suit.Diamonds, 5, 8), shape(Suit.Clubs, 5, 8), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid3.diamond_1S_2C_2H _3D")),

@@ -1,6 +1,7 @@
 package com.example.bridge.bidding.WJ2025.Spade;
 
 import com.example.bridge.bidding.Tools.Bid;
+import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
@@ -11,9 +12,9 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenSpadeBid4 extends WJ2025 {
 
-    public static final Range BID_12_14 = new Range(12, 14);
-    public static final Range BID_15_17 = new Range(15, 17);
-    public static final Range BID_12_17 = new Range(12, 17);
+    public static final HandConstraint BID_12_14 = highCardPoints(12, 14);
+    public static final HandConstraint BID_15_17 = highCardPoints(15, 17);
+    public static final HandConstraint BID_12_17 = highCardPoints(12, 17);
 
     public static PositionCalls spade_2C_2D_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);

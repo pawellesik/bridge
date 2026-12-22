@@ -2,6 +2,7 @@ package com.example.bridge.bidding.WJ2025.Diamond;
 
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
+import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
@@ -12,10 +13,10 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondDiamondBid5 extends WJ2025 {
 
-    public static final Range BID_13_16 = new Range(13, 16);
-    public static final Range BID_10_11 = new Range(10, 11);
-    public static final Range BID_10_12 = new Range(10, 12);
-    public static final Range BID_11_12 = new Range(11, 12);
+    public static final HandConstraint BID_13_16 = highCardPoints(13, 16);
+    public static final HandConstraint BID_10_11 = highCardPoints(10, 11);
+    public static final HandConstraint BID_10_12 = highCardPoints(10, 12);
+    public static final HandConstraint BID_11_12 = highCardPoints(11, 12);
     public static final Range BID_PAIR_25_31 = new Range(25, 31);
 
 
@@ -37,11 +38,11 @@ public class RespondDiamondBid5 extends WJ2025 {
 
         choices.addRules(
                 //shows(Bid._3NT, highCardPoints(TO_GAME), BALANCED, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3NT")),
-                shows(Bid._3D, shape(Suit.Hearts, 5, 5), shape(Suit.Diamonds, 3, 13), highCardPoints(BID_10_12), ruleShow(1), id("RespondDiamondBid3.twoDiamond _3D")),
-                shows(Bid._3C, shape(Suit.Hearts, 4, 4), shape(Suit.Clubs, 5, 13), highCardPoints(BID_10_12), ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
-                shows(Bid._2NT, shape(Suit.Hearts, 5, 5), BALANCED, highCardPoints(BID_11_12), ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
-                shows(Bid._2S, shape(4, 4), highCardPoints(BID_10_11), ruleShow(1), id("RespondDiamondBid3.twoDiamond _2S")),
-                shows(Bid._2H, shape(5, 13), highCardPoints(BID_10_12), ruleShow(1), id("RespondDiamondBid3.twoDiamond _2H")),
+                shows(Bid._3D, shape(Suit.Hearts, 5, 5), shape(Suit.Diamonds, 3, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3D")),
+                shows(Bid._3C, shape(Suit.Hearts, 4, 4), shape(Suit.Clubs, 5, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
+                shows(Bid._2NT, shape(Suit.Hearts, 5, 5), BALANCED, BID_11_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
+                shows(Bid._2S, shape(4, 4), BID_10_11, ruleShow(1), id("RespondDiamondBid3.twoDiamond _2S")),
+                shows(Bid._2H, shape(5, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _2H")),
                 shows(Call.PASS, id("RespondDiamondBid3.twoDiamond PASS")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
@@ -64,11 +65,11 @@ public class RespondDiamondBid5 extends WJ2025 {
 
         choices.addRules(
                 //shows(Bid._3NT, highCardPoints(TO_GAME), BALANCED, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3NT")),
-                shows(Bid._3D, shape(Suit.Hearts, 5, 5), shape(Suit.Diamonds, 3, 13), highCardPoints(BID_10_12), ruleShow(1), id("RespondDiamondBid3.twoDiamond _3D")),
-                shows(Bid._3C, shape(Suit.Hearts, 4, 4), shape(Suit.Clubs, 5, 13), highCardPoints(BID_10_12), ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
-                shows(Bid._2NT, shape(Suit.Hearts, 5, 5), BALANCED, highCardPoints(BID_11_12), ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
-                shows(Bid._2H, shape(4, 4), highCardPoints(BID_10_11), ruleShow(1), id("RespondDiamondBid3.twoDiamond _2H")),
-                shows(Bid._2S, shape(5, 13), highCardPoints(BID_10_12), ruleShow(1), id("RespondDiamondBid3.twoDiamond _2S")),
+                shows(Bid._3D, shape(Suit.Hearts, 5, 5), shape(Suit.Diamonds, 3, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3D")),
+                shows(Bid._3C, shape(Suit.Hearts, 4, 4), shape(Suit.Clubs, 5, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
+                shows(Bid._2NT, shape(Suit.Hearts, 5, 5), BALANCED, BID_11_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
+                shows(Bid._2H, shape(4, 4), BID_10_11, ruleShow(1), id("RespondDiamondBid3.twoDiamond _2H")),
+                shows(Bid._2S, shape(5, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _2S")),
                 shows(Call.PASS, id("RespondDiamondBid3.twoDiamond PASS")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 

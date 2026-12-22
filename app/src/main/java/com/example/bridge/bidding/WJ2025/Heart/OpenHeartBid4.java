@@ -2,6 +2,7 @@ package com.example.bridge.bidding.WJ2025.Heart;
 
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
+import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
@@ -12,9 +13,9 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenHeartBid4 extends WJ2025 {
 
-    public static final Range BID_12_14 = new Range(12, 14);
-    public static final Range BID_15_17 = new Range(15, 17);
-    public static final Range BID_12_17 = new Range(12, 17);
+    public static final HandConstraint BID_12_14 = highCardPoints(12, 14);
+    public static final HandConstraint BID_15_17 = highCardPoints(15, 17);
+    public static final HandConstraint BID_12_17 = highCardPoints(12, 17);
 
     public static PositionCalls heart_1S_1NT_2C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -30,8 +31,8 @@ public class OpenHeartBid4 extends WJ2025 {
     public static PositionCalls heart_1S_1NT_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3NT, shape(Suit.Spades, 0, 2), stopped(Suit.Clubs), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid3.heart_1S_1NT_2D _3NT")), //nigdy nie zajdzie
-                shows(Bid._3S, shape(3, 3), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid3.heart_1S_1NT_2D _3H")), //nigdy nie zajdzie
+                shows(Bid._3NT, shape(Suit.Spades, 0, 2), stopped(Suit.Clubs), BID_15_17, ruleShow(1), id("OpenHeartBid3.heart_1S_1NT_2D _3NT")), //nigdy nie zajdzie
+                shows(Bid._3S, shape(3, 3), BID_15_17, ruleShow(1), id("OpenHeartBid3.heart_1S_1NT_2D _3H")), //nigdy nie zajdzie
                 shows(Bid._2NT, shape(Suit.Spades, 0, 2), stopped(Suit.Clubs), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_1S_1NT_2D _2NT")),
                 shows(Bid._2H, shape(Suit.Spades, 0, 2), not(stopped(Suit.Clubs)), ruleShow(1), id("OpenHeartBid3.heart_1S_1NT_2D _2H")),
                 shows(Bid._2S, shape(3, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_1S_1NT_2D _2S")),
@@ -46,10 +47,10 @@ public class OpenHeartBid4 extends WJ2025 {
     public static PositionCalls heart_1S_2C_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3NT, shape(Suit.Spades, 0, 2), stopped(Suit.Diamonds), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3NT")),
-                shows(Bid._3S, shape(Suit.Spades, 3, 3), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3S")),
-                shows(Bid._3H, shape(6, 13), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3H")),
-                shows(Bid._3D, shape(Suit.Spades, 0, 2), not(stopped(Suit.Diamonds)), highCardPoints(BID_15_17), ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3D")),
+                shows(Bid._3NT, shape(Suit.Spades, 0, 2), stopped(Suit.Diamonds), BID_15_17, ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3NT")),
+                shows(Bid._3S, shape(Suit.Spades, 3, 3), BID_15_17, ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3S")),
+                shows(Bid._3H, shape(6, 13), BID_15_17, ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3H")),
+                shows(Bid._3D, shape(Suit.Spades, 0, 2), not(stopped(Suit.Diamonds)), BID_15_17, ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3D")),
                 shows(Bid._3C, shape(5, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3D")),
                 shows(Bid._2NT, highCardPoints(openRange14(ps)), stopped(Suit.Diamonds), ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _2NT")),
                 shows(Bid._2S, shape(3, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _2S")),

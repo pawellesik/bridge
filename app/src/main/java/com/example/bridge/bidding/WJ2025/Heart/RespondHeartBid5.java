@@ -1,6 +1,7 @@
 package com.example.bridge.bidding.WJ2025.Heart;
 
 import com.example.bridge.bidding.Tools.Bid;
+import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
@@ -12,21 +13,21 @@ import com.example.bridge.bidding.WJ2025.WJ2025;
 public class RespondHeartBid5 extends WJ2025 {
 
 
-    public static final Range BID_13_16 = new Range(13, 16);
-    public static final Range BID_10_12 = new Range(10, 12);
-    public static final Range BID_11_12 = new Range(11, 12);
+    public static final HandConstraint BID_13_16 = highCardPoints(13, 16);
+    public static final HandConstraint BID_10_12 = highCardPoints(10, 12);
+    public static final HandConstraint BID_11_12 = highCardPoints(11, 12);
 
 
     public static PositionCalls heart_1S_1NT_2C_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3NT, highCardPoints(BID_13_16), shape5332(), ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _3NT")),//nigdy nie zajdzie
-                shows(Bid._3H, shape(4,13), shape(Suit.Spades, 5, 5), highCardPoints(BID_10_12), ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _3H")),//nigdy nie zajdzie
-                shows(Bid._3C, shape(5,13), shape(Suit.Spades, 4, 4), highCardPoints(BID_10_12), ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _3C")),
-                shows(Bid._2NT, shape(Suit.Spades, 5, 5), BALANCED, highCardPoints(BID_11_12), ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _2NT")),
-                shows(Bid._2S, shape(5, 13), highCardPoints(BID_10_12), ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _2S")),
-                shows(Bid._2H, shape(2, 2), highCardPoints(BID_10_12), id("RespondHeartBid3.heart_1S_1NT_2C_2D _2S")),
+                shows(Bid._3NT, BID_13_16, shape5332(), ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _3NT")),//nigdy nie zajdzie
+                shows(Bid._3H, shape(4,13), shape(Suit.Spades, 5, 5), BID_10_12, ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _3H")),//nigdy nie zajdzie
+                shows(Bid._3C, shape(5,13), shape(Suit.Spades, 4, 4), BID_10_12, ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _3C")),
+                shows(Bid._2NT, shape(Suit.Spades, 5, 5), BALANCED, BID_11_12, ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _2NT")),
+                shows(Bid._2S, shape(5, 13), BID_10_12, ruleShow(1), id("RespondHeartBid3.heart_1S_1NT_2C_2D _2S")),
+                shows(Bid._2H, shape(2, 2), BID_10_12, id("RespondHeartBid3.heart_1S_1NT_2C_2D _2S")),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ2025.compBids(ps));
