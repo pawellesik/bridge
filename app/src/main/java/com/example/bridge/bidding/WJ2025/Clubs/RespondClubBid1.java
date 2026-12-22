@@ -18,8 +18,8 @@ public class RespondClubBid1 extends WJ2025 {
     public static final HandConstraint BID_7_11 = highCardPoints(7, 11);
     public static final HandConstraint BID_9_11 = highCardPoints(9, 11);
     public static final HandConstraint BID_11_12 = highCardPoints(11, 12);
-    public static final HandConstraint BID_13_29 = highCardPoints(13, 29);
-    public static final HandConstraint BID_7_29 = highCardPoints(7, 29);
+    public static final HandConstraint BID_13_40 = highCardPoints(13, 40);
+    public static final HandConstraint BID_7_40 = highCardPoints(7, 40);
 
 
     public static PositionCalls oneClub(PositionState ps) {
@@ -30,12 +30,12 @@ public class RespondClubBid1 extends WJ2025 {
                 shows(Bid._3D, shape(Suit.Diamonds, 6, 13), DECENT_PLUS_SUIT, BID_9_11, ruleShow(1), id("RespondClubBid1.oneClub _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 6, 13), DECENT_PLUS_SUIT, BID_9_11, ruleShow(1), id("RespondClubBid1.oneClub _3C")),
                 shows(Bid._2NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_11_12, ruleShow(1), id("RespondClubBid1.oneClub _2NT")),
-                shows(Bid._2S, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_13_29, ruleShow(1), id("RespondClubBid1.oneClub _2S")),
+                shows(Bid._2S, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_13_40, ruleShow(1), id("RespondClubBid1.oneClub _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 8), shape(Suit.Spades, 5, 9), BID_7_9, ruleShow(1), id("RespondClubBid1.oneClub _2H")),
-                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_13_29, ruleShow(1), id("RespondClubBid1.oneClub _2D")),
+                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_13_40, ruleShow(1), id("RespondClubBid1.oneClub _2D")),
                 shows(Bid._1NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_7_10, ruleShow(1), id("RespondClubBid1.oneClub _1NT")),
-                shows(Bid._1S, shape(Suit.Spades, 4, 13), BID_7_29, ruleShow(1), id("RespondClubBid1.oneClub _1S")),
-                shows(Bid._1H, shape(Suit.Hearts, 4, 13), BID_7_29, ruleShow(1), id("RespondClubBid1.oneClub _1H")),
+                shows(Bid._1S, shape(Suit.Spades, 4, 13), BID_7_40, ruleShow(1), id("RespondClubBid1.oneClub _1S")),
+                shows(Bid._1H, shape(Suit.Hearts, 4, 13), BID_7_40, ruleShow(1), id("RespondClubBid1.oneClub _1H")),
 
                 shows(Bid._1D, BID_0_6, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
                 shows(Bid._1D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),

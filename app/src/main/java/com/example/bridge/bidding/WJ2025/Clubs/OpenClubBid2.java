@@ -217,8 +217,10 @@ public class OpenClubBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3H}, RespondClubBid3::oneClub_1S_3S, false),
                 properties(new Call[]{Bid._2NT}, RespondClubBid3::oneClub_1S_2NT, false),
                 properties(new Call[]{Bid._2S}, RespondClubBid3::oneClub_1S_2S, false),
-                properties(new Call[]{Bid._2H}, RespondClubBid3::oneClub_1S_2D, false),
-                properties(new Call[]{Bid._2D}, RespondClubBid3::oneClub_1S_2C, false),
+
+                properties(new Call[]{Bid._2H}, RespondClubBid3::oneClub_1S_2S, false),//todo ??
+                properties(new Call[]{Bid._2D}, RespondClubBid3::oneClub_1S_2D, false),
+                properties(new Call[]{Bid._2C}, RespondClubBid3::oneClub_1S_2C, false),
                 properties(new Call[]{Bid._1NT}, RespondClubBid3::oneClub_1S_1NT, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );

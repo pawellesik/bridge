@@ -22,8 +22,8 @@ public class OpenClubBid4 extends WJ2025 {
     public static final HandConstraint BID_18_33 = highCardPoints(18, 33);
     public static final HandConstraint BID_9_11 = highCardPoints(9, 11);
     public static final HandConstraint BID_7_10 = highCardPoints(7, 10);
-    public static final HandConstraint BID_13_28 = highCardPoints(13, 28);
-    public static final HandConstraint BID_11_28 = highCardPoints(11, 28);
+    public static final HandConstraint BID_13_40 = highCardPoints(13, 40);
+    public static final HandConstraint BID_11_40 = highCardPoints(11, 40);
     public static final HandConstraint BID_21_33 = highCardPoints(21, 33);
     public static final HandConstraint BID_22_24 = highCardPoints(22, 24);
     public static final HandConstraint BID_14_17 = highCardPoints(14, 17);
@@ -353,8 +353,8 @@ public class OpenClubBid4 extends WJ2025 {
                 shows(Bid._2H, shape(Suit.Hearts, 5, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("OpenClubBid4.oneClub_1H_1NT_2C _3C")),
                 shows(Bid._3C, shape(Suit.Clubs, 4, 13), BID_7_10, ruleShow(1), id("OpenClubBid4.oneClub_1H_1NT_2C _3C")),
                 shows(Bid._2NT, BID_7_10, ruleShow(1), id("OpenClubBid4.oneClub_1H_1NT_2C _2NT")),
-                shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_13_28, ruleShow(1), id("OpenClubBid4.oneClub_1H_1NT_2C _2S")),
-                shows(Bid._2D, BID_11_28, note("Artificial, forcing for one round"), ruleShow(1), id("OpenClubBid4.oneClub_1H_1NT_2C _2S")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_13_40, ruleShow(1), id("OpenClubBid4.oneClub_1H_1NT_2C _2S")),
+                shows(Bid._2D, BID_11_40, note("Artificial, forcing for one round"), ruleShow(1), id("OpenClubBid4.oneClub_1H_1NT_2C _2S")),
                 properties(new Call[]{Bid._2D}, RespondClubBid5::oneClub_1H_1NT_2C_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );
@@ -370,8 +370,8 @@ public class OpenClubBid4 extends WJ2025 {
                 shows(Bid._2S, shape(Suit.Spades, 5, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("OpenClubBid4.oneClub_1S_1NT_2C _2S")),
                 shows(Bid._3C, shape(Suit.Clubs, 4, 13), BID_7_10, ruleShow(1), id("OpenClubBid4.oneClub_1S_1NT_2C _3C")),
                 shows(Bid._2NT, BID_7_10, ruleShow(1), id("OpenClubBid4.oneClub_1S_1NT_2C _2NT")),
-                shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_13_28, ruleShow(1), id("OpenClubBid4.oneClub_1S_1NT_2C _2H")),
-                shows(Bid._2D, BID_11_28, note("Artificial, forcing for one round"), ruleShow(1), id("OpenClubBid4.oneClub_1S_1NT_2C _2D")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_13_40, ruleShow(1), id("OpenClubBid4.oneClub_1S_1NT_2C _2H")),
+                shows(Bid._2D, BID_11_40, note("Artificial, forcing for one round"), ruleShow(1), id("OpenClubBid4.oneClub_1S_1NT_2C _2D")),
                 properties(new Call[]{Bid._2D}, RespondClubBid5::oneClub_1S_1NT_2C_2D, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
         );

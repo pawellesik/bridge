@@ -17,7 +17,7 @@ public class RespondNoTrumpBid1 extends WJ2025 {
     public static final HandConstraint BID_8_9 = highCardPoints(8, 9);
     public static final HandConstraint BID_0_25 = highCardPoints(0, 25);
     public static final HandConstraint BID_7_25 = highCardPoints(7, 25);
-    public static final HandConstraint BID_9_28 = highCardPoints(9, 28);
+    public static final HandConstraint BID_9_40 = highCardPoints(9, 40);
 
     public static PositionCalls oneNT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -30,10 +30,10 @@ public class RespondNoTrumpBid1 extends WJ2025 {
                 shows(Bid._4H, shape(Suit.Spades, 6, 13), BID_8_9, note("Spades transfer"), ruleShow(1), id("RespondNoTrumpBid1.oneNT _4D")),
                 shows(Bid._4H, shape(Suit.Spades, 7, 13), BID_6_6, note("Spades transfer"), ruleShow(1), id("RespondNoTrumpBid1.oneNT _4D")),
 
-                shows(Bid._3S, shape(0, 1), shape(Suit.Diamonds, 4, 13), shape(Suit.Clubs, 5, 13), BID_9_28, ruleShow(1), id("RespondNoTrumpBid1.oneNT _3S")),
-                shows(Bid._3S, shape(0, 1), shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_28, ruleShow(1), id("RespondNoTrumpBid1.oneNT _3S")),
-                shows(Bid._3H, shape(0, 1), shape(Suit.Diamonds, 4, 13), shape(Suit.Clubs, 5, 13), BID_9_28, ruleShow(1), id("RespondNoTrumpBid1.oneNT _3H")),
-                shows(Bid._3H, shape(0, 1), shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_28, ruleShow(1), id("RespondNoTrumpBid1.oneNT _3H")),
+                shows(Bid._3S, shape(0, 1), shape(Suit.Diamonds, 4, 13), shape(Suit.Clubs, 5, 13), BID_9_40, ruleShow(1), id("RespondNoTrumpBid1.oneNT _3S")),
+                shows(Bid._3S, shape(0, 1), shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_40, ruleShow(1), id("RespondNoTrumpBid1.oneNT _3S")),
+                shows(Bid._3H, shape(0, 1), shape(Suit.Diamonds, 4, 13), shape(Suit.Clubs, 5, 13), BID_9_40, ruleShow(1), id("RespondNoTrumpBid1.oneNT _3H")),
+                shows(Bid._3H, shape(0, 1), shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_40, ruleShow(1), id("RespondNoTrumpBid1.oneNT _3H")),
 
                 shows(Bid._2H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 3), BID_0_25, note("Spades transfer"), ruleShow(1), id("RespondNoTrumpBid1.oneNT _2H")),
                 shows(Bid._2D, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 3), BID_0_25, note("Hearts transfer"), ruleShow(1), id("RespondNoTrumpBid1.oneNT _2D")),
