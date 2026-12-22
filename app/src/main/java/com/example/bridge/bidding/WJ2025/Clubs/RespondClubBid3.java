@@ -350,6 +350,7 @@ public class RespondClubBid3 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 6, 13), DECENT_PLUS_SUIT, BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3S")),
+                shows(Bid._2S, shape(Suit.Spades, 7, 13), DECENT_PLUS_SUIT, BID_7_10,  id("RespondClubBid3.oneClub_1S_2C _2S")),
                 shows(Bid._2S, shape(Suit.Spades, 6, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2S")),
                 shows(Bid._3C, shape(Suit.Clubs, 3, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
                 shows(Bid._2NT, BALANCED, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
