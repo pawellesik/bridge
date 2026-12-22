@@ -110,6 +110,7 @@ public class OpenHeartBid2 extends WJ2025 {
                 shows(Bid._2S, shape(4, 13), BID_15_17, DECENT_PLUS_SUIT, ruleShow(1), id("OpenHeartBid2.heart_2D _2S")),
                 shows(Bid._2H, highCardPoints(openRange14(ps)), shape(Suit.Clubs, 0, 3), ruleShow(1), id("OpenHeartBid2.heart_2D _2H")),
 
+                shows(Bid._3NT, BID_15_17, PAIR_BALANCED, id("OpenHeartBid2.heart_2D _3NT")),
                 properties(new Call[]{Bid._2H}, RespondHeartBid3::heart_2D_2H, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 

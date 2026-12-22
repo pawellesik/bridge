@@ -140,6 +140,8 @@ public class OpenSpadeBid2 extends WJ2025 {
                 shows(Bid._2H, shape(4, 13), BID_15_17, ruleShow(1), DECENT_PLUS_SUIT, id("OpenSpadeBid2.spade_2D _2H")),
                 shows(Bid._2S, highCardPoints(openRange14(ps)), shape(Suit.Clubs, 0, 3), ruleShow(1), id("OpenSpadeBid2.spade_2D _2S")),
 
+                shows(Bid._3NT, BID_15_17, PAIR_BALANCED, id("OpenHeartBid2.spade_2D _3NT")),
+
                 properties(new Call[]{Bid._2S}, RespondSpadeBid3::spade_2D_2S, false),
                 partnerBids(RecursionWJ2025::recursionFindFitGame)
 
