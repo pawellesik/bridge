@@ -51,10 +51,13 @@ public class PairKeyCards extends HandConstraint implements IDescribeConstraint 
             if (hasQueen && (Boolean.FALSE.equals(weHaveQueen) && Boolean.FALSE.equals(partnerHasQueen))) return false;
         }
 
+        int maxPossible = (trumpSuit != null) ? 5 : 4;
         for (int ourCount : ourKeyCards) {
             for (int pCount : partnerKeyCards) {
+                int totalKeyCards = ourCount + pCount;
+                if (totalKeyCards > maxPossible) continue;
                 for (int c : count) {
-                    if (c == ourCount + pCount) return true;
+                    if (c == totalKeyCards) return true;
                 }
             }
         }
