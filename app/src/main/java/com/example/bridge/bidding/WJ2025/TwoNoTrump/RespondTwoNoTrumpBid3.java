@@ -7,9 +7,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoNoTrumpBid3 extends WJ2025 {
     public static final HandConstraint BID_18_34 = highCardPoints(18, 34);
@@ -22,9 +22,9 @@ public class RespondTwoNoTrumpBid3 extends WJ2025 {
                 shows(Bid._5H, shape(Suit.Hearts, 5, 13), DECENT_PLUS_SUIT, id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4S _4S")),
                 shows(Bid._5C, betterThan(Suit.Clubs, Suit.Diamonds), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4S _5C")),
                 shows(Bid._5D, betterThan(Suit.Diamonds, Suit.Clubs), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4S _5D")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -37,9 +37,9 @@ public class RespondTwoNoTrumpBid3 extends WJ2025 {
                 shows(Bid._5C, betterThan(Suit.Clubs, Suit.Diamonds), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4H _5C")),
                 shows(Bid._5D, betterThan(Suit.Diamonds, Suit.Clubs), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4H _5D")),
 
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -51,9 +51,9 @@ public class RespondTwoNoTrumpBid3 extends WJ2025 {
                 shows(Bid._4S, shape(Suit.Spades, 7, 13), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4C _4S")),
                 shows(Bid._5C, shape(Suit.Clubs, 2,13), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4C _5C")),
                 shows(Bid._5D, shape(Suit.Diamonds, 3, 13), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4C _5D")),//nie powinno byc mozliwe
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -65,9 +65,9 @@ public class RespondTwoNoTrumpBid3 extends WJ2025 {
                 shows(Bid._4S, shape(Suit.Spades, 7, 13), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_3NT _4S")),
                 shows(Bid._5D, shape(Suit.Diamonds, 2,13), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_4D _5D")),
                 shows(Bid._5C, shape(Suit.Clubs, 3, 13), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_3NT _5C")),//nie powinno byc mozliwe
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -79,9 +79,9 @@ public class RespondTwoNoTrumpBid3 extends WJ2025 {
                 shows(Call.PASS, stopped(Suit.Hearts), stopped(Suit.Spades), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_3NT _pass")),
                 shows(Bid._4C, shape(Suit.Clubs, 2, 2), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_3NT _4C")),
                 shows(Bid._4D, shape(Suit.Diamonds, 2, 2), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_3NT _4D")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -93,9 +93,9 @@ public class RespondTwoNoTrumpBid3 extends WJ2025 {
                 shows(Bid._3NT, stopped(Suit.Hearts), stopped(Suit.Spades), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_3S _3NT")),
                 shows(Bid._4C, shape(Suit.Clubs, 2, 2), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_3S _4C")),
                 shows(Bid._4D, shape(Suit.Diamonds, 2, 2), id("RespondTwoNoTrumpBid2.twoNoTrump_3H_3S _4D")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -108,9 +108,9 @@ public class RespondTwoNoTrumpBid3 extends WJ2025 {
                 shows(Bid._5C, shape(Suit.Clubs, 3, 13), BID_18_34, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _5C")),
                 shows(Bid._5D, shape(Suit.Diamonds, 3, 13), BID_18_34, ruleShow(1), id("RespondTwoNoTrumpBid2.twoNoTrump_3S_3NT _5D")),
 
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 

@@ -6,9 +6,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenTwoClubsBid2 extends WJ2025 {
 
@@ -22,9 +22,9 @@ public class OpenTwoClubsBid2 extends WJ2025 {
                 shows(Bid._4H, BID_9_11, setTrumpColor(Suit.Spades), note("Transfer"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_3D _4H")),
                 properties(new Call[]{Bid._3H}, RespondTwoClubsBid3::twoClubs_3D_3H, true),
                 properties(new Call[]{Bid._4H}, RespondTwoClubsBid3::twoClubs_3D_4H, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -35,9 +35,9 @@ public class OpenTwoClubsBid2 extends WJ2025 {
                 shows(Bid._4D, BID_9_11, setTrumpColor(Suit.Hearts), note("Transfer"), ruleShow(1), id("OpenTwoClubsBid2.twoClubs_3C _4D")),
                 properties(new Call[]{Bid._3D}, RespondTwoClubsBid3::twoClubs_3C_3D, true),
                 properties(new Call[]{Bid._4D}, RespondTwoClubsBid3::twoClubs_3C_4D, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -58,9 +58,9 @@ public class OpenTwoClubsBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3S}, RespondTwoClubsBid3::twoClubs_2NT_3S, true),
                 properties(new Call[]{Bid._4C, Bid._4D}, RespondTwoClubsBid3::twoClubs_2NT_4C4D, true),
                 properties(new Call[]{Bid._3C}, RespondTwoClubsBid3::twoClubs_2NT_3C, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -72,9 +72,9 @@ public class OpenTwoClubsBid2 extends WJ2025 {
                 //properties(new Call[]{Bid._2S}, RespondTwoClubsBid2::twoClubs_2D_2S, false), nie trzeba to juz comBids robi
                 // properties(new Call[]{Bid._2H}, RespondTwoClubsBid2::twoClubs_2D_2H, false), nie trzeba to juz comBids robi
 
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 }

@@ -6,9 +6,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenHeartBid4 extends WJ2025 {
 
@@ -21,9 +21,9 @@ public class OpenHeartBid4 extends WJ2025 {
         choices.addRules(
                 shows(Bid._2D, ruleShow(1), note(" Weak checkback respond"), id("OpenHeartBid3.heart_1S_1NT_2C _2D")),
                 properties(new Call[]{Bid._2D}, RespondHeartBid5::heart_1S_1NT_2C_2D, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -37,9 +37,9 @@ public class OpenHeartBid4 extends WJ2025 {
                 shows(Bid._2S, shape(3, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_1S_1NT_2D _2S")),
                 properties(new Call[]{Bid._2S}, RespondHeartBid5::heart_1S_1NT_2D_2S, true),
                 properties(new Call[]{Bid._2H}, RespondHeartBid5::heart_1S_1NT_2D_2H, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -58,9 +58,9 @@ public class OpenHeartBid4 extends WJ2025 {
                 properties(new Call[]{Bid._2H}, RespondHeartBid5::heart_1S_2C_2D_2H, false),
                 properties(new Call[]{Bid._2NT}, RespondHeartBid5::heart_1S_2C_2D_2NT, false),
                 properties(new Call[]{Bid._3S}, RespondHeartBid5::heart_1S_2C_2D_3S, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -68,9 +68,9 @@ public class OpenHeartBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Call.PASS, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_1S_2C_2D _3NT")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -82,9 +82,9 @@ public class OpenHeartBid4 extends WJ2025 {
                 shows(Bid._3D, shape(4, 13), ruleShow(1), id("OpenHeartBid3.heart_1S_2H_2NT _3D")),
                 shows(Bid._3C, shape(4, 13), ruleShow(1), id("OpenHeartBid3.heart_1S_2H_2NT _3C")),
                 shows(Bid._3NT, shape(Suit.Hearts, 6, 6), shape(Suit.Spades, 0, 2), ruleShow(1), id("OpenHeartBid3.heart_1S_2H_2NT _3NT")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -96,10 +96,10 @@ public class OpenHeartBid4 extends WJ2025 {
                 shows(Bid._3H, shape(6, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3H")),
                 shows(Bid._3D, shape(5, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3D")),
                 shows(Bid._3C, shape(3, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3C")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
 
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -111,10 +111,10 @@ public class OpenHeartBid4 extends WJ2025 {
                 shows(Bid._3S, shape(3, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3S")),
                 shows(Bid._3D, shape(5, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3D")),// nie jest mozliwe, wczesneij zagra 2S zamiast 2H
                 shows(Bid._3C, shape(3, 13), highCardPoints(openRange17(ps)),  setTrumpColor(Suit.Clubs), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3C")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
 
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -126,9 +126,9 @@ public class OpenHeartBid4 extends WJ2025 {
                 shows(Bid._3S, shape(3, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3S")),
                 shows(Bid._3C, shape(5, 13), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3C")),//nie jestr mozliwe
                 shows(Bid._3D, shape(3, 13), highCardPoints(openRange17(ps)), ruleShow(1), id("OpenHeartBid3.heart_2C_2D_2NT _3D")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 

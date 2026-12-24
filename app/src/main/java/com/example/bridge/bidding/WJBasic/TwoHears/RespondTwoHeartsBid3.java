@@ -6,9 +6,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoHeartsBid3 extends WJ2025 {
     public static final HandConstraint BID_17_34 = highCardPoints(17, 34);
@@ -19,9 +19,9 @@ public class RespondTwoHeartsBid3 extends WJ2025 {
         choices.addRules(
                 shows(Bid._4C, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), BID_17_34, note("Strong heart agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4C")),
                 shows(Bid._4D, shape(Suit.Diamonds, 3, 13), shape(Suit.Hearts, 0, 2), setTrumpColor(Suit.Diamonds), BID_17_34, note("Strong diamonds agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4D")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -32,9 +32,9 @@ public class RespondTwoHeartsBid3 extends WJ2025 {
                 shows(Bid._4D, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), BID_17_34, note("Strong heart agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _4D")),
                 shows(Bid._4C, shape(Suit.Clubs, 3, 13), shape(Suit.Hearts, 0, 2), setTrumpColor(Suit.Clubs), BID_17_34, note("Strong clubs agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _4C")),
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), note("Natural forcing"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _3S")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -46,9 +46,9 @@ public class RespondTwoHeartsBid3 extends WJ2025 {
                 shows(Bid._3H, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _3H")),
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_17_34, ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3D _3S")),
                 shows(Bid._3H, betterThan(Suit.Hearts, Suit.Clubs), setTrumpColor(Suit.Hearts), id("RespondTwoSpadesBid2.twoHearts_2NT_3D _3S")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -61,9 +61,9 @@ public class RespondTwoHeartsBid3 extends WJ2025 {
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Clubs, 0, 2), shape(Suit.Hearts, 0, 2), BID_17_34, ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3C _3S")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 0, 2), shape(Suit.Clubs, 0, 2), BID_17_34, ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3C _3D")),
                 shows(Bid._3H, betterThan(Suit.Hearts, Suit.Clubs), setTrumpColor(Suit.Hearts), id("RespondTwoHeartsBid2.twoHearts_2NT_3C _3H")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 

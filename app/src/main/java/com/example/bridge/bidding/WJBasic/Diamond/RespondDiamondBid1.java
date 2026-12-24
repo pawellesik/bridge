@@ -6,9 +6,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondDiamondBid1 extends WJ2025 {
 
@@ -78,9 +78,9 @@ public class RespondDiamondBid1 extends WJ2025 {
                 properties(new Call[]{Bid._3H}, OpenDiamondBid2::diamond_3H, false),
                 properties(new Call[]{Bid._3S}, OpenDiamondBid2::diamond_3S, false),
                 properties(new Call[]{Bid._4C}, OpenDiamondBid2::diamond_4C, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 

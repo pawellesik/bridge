@@ -6,9 +6,9 @@ import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoDiamondsBid3 extends WJ2025 {
 
@@ -16,9 +16,9 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._4H, ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_4C_4D _4H")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -26,9 +26,9 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._4S, ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_4C_4H _4S")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -38,9 +38,9 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
                 shows(Bid._3H, shape(Suit.Hearts, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")),
                 shows(Bid._3H, shape(Suit.Hearts, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")),
                 shows(Bid._3NT, shape(Suit.Hearts, 0, 1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3NT")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -49,9 +49,9 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3S")),
                 shows(Bid._3NT, shape(Suit.Spades, 0, 1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3NT")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -66,9 +66,9 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
                 shows(Bid._3D, note("Show your suit"), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3C _3D")),
 
                 properties(new Call[]{Bid._3D}, OpenTwoDiamondsBid4::twoDiamonds_2NT_3C_3D, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
     public static PositionCalls twoDiamonds_2NT_3D(PositionState ps) {
@@ -80,9 +80,9 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
                 shows(Call.PASS, shape(Suit.Diamonds, 5,13), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3D")),
                 shows(Bid._3NT, id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3NT")),
 
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -93,9 +93,9 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
                 shows(Bid._3S, shape(Suit.Spades, 2,13), setTrumpColor(Suit.Spades), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3S")),
                 shows(Bid._3NT, id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3NT")),
 
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 }

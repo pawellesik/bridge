@@ -6,9 +6,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondNoTrumpBid1 extends WJ2025 {
     public static final HandConstraint BID_7_9 = highCardPoints(7, 9);
@@ -61,10 +61,10 @@ public class RespondNoTrumpBid1 extends WJ2025 {
                 properties(new Call[]{Bid._2D}, OpenNoTrumpBid2::oneNT_2D, true),
                 properties(new Call[]{Bid._2C}, OpenNoTrumpBid2::oneNT_2C, true),
 
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
 
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 }

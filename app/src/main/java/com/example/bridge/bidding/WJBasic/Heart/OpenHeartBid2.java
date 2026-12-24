@@ -7,9 +7,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenHeartBid2 extends WJ2025 {
 
@@ -23,7 +23,7 @@ public class OpenHeartBid2 extends WJ2025 {
         choices.addRules(
 
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -32,7 +32,7 @@ public class OpenHeartBid2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -41,7 +41,7 @@ public class OpenHeartBid2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -50,7 +50,7 @@ public class OpenHeartBid2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -58,7 +58,7 @@ public class OpenHeartBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -66,7 +66,7 @@ public class OpenHeartBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -76,9 +76,9 @@ public class OpenHeartBid2 extends WJ2025 {
                 shows(Bid._4H, BID_15_17, ruleShow(1), id("OpenHeartBid2.heart_2NT _4H")),
                 shows(Bid._3H, highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid2.heart_2NT _3H")),
                 properties(new Call[]{Bid._3H}, RespondHeartBid3::heart_2NT_3H, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -86,7 +86,7 @@ public class OpenHeartBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -94,7 +94,7 @@ public class OpenHeartBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -111,10 +111,10 @@ public class OpenHeartBid2 extends WJ2025 {
 
                 shows(Bid._3NT, BID_15_17, PAIR_BALANCED, id("OpenHeartBid2.heart_2D _3NT")),
                 properties(new Call[]{Bid._2H}, RespondHeartBid3::heart_2D_2H, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
 
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -132,9 +132,9 @@ public class OpenHeartBid2 extends WJ2025 {
 
                 properties(new Call[]{Bid._2D}, RespondHeartBid3::heart_2C_2D, false),
                 properties(new Call[]{Bid._2H}, RespondHeartBid3::heart_2C_2H, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -159,9 +159,9 @@ public class OpenHeartBid2 extends WJ2025 {
 
                 properties(new Call[]{Bid._2C}, RespondHeartBid3::heart_1NT_2C, false),
                 properties(new Call[]{Bid._2D}, RespondHeartBid3::heart_1NT_2D, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -198,10 +198,10 @@ public class OpenHeartBid2 extends WJ2025 {
                 properties(new Call[]{Bid._2H}, RespondHeartBid3::heart_1S_2H, false),
                 properties(new Call[]{Bid._3C}, RespondHeartBid3::heart_1S_3C, false),
                 properties(new Call[]{Bid._3D}, RespondHeartBid3::heart_1S_3D, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
 
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 

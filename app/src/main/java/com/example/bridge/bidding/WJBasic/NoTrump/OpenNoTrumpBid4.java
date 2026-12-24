@@ -7,9 +7,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenNoTrumpBid4 extends WJ2025 {
 
@@ -25,9 +25,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
                 shows(Call.PASS, stopped(Suit.Hearts), id("OpenNoTrumpBid3.oneNT_3H_3S_3NT PASS")),
                 shows(Bid._5C, fit(8), id("OpenNoTrumpBid3.oneNT_3H_3S_3NT _5C")),
                 shows(Bid._5D, fit(8), id("OpenNoTrumpBid3.oneNT_3H_3S_3NT _5D")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -36,9 +36,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._5D, id("RespondNoTrumpBid2.oneNT_3C_3D_3H _5D")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -47,9 +47,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._5D, id("RespondNoTrumpBid2.oneNT_3C_3D_3S _5D")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -61,9 +61,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
                 shows(Bid._4S, shape(Suit.Spades, 3, 4), setTrumpColor(Suit.Spades), BID_15_16, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3H _4S")),
                 shows(Bid._3NT, shape(Suit.Spades, 2, 2), ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3H _3NT")),
                 properties(new Call[]{Bid._3S}, RespondNoTrumpBid5::oneNT_2C_2D_3H_3S, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -73,9 +73,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
         choices.addRules(
                 shows(Bid._4H, shape(Suit.Hearts, 3, 4), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _4H")),
                 shows(Bid._3NT, shape(Suit.Hearts, 2, 2), shape(Suit.Spades, 2, 3), ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _3NT")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -94,9 +94,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
                 //shows(Bid._3NT, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _3NT")),
 
                 properties(new Call[]{Bid._3NT}, RespondNoTrumpBid5::oneNT_2C_2H_3S_3NT, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -106,9 +106,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
         choices.addRules(
                 shows(Call.PASS, BID_15_15, id("OpenNoTrumpBid3.oneNT_2C_2H_3H _pass")),
                 shows(Bid._4H, BID_16_17, id("RespondNoTrumpBid2.oneNT_2C_2H_3H _4H")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -127,9 +127,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
                 //shows(Bid._3NT, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2S_3H _3NT")),
 
                 properties(new Call[]{Bid._3NT}, RespondNoTrumpBid5::oneNT_2C_2S_3H_3NT, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -140,9 +140,9 @@ public class OpenNoTrumpBid4 extends WJ2025 {
                 shows(Call.PASS, BID_15_15, id("OpenNoTrumpBid3.oneNT_2C_2S_3S _pass")),
                 shows(Bid._4S, BID_16_17, id("RespondNoTrumpBid2.oneNT_2C_2S_3S _4S")),
 
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 }

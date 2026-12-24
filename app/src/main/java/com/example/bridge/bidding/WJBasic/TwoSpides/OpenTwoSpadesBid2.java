@@ -7,9 +7,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenTwoSpadesBid2 extends WJ2025 {
     public static final HandConstraint BID_9_11 = highCardPoints(9, 11);
@@ -19,18 +19,18 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
     public static PositionCalls twoSpades_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -38,9 +38,9 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -49,9 +49,9 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
         choices.addRules(
                 shows(Call.PASS, shape(Suit.Clubs, 5, 13), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_3C _pass")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("OpenTwoSpadesBid2.twoSpades_3C _pass")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -67,9 +67,9 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3H}, RespondTwoSpadesBid3::twoSpades_2NT_3H, true),
                 properties(new Call[]{Bid._3D}, RespondTwoSpadesBid3::twoSpades_2NT_3D, false),
                 properties(new Call[]{Bid._3C}, RespondTwoSpadesBid3::twoSpades_2NT_3C, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 }

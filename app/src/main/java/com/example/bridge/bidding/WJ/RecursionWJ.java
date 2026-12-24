@@ -7,8 +7,9 @@ import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
 import com.example.bridge.bidding.Tools.Suit;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
-public class RecursionWJ2025 extends WJ2025 {
+public class RecursionWJ extends WJ2025 {
 
 
     public static final Range PAIR_25_31 = new Range(25, 31);
@@ -96,7 +97,7 @@ public class RecursionWJ2025 extends WJ2025 {
                 shows(Bid._5C, shape(7, 13), noFit(7), IS_NON_JUMP, not(CONTRACT_IS_AGREED_STRAIN), id("RecursionWJ2025.recursionFindFitGame exit 2 _5C")),
                 shows(Bid._5D, shape(7, 13), noFit(7), IS_NON_JUMP, not(CONTRACT_IS_AGREED_STRAIN), id("RecursionWJ2025.recursionFindFitGame exit 2 _5D")),
 
-                CompeteWJ2025.bids(ps)
+                CompeteWJ.bids(ps)
         );
         return choices;
     }

@@ -8,9 +8,9 @@ import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
 import com.example.bridge.bidding.Tools.SuitQuality;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenDiamondBid2 extends WJ2025 {
 
@@ -65,7 +65,7 @@ public class OpenDiamondBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_1H_3S, true),
                 properties(new Call[]{Bid._4C}, RespondDiamondBid3::diamond_1H_4C, true),
                 properties(new Call[]{Bid._3NT}, RespondDiamondBid3::diamond_1H_3NT, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -109,7 +109,7 @@ public class OpenDiamondBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_1S_3H, false),
                 properties(new Call[]{Bid._4C}, RespondDiamondBid3::diamond_1S_4C, false),
                 properties(new Call[]{Bid._3NT}, RespondDiamondBid3::diamond_1S_3NT, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -131,7 +131,7 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._3C, shape(5, 13), shape(Suit.Diamonds, 5, 13), BID_15_17, GOOD_PLUS_SUIT, ruleShow(1), id("OpenDiamondBid2.diamond_1NT _3C")),
                 properties(new Call[]{Bid._2H, Bid._2S}, RespondDiamondBid3::diamond_1NT_2H2S, true),
                 properties(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_1NT_3C, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -169,7 +169,7 @@ public class OpenDiamondBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2C_3D, false),
                 properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_2C_3H, false),
                 properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_2C_3S, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -203,7 +203,7 @@ public class OpenDiamondBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2D_3D, false),
                 properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_2D_3H, false),
                 properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_2D_3S, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -239,7 +239,7 @@ public class OpenDiamondBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2H_3D, false),
                 properties(new Call[]{Bid._4H}, RespondDiamondBid3::diamond_2H_4H, false),
                 properties(new Call[]{Bid._4S}, RespondDiamondBid3::diamond_2H_4S, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -268,7 +268,7 @@ public class OpenDiamondBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_2S_3H, false),
                 properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_2S_3S, false),
                 properties(new Call[]{Bid._3NT}, RespondDiamondBid3::diamond_2S_3NT, false),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -289,7 +289,7 @@ public class OpenDiamondBid2 extends WJ2025 {
 
                 propertiesForcingToGame(new Call[]{Bid._3C}, RespondDiamondBid3::diamond_2NT_3C, true),
                 properties(new Call[]{Bid._3D}, RespondDiamondBid3::diamond_2NT_3D, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -315,7 +315,7 @@ public class OpenDiamondBid2 extends WJ2025 {
                 properties(new Call[]{Bid._3H}, RespondDiamondBid3::diamond_3C_3H, true),
                 properties(new Call[]{Bid._3S}, RespondDiamondBid3::diamond_3C_3S, true),
                 properties(new Call[]{Bid._4C}, RespondDiamondBid3::diamond_3C_4C, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -336,7 +336,7 @@ public class OpenDiamondBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Call.PASS, id("OpenDiamondBid2.diamond_3D _PASS")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
         return choices;
     }
@@ -353,9 +353,9 @@ public class OpenDiamondBid2 extends WJ2025 {
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(4, 4), DECENT_PLUS_SUIT, id("OpenDiamondBid2.diamond_3H _3S")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -369,7 +369,7 @@ public class OpenDiamondBid2 extends WJ2025 {
     public static PositionCalls diamond_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -383,7 +383,7 @@ public class OpenDiamondBid2 extends WJ2025 {
     public static PositionCalls diamond_4C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 

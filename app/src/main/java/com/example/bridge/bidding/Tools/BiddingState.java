@@ -3,7 +3,7 @@ package com.example.bridge.bidding.Tools;
 import com.example.bridge.bidding.LCStandard.LCStandard;
 import com.example.bridge.bidding.NatC.NatC;
 import com.example.bridge.bidding.SAYS.SAYS;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 import java.util.*;
 

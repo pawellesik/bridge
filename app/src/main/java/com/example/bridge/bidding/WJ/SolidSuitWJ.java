@@ -4,11 +4,12 @@ import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.CallFeature;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class SolidSuitWJ2025 extends WJ2025 {
+public class SolidSuitWJ extends WJ2025 {
     public static Iterable<CallFeature> BIDS(PositionState ps) {
         List<CallFeature> bids = new ArrayList<>();
         for (Suit suit : Suit.values()) {

@@ -3,9 +3,9 @@ package com.example.bridge.bidding.WJ2025.TwoSpides;
 import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class OpenTwoSpadesBid4 extends WJ2025 {
     public static final HandConstraint BID_9_11 = highCardPoints(9, 11);
@@ -16,9 +16,9 @@ public class OpenTwoSpadesBid4 extends WJ2025 {
         choices.addRules(
                 //shows(Bid._4H, shape(Suit.Spades, 6, 13), note("Transfer"), ruleShow(1), id("OpenTwoDiamondsBid2.twoDiamonds_4C _4C")),
                 //properties(new Call[]{Bid._4H}, RespondTwoDiamondsBid2::twoDiamonds_4C_4H, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 }

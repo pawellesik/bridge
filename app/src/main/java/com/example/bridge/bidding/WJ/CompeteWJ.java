@@ -11,11 +11,12 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
 import com.example.bridge.bidding.Tools.Suit;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class CompeteWJ2025 extends WJ2025 {
+public class CompeteWJ extends WJ2025 {
 
     public static final HandConstraint BID_18_40 = highCardPoints(18, 40);
     public static final Range PAIR_GAME_INVITE = new Range(23, 24);
@@ -122,7 +123,7 @@ public class CompeteWJ2025 extends WJ2025 {
         bids.add(shows(Bid._4D, shape(5, 13), shape(Suit.Hearts, 0, 1), not(partner(new Shape.HasMinShape(Suit.Hearts, 6))), partner(isLastBid(Bid._3H)), id("CompeteWJ2025.compBids exit 2 _4D")));
 
 
-        bids.add(partnerBids(RecursionWJ2025::recursionFindFitGame));
+        bids.add(partnerBids(RecursionWJ::recursionFindFitGame));
 
         return bids;
     }
@@ -139,7 +140,7 @@ public class CompeteWJ2025 extends WJ2025 {
 
 
     private static void addCompBids(PositionState ps, List<CallFeature> bids) {
-        for (CallFeature cf : CompeteWJ2025.bids(ps)) {
+        for (CallFeature cf : CompeteWJ.bids(ps)) {
             bids.add(cf);
         }
     }

@@ -2,9 +2,9 @@ package com.example.bridge.bidding.WJBasic.TwoHears;
 
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoHeartsBid5 extends WJ2025 {
 
@@ -13,9 +13,9 @@ public class RespondTwoHeartsBid5 extends WJ2025 {
         choices.addRules(
                 //shows(Bid._2H, BID_0_9, betterThan(Suit.Hearts, Suit.Spades), note("Pass with hearts"), ruleShow(1), id("RespondTwoDiamondsBid1.twoDiamonds _2H")),
                 //properties(new Call[]{Bid._2S}, OpenTwoDiamonds2::twoDiamonds_2S, true),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 

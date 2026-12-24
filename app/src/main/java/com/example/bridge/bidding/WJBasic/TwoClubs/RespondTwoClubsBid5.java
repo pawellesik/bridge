@@ -4,9 +4,9 @@ import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.CompeteWJ2025;
-import com.example.bridge.bidding.WJ.RecursionWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ;
+import com.example.bridge.bidding.WJ.RecursionWJ;
+import com.example.bridge.bidding.WJ2025.WJ2025;
 
 public class RespondTwoClubsBid5 extends WJ2025 {
 
@@ -20,9 +20,9 @@ public class RespondTwoClubsBid5 extends WJ2025 {
                 shows(Bid._4C, stopped(Suit.Clubs), shape(Suit.Hearts, 4, 13), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondTwoClubsBid1.twoClubs_2NT_3C_3D_3H _4C")),
 
                 shows(Bid._3S, shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), ruleShow(1), id("RespondTwoClubsBid1.twoClubs_2NT_3C_3D_3H _3S")),
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 
@@ -33,9 +33,9 @@ public class RespondTwoClubsBid5 extends WJ2025 {
                 shows(Bid._4D, betterThan(Suit.Spades, Suit.Hearts), setTrumpColor(Suit.Spades), ruleShow(1), id("RespondTwoClubsBid1.twoClubs_2NT_3C_3D_3H _4D")),
                 shows(Bid._4C, betterThan(Suit.Hearts, Suit.Spades), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondTwoClubsBid1.twoClubs_2NT_3C_3D_3H _4C")),
 
-                partnerBids(RecursionWJ2025::recursionFindFitGame)
+                partnerBids(RecursionWJ::recursionFindFitGame)
         );
-        choices.addRules(CompeteWJ2025.compBids(ps));
+        choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
 

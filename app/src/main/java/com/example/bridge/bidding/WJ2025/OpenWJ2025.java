@@ -7,8 +7,7 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ.SolidSuitWJ2025;
-import com.example.bridge.bidding.WJ.WJ2025;
+import com.example.bridge.bidding.WJ.SolidSuitWJ;
 import com.example.bridge.bidding.WJ2025.Clubs.RespondClubBid1;
 import com.example.bridge.bidding.WJ2025.Diamond.RespondDiamondBid1;
 import com.example.bridge.bidding.WJ2025.Heart.RespondHeartBid1;
@@ -38,7 +37,7 @@ public class OpenWJ2025 extends WJ2025 {
     public static PositionCalls getOpenPositionCalls(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
 
-        choices.addRules(SolidSuitWJ2025.BIDS(ps));
+        choices.addRules(SolidSuitWJ.BIDS(ps));
         choices.addRules(open1NT(ps));
         choices.addRules(openSuitWeak(ps));
         choices.addRules(openSuit(ps));
