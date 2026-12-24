@@ -212,13 +212,17 @@ Pass Pass
 2NT Pass 3NT Pass
 Pass Pass
 
-[Event "WJ Deal karo 25"]
+[Event "WJ Deal 2D 25"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:K42.A7.AJ982.743 T73.T954.643.T98 QJ982.J872.Q5.J4 A65.KQ6.KT.AKQ65"]
+[Deal "N:A62.KT8652.A4.T7 862.K86.AQ4.K753 AQT654.A.KJ.AKQ6 753.5.J742.J9862"]
 [Auction "N"]
-1D Pass 2H Pass
-2S Pass Pass Pass
+2D Pass 2NT Pass
+3C pass 3S pass
+4S pass 4NT pass
+5H pass 5NT pass
+6D pass 6S pass
+pass pass
 
 [Event "WJ Deal karo 26"]
 [Dealer "N"]
@@ -608,11 +612,11 @@ pass pass
 [Event "WJ Deal karo 67"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:A7.AK32.AJT98.T3 QT9.T954.643.T95 AK2.KQ842.K8.T95 AJ765.J6.QT.AKJ4"]
+[Deal "N:KJ.AQJ2.AJT98.T3 QT9.T954.643.T95 AK2.QT842.K8.K95 AJ765.J6.QT.AKJ4"]
 [Auction "N"]
 1D Pass 1H Pass
 3H Pass 4NT Pass
-5C pass 6H pass
+5S pass 6H pass
 pass pass
 
 [Event "WJ Deal karo 68"]
@@ -656,14 +660,16 @@ pass pass
 5D pass 6H pass
 pass pass
 
-[Event "WJ Deal karo 72"]
+[Event "WJ Deal karo 71"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:A732.A7.KJT985.A QT9.T954.643.T95 AK832.KQ83.95.T8 AJ765.J6.QT.AKJ4"]
+[Deal "N:QJ.AJ83.AKJ93.T2 QT9.T954.643.T95 T2.AKQ432.K.AK85 AJ765.J6.QT.AKJ4"]
 [Auction "N"]
-1D Pass 1S Pass
-2H Pass 3H Pass
-4S pass pass pass
+1D Pass 1H Pass
+3H Pass 4NT Pass
+5D pass 5NT pass
+6D pass 7H pass
+pass pass
 
 [Event "WJ Deal karo 72"]
 [Dealer "N"]
