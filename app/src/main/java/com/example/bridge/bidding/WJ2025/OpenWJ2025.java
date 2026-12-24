@@ -7,6 +7,8 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
+import com.example.bridge.bidding.WJ.SolidSuitWJ2025;
+import com.example.bridge.bidding.WJ.WJ2025;
 import com.example.bridge.bidding.WJ2025.Clubs.RespondClubBid1;
 import com.example.bridge.bidding.WJ2025.Diamond.RespondDiamondBid1;
 import com.example.bridge.bidding.WJ2025.Heart.RespondHeartBid1;

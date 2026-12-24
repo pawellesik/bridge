@@ -7,9 +7,9 @@ import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Suit;
-import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
-import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
-import com.example.bridge.bidding.WJ2025.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ2025;
+import com.example.bridge.bidding.WJ.RecursionWJ2025;
+import com.example.bridge.bidding.WJ.WJ2025;
 
 public class OpenTwoSpadesBid2 extends WJ2025 {
     public static final HandConstraint BID_9_11 = highCardPoints(9, 11);

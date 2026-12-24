@@ -1,0 +1,124 @@
+package com.example.bridge.bidding.WJBasic.Diamond;
+
+import com.example.bridge.bidding.Tools.Bid;
+import com.example.bridge.bidding.Tools.Call;
+import com.example.bridge.bidding.Tools.HandConstraint;
+import com.example.bridge.bidding.Tools.PositionCalls;
+import com.example.bridge.bidding.Tools.PositionState;
+import com.example.bridge.bidding.Tools.Range;
+import com.example.bridge.bidding.Tools.Suit;
+import com.example.bridge.bidding.WJ.CompeteWJ2025;
+import com.example.bridge.bidding.WJ.RecursionWJ2025;
+import com.example.bridge.bidding.WJ.WJ2025;
+
+public class RespondDiamondBid5 extends WJ2025 {
+
+    public static final HandConstraint BID_10_11 = highCardPoints(10, 11);
+    public static final HandConstraint BID_10_12 = highCardPoints(10, 12);
+    public static final HandConstraint BID_11_12 = highCardPoints(11, 12);
+    public static final Range BID_PAIR_25_31 = new Range(25, 31);
+
+
+    // =========================================================================
+    // WIEDZA PUBLICZNA (PublicHandSummary) W 3. OKRĄŻENIU ODPOWIADAJĄCEGO S (1D)
+    // =========================================================================
+
+    //  SEKWENCJA LICYTACJI:
+    //  Runda 1: 1D - Pass - 1H - Pass
+    //  Runda 2: 1NT (lub 1S) - Pass - 2C - Pass
+    //  Runda 3: 2D - Pass
+    //  -----------------------------------------------------------------------
+    //  WIEDZA PUBLICZNA (PublicHandSummary):
+    //  * Gracza N (Otwierający 1D)  : HCP: 12-14 | Diamonds: 4-13 | Hearts: 0-2 | Spades: 0-3
+    //  * Gracza S (Odpowiadający 1H): HCP: 10-12 | Hearts: 4-13
+    //  -----------------------------------------------------------------------
+    public static PositionCalls diamond_1H_1NT1S_2C_2D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+
+        choices.addRules(
+                //shows(Bid._3NT, highCardPoints(TO_GAME), BALANCED, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3NT")),
+                shows(Bid._3D, shape(Suit.Hearts, 5, 5), shape(Suit.Diamonds, 3, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3D")),
+                shows(Bid._3C, shape(Suit.Hearts, 4, 4), shape(Suit.Clubs, 5, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
+                shows(Bid._2NT, shape(Suit.Hearts, 5, 5), BALANCED, BID_11_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
+                shows(Bid._2S, shape(4, 4), BID_10_11, ruleShow(1), id("RespondDiamondBid3.twoDiamond _2S")),
+                shows(Bid._2H, shape(5, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _2H")),
+                shows(Call.PASS, id("RespondDiamondBid3.twoDiamond PASS")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    //  SEKWENCJA LICYTACJI:
+    //  Runda 1: 1D - Pass - 1S - Pass
+    //  Runda 2: 1NT - Pass - 2C - Pass
+    //  Runda 3: 2D - Pass
+    //  -----------------------------------------------------------------------
+    //  WIEDZA PUBLICZNA (PublicHandSummary):
+    //  * Gracza N (Otwierający 1D)  : HCP: 12-14 | Diamonds: 4-13 | Spades: 0-2 | Hearts: 0-3
+    //  * Gracza S (Odpowiadający 1S): HCP: 10-12 | Spades: 4-13 | Hearts: 0-3
+    //  -----------------------------------------------------------------------
+    public static PositionCalls diamond_1S_1NT_2C_2D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+
+        choices.addRules(
+                //shows(Bid._3NT, highCardPoints(TO_GAME), BALANCED, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3NT")),
+                shows(Bid._3D, shape(Suit.Hearts, 5, 5), shape(Suit.Diamonds, 3, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3D")),
+                shows(Bid._3C, shape(Suit.Hearts, 4, 4), shape(Suit.Clubs, 5, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
+                shows(Bid._2NT, shape(Suit.Hearts, 5, 5), BALANCED, BID_11_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _3C")),
+                shows(Bid._2H, shape(4, 4), BID_10_11, ruleShow(1), id("RespondDiamondBid3.twoDiamond _2H")),
+                shows(Bid._2S, shape(5, 13), BID_10_12, ruleShow(1), id("RespondDiamondBid3.twoDiamond _2S")),
+                shows(Call.PASS, id("RespondDiamondBid3.twoDiamond PASS")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    /// //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+    /// //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+    /// /////////////////////////////////////////////////Licytacja bez rules show/////////////////////////////////////////////////////////
+    /// //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+    public static PositionCalls diamond_1NT_2H2S_3D_3H3S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+
+        choices.addRules(
+                shows(Bid._4S, fit(7), pairPoints(BID_PAIR_25_31), betterThan(Suit.Spades, Suit.Hearts), id("RespondDiamondBid3.diamond_1NT_2H2S_3D_3H3S _4S")),
+                shows(Bid._4H, fit(7), pairPoints(BID_PAIR_25_31), betterThan(Suit.Hearts, Suit.Spades), id("RespondDiamondBid3.diamond_1NT_2H2S_3D_3H3S _4H")),
+                shows(Bid._3NT, pairHighCardPoints(BID_PAIR_25_31), stopped(Suit.Clubs), id("RespondDiamondBid3.diamond_1NT_2H2S_3D_3H3S _3NT")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls diamond_1H_1NT1S_2D_2S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+
+        choices.addRules(
+                shows(Bid._3NT, stopped(Suit.Clubs), id("RespondDiamondBid3.diamond_1H_1NT1S_2D_2S 3NT")),
+                shows(Bid._4H, fit(7), id("RespondDiamondBid3.diamond_1H_1NT1S_2D_2S 4H")),
+                shows(Bid._4S, fit(7), id("RespondDiamondBid3.diamond_1H_1NT1S_2D_2S 4S")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls diamond_1S_1NT_2D_2S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+
+        choices.addRules(
+                shows(Bid._3NT, stopped(Suit.Clubs), id("RespondDiamondBid3.diamond_1S_1NT_2D_2S 3NT")),
+                shows(Bid._4H, fit(7), id("RespondDiamondBid3.diamond_1S_1NT_2D_2S 4H")),
+                shows(Bid._4S, fit(7), id("RespondDiamondBid3.diamond_1S_1NT_2D_2S 4S")),
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+}

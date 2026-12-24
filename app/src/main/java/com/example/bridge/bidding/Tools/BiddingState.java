@@ -3,6 +3,7 @@ package com.example.bridge.bidding.Tools;
 import com.example.bridge.bidding.LCStandard.LCStandard;
 import com.example.bridge.bidding.NatC.NatC;
 import com.example.bridge.bidding.SAYS.SAYS;
+import com.example.bridge.bidding.WJ.WJ2025;
 
 import java.util.*;
 
@@ -51,7 +52,7 @@ public class BiddingState {
             return new NatC();
         }
         else if (bidSystem.equals("WJ2025") || bidSystem.equals("WJSimple") || bidSystem.equals("WJ") || bidSystem.equals("Wj2025Simple") || bidSystem.equals("Wj2025")){
-            return new com.example.bridge.bidding.WJ2025.WJ2025();
+            return new WJ2025();
         }
         else if (bidSystem.equals("PassOnly")) {
             return new PassOnlySystem();

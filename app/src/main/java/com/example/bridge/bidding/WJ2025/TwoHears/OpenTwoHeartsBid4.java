@@ -2,9 +2,9 @@ package com.example.bridge.bidding.WJ2025.TwoHears;
 
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
-import com.example.bridge.bidding.WJ2025.CompeteWJ2025;
-import com.example.bridge.bidding.WJ2025.RecursionWJ2025;
-import com.example.bridge.bidding.WJ2025.WJ2025;
+import com.example.bridge.bidding.WJ.CompeteWJ2025;
+import com.example.bridge.bidding.WJ.RecursionWJ2025;
+import com.example.bridge.bidding.WJ.WJ2025;
 
 public class OpenTwoHeartsBid4 extends WJ2025 {
 

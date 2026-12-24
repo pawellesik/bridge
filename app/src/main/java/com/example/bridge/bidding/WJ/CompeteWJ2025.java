@@ -1,4 +1,4 @@
-package com.example.bridge.bidding.WJ2025;
+package com.example.bridge.bidding.WJ;
 
 import static com.example.bridge.bidding.Tools.Strain.Hearts;
 import static com.example.bridge.bidding.Tools.Strain.Spades;

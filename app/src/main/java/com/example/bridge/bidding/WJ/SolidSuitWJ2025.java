@@ -1,4 +1,4 @@
-package com.example.bridge.bidding.WJ2025;
+package com.example.bridge.bidding.WJ;
 
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.CallFeature;

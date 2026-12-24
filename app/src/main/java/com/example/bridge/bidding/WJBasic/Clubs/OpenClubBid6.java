@@ -1,0 +1,27 @@
+package com.example.bridge.bidding.WJBasic.Clubs;
+
+import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
+import com.example.bridge.bidding.Tools.PositionCalls;
+import com.example.bridge.bidding.Tools.PositionState;
+import com.example.bridge.bidding.WJ.CompeteWJ2025;
+import com.example.bridge.bidding.WJ.RecursionWJ2025;
+import com.example.bridge.bidding.WJ.WJ2025;
+
+public class OpenClubBid6 extends WJ2025 {
+
+
+    //-----------------------------------------------------------------------------------------------------------------
+    //----------------------------------------------- bez rules -------------------------------------------------------
+    //-----------------------------------------------------------------------------------------------------------------
+
+    public static PositionCalls oneClub_1H_1S_2C_2D_3NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(
+                partnerBids(RecursionWJ2025::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ2025.compBids(ps));
+        return choices;
+    }
+
+}

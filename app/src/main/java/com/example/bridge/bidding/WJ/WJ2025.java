@@ -1,15 +1,12 @@
-package com.example.bridge.bidding.WJ2025;
+package com.example.bridge.bidding.WJ;
 
 import com.example.bridge.bidding.Tools.Bidder;
-import com.example.bridge.bidding.Tools.CallFeature;
 import com.example.bridge.bidding.Tools.IBiddingSystem;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionRole;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
-
-import java.util.ArrayList;
-import java.util.List;
+import com.example.bridge.bidding.WJ2025.OpenWJ2025;
 
 public class WJ2025 extends Bidder implements IBiddingSystem {
     public static Range openRange13(PositionState ps) {
