@@ -38,7 +38,7 @@ public class Blackwood extends Bidder {
         Suit suit = getAgreedSuit(ps);
         if (suit != null) {
             choices.addRules(
-                    properties(new Call[]{Bid._5C, Bid._5D, Bid._5H, Bid._5S}, BlackwoodWJ2025::placeContract, true),
+                    properties(new Call[]{Bid._5C, Bid._5D, Bid._5H, Bid._5S}, Blackwood::placeContract, true),
                     shows(Bid._5C, keyCards(suit, 1, 4)),
                     shows(Bid._5D, keyCards(suit, 0, 3)),
                     shows(Bid._5H, keyCards(suit, false, 2, 5)),
