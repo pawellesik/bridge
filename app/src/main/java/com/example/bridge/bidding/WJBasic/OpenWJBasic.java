@@ -72,13 +72,12 @@ public class OpenWJBasic extends WJ2025 {
             bids.add(shows(Bid._1H, shape(5, 13), BID_12_17, ruleShow(1), id("OpenWJ2025.openSuit _1H")));
 
             bids.add(shows(Bid._1D, shape(5, 13), BID_12_17, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
-            bids.add(shows(Bid._1D, shape(4, 13), shape(Suit.Clubs, 5, 13), BID_12_17, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
-            bids.add(shows(Bid._1D, shape4441(Suit.Clubs), BID_12_17, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
+            bids.add(shows(Bid._1D, shape(4, 13), shape(Suit.Clubs, 5, 13), BID_12_14, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
+            bids.add(shows(Bid._1D, shape(4, 13), shape4441(Suit.Clubs), BID_12_17, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
 
             bids.add(shows(Bid._1C, BID_12_14, BALANCED, ruleShow(1), id("OpenWJ2025.openSuit _1C")));
-            bids.add(shows(Bid._1C, shape(5, 13), BID_12_17, ruleShow(1), id("OpenWJ2025.openSuit _1C")));
+            bids.add(shows(Bid._1C, shape(5, 13), BID_15_17, ruleShow(1), id("OpenWJ2025.openSuit _1C")));
             bids.add(shows(Bid._1C, BID_18_40, ruleShow(1)));
-            bids.add(shows(Bid._1C, BID_12_17, id("OpenWJ2025.openSuit _1C")));
 
         } else if (ps.getSeat() >= 3) {
             bids.add(shows(Bid._1S, shape(6, 13), BID_11_17, id("OpenWJ2025.openSuit _1S")));
@@ -87,13 +86,12 @@ public class OpenWJBasic extends WJ2025 {
             bids.add(shows(Bid._1H, shape(5, 13), BID_11_17, ruleShow(1), id("OpenWJ2025.openSuit OpenAfterPass _1H")));
 
             bids.add(shows(Bid._1D, shape(5, 13), BID_11_17, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
-            bids.add(shows(Bid._1D, shape(4, 13), shape(Suit.Clubs, 5, 13), BID_11_17, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
-            bids.add(shows(Bid._1D, shape4441(Suit.Clubs), BID_11_17, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
+            bids.add(shows(Bid._1D, shape(4, 13), shape(Suit.Clubs, 5, 13), BID_11_14, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
+            bids.add(shows(Bid._1D, shape(4, 13), shape4441(Suit.Clubs), BID_11_17, ruleShow(1), id("OpenWJ2025.openSuit _1D")));
 
             bids.add(shows(Bid._1C, BID_11_14, BALANCED, ruleShow(1), id("OpenWJ2025.openSuit _1C")));
-            bids.add(shows(Bid._1C, shape(5, 13), BID_11_17, ruleShow(1), id("OpenWJ2025.openSuit _1C")));
+            bids.add(shows(Bid._1C, shape(5, 13), BID_15_17, ruleShow(1), id("OpenWJ2025.openSuit _1C")));
             bids.add(shows(Bid._1C, BID_18_40, ruleShow(1)));
-            bids.add(shows(Bid._1C, BID_11_17, id("OpenWJ2025.openSuit _1C")));
         }
 
         bids.add(shows(Call.PASS, BID_0_10, id("OpenWJ2025.openSuit _PASS")));
