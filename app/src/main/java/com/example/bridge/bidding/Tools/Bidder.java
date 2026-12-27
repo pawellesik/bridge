@@ -9,6 +9,7 @@ import com.example.bridge.bidding.Constraints.BidHistory;
 import com.example.bridge.bidding.Constraints.Break;
 import com.example.bridge.bidding.Constraints.Flat;
 import com.example.bridge.bidding.Constraints.HasQuality;
+import com.example.bridge.bidding.Constraints.HasQueen;
 import com.example.bridge.bidding.Constraints.HasShortness;
 import com.example.bridge.bidding.Constraints.HasShownSuit;
 import com.example.bridge.bidding.Constraints.IsCueBid;
@@ -800,6 +801,22 @@ public abstract class Bidder {
 
     public static HandConstraint pairKeyCards(Suit suit, Boolean hasQueen, int... count) {
         return new PairKeyCards(suit, hasQueen, count);
+    }
+
+    public static HandConstraint hasQueen(Suit suit) {
+        return new HasQueen(suit, true);
+    }
+
+    public static HandConstraint hasQueen(Suit suit, boolean desiredValue) {
+        return new HasQueen(suit, desiredValue);
+    }
+
+    public static HandConstraint hasTrumpQueen() {
+        return new HasQueen(null, true);
+    }
+
+    public static HandConstraint hasTrumpQueen(boolean desiredValue) {
+        return new HasQueen(null, desiredValue);
     }
 
     public static HandConstraint quality(SuitQuality min, SuitQuality max) {

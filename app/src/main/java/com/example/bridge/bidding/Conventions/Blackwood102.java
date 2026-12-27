@@ -194,11 +194,13 @@ public class Blackwood102 extends Bidder {
 
         if (trumpSuit != null) {
             choices.addRules(
-                    shows(callNoQueen, kings(trumpSuit, 0), ruleShow(1), ruleDescription("Blackwood: 0 Kings")),
-                    shows(call1Kings, kings(trumpSuit, 1), ruleShow(1), ruleDescription("Blackwood: 1 King")),
-                    shows(call2Kings, kings(trumpSuit, 2), ruleShow(1), ruleDescription("Blackwood: 2 Kings")),
-                    shows(call3Kings, kings(trumpSuit, 3), ruleShow(1), ruleDescription("Blackwood: 3 Kings")),
-                    properties(new Call[]{call0Kings, call1Kings, call2Kings, call3Kings}, Blackwood102::tryGrandSlam, true)
+                    shows(callNoQueen, hasTrumpQueen(false), ruleShow(1), ruleDescription("Blackwood: no trump Queen")),
+                    shows(callQueen0Kings, hasTrumpQueen(), kings(trumpSuit, 0), ruleShow(1), ruleDescription("Blackwood: trump Queen, 0 King")),
+                    shows(callQueen1Kings, hasTrumpQueen(), kings(trumpSuit, 1), ruleShow(1), ruleDescription("Blackwood: trump Queen, 1 King")),
+                    shows(callQueen2Kings, hasTrumpQueen(), kings(trumpSuit, 2), ruleShow(1), ruleDescription("Blackwood: trump Queen, 2 Kings")),
+                    shows(callQueen3Kings, hasTrumpQueen(), kings(trumpSuit, 3), ruleShow(1), ruleDescription("Blackwood: trump Queen, 3 Kings")),
+                    //properties(new Call[]{callNoQueen}, Blackwood102::noTrumpQueen, true) //todo
+                    properties(new Call[]{callQueen0Kings, callQueen1Kings, callQueen2Kings, callQueen3Kings}, Blackwood102::tryGrandSlam, true)
             );
         }
         return choices;
