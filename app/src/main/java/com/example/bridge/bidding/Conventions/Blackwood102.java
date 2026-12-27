@@ -97,8 +97,8 @@ public class Blackwood102 extends Bidder {
             Call nextCall = Call.getNextCall(bid);
             if (Boolean.TRUE.equals(partnerHasQueen)) {
                 choices.addRules(
-                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
-                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
+                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen")),
+                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen")),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4, 5, 6)),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
@@ -107,8 +107,8 @@ public class Blackwood102 extends Bidder {
                 );
             } else if (ihaveTrumpQeen) {
                 choices.addRules(
-                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
-                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
+                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen")),
+                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen")),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4, 5, 6)),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
