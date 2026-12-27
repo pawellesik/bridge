@@ -138,3 +138,4 @@ choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
 decentPlusSuit(Suit.Diamonds),
 partner(new Shape.HasMinShape(Suit.Hearts, 6))
 transferSuit(Suit.Spades)
+currentContractSuit(Suit...)
