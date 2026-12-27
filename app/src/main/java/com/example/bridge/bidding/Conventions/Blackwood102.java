@@ -17,8 +17,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Blackwood102 extends Bidder {
-    private static final Range PAIR_32_40 = new Range(32, 40);
-    private static final Range PAIR_36_40 = new Range(36, 40);
+    private static final Range PAIR_32_40 = new Range(32, 100);
+    private static final Range PAIR_36_40 = new Range(36, 100);
     public static final Range OPEN_15_17 = new Range(15, 17);
 
     public static Iterable<CallFeature> initiateConvention(PositionState ps) {
@@ -57,10 +57,10 @@ public class Blackwood102 extends Bidder {
                     shows(Bid._5C, keyCards(trumpSuit, 1, 4), ruleShow(1), ruleDescription("Blackwood: 1 or 4 Key Cards")),
                     shows(Bid._5D, keyCards(trumpSuit, 0, 3), ruleShow(1), ruleDescription("Blackwood: 0 or 3 Key Cards")),
                     shows(Bid._5H, keyCards(trumpSuit, false, 2, 5), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards (without Queen)")),
-                    shows(Bid._5S, keyCards(trumpSuit, true, 2, 5), kings(trumpSuit, 0), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen")),
-                    shows(Bid._5NT, keyCards(trumpSuit, true, 2, 5), kings(trumpSuit, 1), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen")),
-                    shows(Bid._6C, keyCards(trumpSuit, true, 2, 5), kings(trumpSuit, 2), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen")),
-                    shows(Bid._6D, keyCards(trumpSuit, true, 2, 5), kings(trumpSuit, 3), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen")),
+                    shows(Bid._5S, keyCards(trumpSuit, true, 2, 5), kings(trumpSuit, 0), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen and 0 Kings")),
+                    shows(Bid._5NT, keyCards(trumpSuit, true, 2, 5), kings(trumpSuit, 1), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen and 1 King")),
+                    shows(Bid._6C, keyCards(trumpSuit, true, 2, 5), kings(trumpSuit, 2), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen and 2 Kings")),
+                    shows(Bid._6D, keyCards(trumpSuit, true, 2, 5), kings(trumpSuit, 3), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen and 3 Kings")),
                     properties(new Call[]{Bid._5C, Bid._5D, Bid._5H, Bid._5S, Bid._5NT, Bid._6C, Bid._6D}, Blackwood102::placeContract, true)
             );
         }
@@ -97,32 +97,35 @@ public class Blackwood102 extends Bidder {
             Call nextCall = Call.getNextCall(bid);
             if (Boolean.TRUE.equals(partnerHasQueen)) {
                 choices.addRules(
-                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen")),
-                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen")),
-                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4, 5, 6)),
+                        shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 5), pairKings(4)),
+                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4, 5)),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
+                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen")),
+                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen")),
                         properties(bid, Blackwood102::respondKings, true)
                 );
             } else if (ihaveTrumpQeen) {
                 choices.addRules(
-                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen")),
-                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen")),
-                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4, 5, 6)),
+                        shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 5), pairKings(4)),
+                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4, 5)),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
+                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen")),
+                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen")),
                         properties(nextCall, Blackwood102::respondKings, true)
                 );
             } else {
                 choices.addRules(
-                        shows(bid, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
-                        shows(bid, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
-                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4, 5, 6)),
+                        shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 5), pairKings(4)),
+                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4, 5)),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
+                        shows(bid, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
+                        shows(bid, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
                         properties(bid, Blackwood102::respondQueens, true)
                 );
             }
