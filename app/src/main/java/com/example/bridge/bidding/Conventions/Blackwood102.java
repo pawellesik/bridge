@@ -113,7 +113,7 @@ public class Blackwood102 extends Bidder {
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
-                        properties(bid, Blackwood102::respondKings, true)
+                        properties(nextCall, Blackwood102::respondKings, true)
                 );
             } else {
                 choices.addRules(
