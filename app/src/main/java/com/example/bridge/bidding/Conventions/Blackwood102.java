@@ -135,11 +135,22 @@ public class Blackwood102 extends Bidder {
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
-                        shows(bid, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
-                        shows(bid, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
+                        shows(bid, pairKeyCards(realFitSuit, null, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
+                        shows(bid, pairKeyCards(realFitSuit, null, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
                         properties(bid, Blackwood102::respondQueens, true)
                 );
             }
+        } else {
+            Bid bid = getNextBidWithoutTrump(partnerCall, realFitSuit);
+            Call nextCall = Call.getNextCall(bid);
+            choices.addRules(
+                    shows(Bid._6NT, pairPoints(PAIR_32_40), pairAces(3)),
+                    shows(Bid._5NT, pairAces(2)),
+                    shows(Bid._6NT, IS_NON_JUMP),
+                    shows(nextCall, pairAces(4), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
+
+                    properties(nextCall, Blackwood102::respondKings, true)
+            );
         }
         return choices;
     }
