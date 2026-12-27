@@ -83,7 +83,7 @@ public class Blackwood102 extends Bidder {
         PositionCalls choices = new PositionCalls(ps);
         Call partnerCall = ps.getPartner().getLastCall();
         Suit realFitSuit = findAnyFitSuit(ps);
-        boolean ihaveTrumpQeen = ps.getHand().contains(new Card(Rank.Queen, realFitSuit));
+        boolean ihaveTrumpQeen = ps.getHand() != null && realFitSuit != null && ps.getHand().contains(new Card(Rank.Queen, realFitSuit));
         Boolean partnerHasQueen = null;
         if (ps.getPartner() != null && realFitSuit != null) {
             HandSummary partnerPublicHs = ps.getPartner().getPublicHandSummary();
@@ -95,7 +95,7 @@ public class Blackwood102 extends Bidder {
         if (realFitSuit != null) {
             Bid bid = getNextBidWithoutTrump(partnerCall, realFitSuit);
             Call nextCall = Call.getNextCall(bid);
-            if (partnerHasQueen) {
+            if (Boolean.TRUE.equals(partnerHasQueen)) {
                 choices.addRules(
                         shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
                         shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
@@ -115,8 +115,7 @@ public class Blackwood102 extends Bidder {
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                         properties(bid, Blackwood102::respondKings, true)
                 );
-            }
-            {
+            } else {
                 choices.addRules(
                         shows(bid, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
                         shows(bid, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Queens")),
