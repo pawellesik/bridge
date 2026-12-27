@@ -13,12 +13,14 @@ public class PositionState {
     private final int seat;
     private PositionRole role;
     private HandSummary publicHandSummary;
+    private Hand hand;
 
     public PositionState(BiddingState biddingState, PairState pairState, Direction direction, int seat, Hand hand) {
         this.biddingState = biddingState;
         this.pairState = pairState;
         this.direction = direction;
         this.seat = seat;
+        this.hand = hand;
         this.role = PositionRole.Opener;
         this.publicHandSummary = new HandSummary();
         
@@ -29,6 +31,10 @@ public class PositionState {
         } else {
             this.privateHandSummary = null;
         }
+    }
+
+    public Hand getHand() {
+        return hand;
     }
 
     public BiddingState getBiddingState() {

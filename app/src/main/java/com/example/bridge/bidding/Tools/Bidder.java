@@ -758,6 +758,10 @@ public abstract class Bidder {
         return new Kings(count);
     }
 
+    public static Constraint kings(Suit excludeSuit, int... count) {
+        return new Kings(excludeSuit, count);
+    }
+
     public static Constraint pairKings(int... count) {
         return new PairKings(count);
     }

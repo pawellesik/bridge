@@ -72,12 +72,13 @@ public class Blackwood extends Bidder {
 
     public static PositionCalls respondKings(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
+        Suit suit = getAgreedSuit(ps);
         choices.addRules(
                 properties(new Call[]{Bid._6C, Bid._6D, Bid._6H, Bid._6S}, Blackwood::tryGrandSlam, true),
-                shows(Bid._6C, kings(0, 4)),
-                shows(Bid._6D, kings(1)),
-                shows(Bid._6H, kings(2)),
-                shows(Bid._6S, kings(3))
+                shows(Bid._6C, kings(suit, 0, 4)),
+                shows(Bid._6D, kings(suit, 1)),
+                shows(Bid._6H, kings(suit, 2)),
+                shows(Bid._6S, kings(suit, 3))
         );
         return choices;
     }
