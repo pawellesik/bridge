@@ -5,7 +5,8 @@
 [Auction "N"]
 2D Pass 4D Pass
 4H pass 4NT pass
-5H pass 6H pass
+5H pass 5NT pass
+6C pass 6H pass
 pass pass
 
 [Event "WJ Deal 2D 3"]
@@ -15,7 +16,6 @@ pass pass
 [Auction "N"]
 2D Pass 4D Pass
 4S pass pass pass
-
 
 [Event "WJ Deal 2D 4"]
 [Dealer "N"]
@@ -200,7 +200,7 @@ pass pass
 2D Pass 2NT Pass
 3C pass 3D pass
 4D pass 4NT pass
-5D pass 5H pass
+5D pass 6H pass
 pass pass
 
 [Event "WJ Deal 2D 24"]
@@ -211,7 +211,7 @@ pass pass
 2D Pass 2NT Pass
 3C pass 3D pass
 3S pass 4NT pass
-5D pass 5H pass
+5D pass 6H pass
 pass pass
 
 [Event "WJ Deal 2D 25"]

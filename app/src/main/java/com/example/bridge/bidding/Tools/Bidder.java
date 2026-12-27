@@ -775,6 +775,14 @@ public abstract class Bidder {
         return new PairKings(count);
     }
 
+    public static Constraint pairKings(int min, int max) {
+        return new PairKings(min, max);
+    }
+
+    public static Constraint maxPairKings(int max) {
+        return new PairKings(0, max);
+    }
+
     public static Constraint sumPairAcesAndKings(int... count) {
         return new SumPairAcesAndKings(count);
     }
