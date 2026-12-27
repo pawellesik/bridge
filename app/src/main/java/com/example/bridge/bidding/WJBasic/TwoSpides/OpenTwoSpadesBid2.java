@@ -1,6 +1,6 @@
 package com.example.bridge.bidding.WJBasic.TwoSpides;
 
-import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
+import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
@@ -17,7 +17,7 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
 
     public static PositionCalls twoSpades_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -36,7 +36,7 @@ public class OpenTwoSpadesBid2 extends WJ2025 {
 
     public static PositionCalls twoSpades_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );

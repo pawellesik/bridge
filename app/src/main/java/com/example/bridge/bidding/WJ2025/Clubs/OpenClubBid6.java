@@ -1,6 +1,6 @@
 package com.example.bridge.bidding.WJ2025.Clubs;
 
-import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
+import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.WJ.CompeteWJ;
@@ -16,7 +16,7 @@ public class OpenClubBid6 extends WJ2025 {
 
     public static PositionCalls oneClub_1H_1S_2C_2D_3NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );

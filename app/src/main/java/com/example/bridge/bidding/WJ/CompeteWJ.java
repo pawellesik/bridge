@@ -4,7 +4,7 @@ import static com.example.bridge.bidding.Tools.Strain.Hearts;
 import static com.example.bridge.bidding.Tools.Strain.Spades;
 
 import com.example.bridge.bidding.Constraints.Shape;
-import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
+import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.CallFeature;
 import com.example.bridge.bidding.Tools.HandConstraint;
@@ -130,7 +130,7 @@ public class CompeteWJ extends WJ2025 {
 
     public static Iterable<CallFeature> compBids(PositionState ps) {
         List<CallFeature> bids = new ArrayList<>();
-        for (CallFeature cf : BlackwoodWJ2025.initiateConvention(ps)) {
+        for (CallFeature cf : Blackwood102.initiateConvention(ps)) {
             bids.add(cf);
         }
         addCompBids(ps, bids);

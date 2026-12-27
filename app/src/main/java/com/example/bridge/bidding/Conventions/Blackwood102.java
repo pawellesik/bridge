@@ -14,7 +14,7 @@ import com.example.bridge.bidding.Tools.Suit;
 import java.util.ArrayList;
 import java.util.List;
 
-public class BlackwoodWJ2025 extends Bidder {
+public class Blackwood102 extends Bidder {
     private static final Range PAIR_32_40 = new Range(32, 40);
     private static final Range PAIR_36_40 = new Range(36, 40);
     public static final Range OPEN_15_17 = new Range(15, 17);
@@ -26,21 +26,21 @@ public class BlackwoodWJ2025 extends Bidder {
 
         if (trumpOrColorOrTransfer != null && !multiColorWithoutSetTrump) {
 
-            bids.add(shows(Bid._4NT, pairPoints(trumpOrColorOrTransfer, PAIR_32_40.getMin(), PAIR_32_40.getMax()), setTrumpColor(trumpOrColorOrTransfer), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 1")));
+            bids.add(shows(Bid._4NT, pairPoints(trumpOrColorOrTransfer, PAIR_32_40.getMin(), PAIR_32_40.getMax()), setTrumpColor(trumpOrColorOrTransfer), ruleShow(1), ruleDescription("Blackwood 102"), id("BlackwoodWJ2025.initiateConvention _4NT 1")));
 
-            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Hearts, false), partner(new Shape.HasMinShape(Suit.Hearts, 6)), setTrumpColor(trumpOrColorOrTransfer), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 2")));
-            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Spades, false), partner(new Shape.HasMinShape(Suit.Spades, 6)), setTrumpColor(trumpOrColorOrTransfer), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 3")));
-            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Clubs, false), partner(new Shape.HasMinShape(Suit.Clubs, 6)), setTrumpColor(trumpOrColorOrTransfer), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 4")));
+            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Hearts, false), partner(new Shape.HasMinShape(Suit.Hearts, 6)), setTrumpColor(trumpOrColorOrTransfer), ruleShow(1), ruleDescription("Blackwood 102"), id("BlackwoodWJ2025.initiateConvention _4NT 2")));
+            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Spades, false), partner(new Shape.HasMinShape(Suit.Spades, 6)), setTrumpColor(trumpOrColorOrTransfer), ruleShow(1), ruleDescription("Blackwood 102"), id("BlackwoodWJ2025.initiateConvention _4NT 3")));
+            bids.add(shows(Bid._4NT, highCardPoints(OPEN_15_17), fit(2, Suit.Clubs, false), partner(new Shape.HasMinShape(Suit.Clubs, 6)), setTrumpColor(trumpOrColorOrTransfer), ruleShow(1), ruleDescription("Blackwood 102"), id("BlackwoodWJ2025.initiateConvention _4NT 4")));
 
-            bids.add(properties(Bid._4NT, BlackwoodWJ2025::respondKeyCards, true, "Blackwood"));
+            bids.add(properties(Bid._4NT, Blackwood102::respondKeyCards, true, "Blackwood 102"));
 
         } else if (trumpOrColorOrTransfer != null) {
-            bids.add(shows(Bid._4NT, pairPoints(trumpOrColorOrTransfer, PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 5")));
-            bids.add(properties(Bid._4NT, BlackwoodWJ2025::respondKeyCards, true, "Blackwood"));
+            bids.add(shows(Bid._4NT, pairPoints(trumpOrColorOrTransfer, PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood 102"), id("BlackwoodWJ2025.initiateConvention _4NT 5")));
+            //bids.add(properties(Bid._4NT, Blackwood102::respondKeyCards, true, "Blackwood")); todo
 
         } else {
-            bids.add(shows(Bid._4NT, pairHighCardPoints(PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood"), id("BlackwoodWJ2025.initiateConvention _4NT 6")));
-            bids.add(properties(Bid._4NT, BlackwoodWJ2025::respondKeyCards, true, "Blackwood"));
+            bids.add(shows(Bid._4NT, pairHighCardPoints(PAIR_32_40.getMin(), PAIR_32_40.getMax()), ruleShow(1), ruleDescription("Blackwood 102"), id("BlackwoodWJ2025.initiateConvention _4NT 6")));
+            //bids.add(properties(Bid._4NT, Blackwood102::respondKeyCardsNT, true, "Blackwood")); todo
         }
         return bids;
     }
@@ -55,8 +55,11 @@ public class BlackwoodWJ2025 extends Bidder {
                     shows(Bid._5C, keyCards(trumpSuit, 1, 4), ruleShow(1), ruleDescription("Blackwood: 1 or 4 Key Cards")),
                     shows(Bid._5D, keyCards(trumpSuit, 0, 3), ruleShow(1), ruleDescription("Blackwood: 0 or 3 Key Cards")),
                     shows(Bid._5H, keyCards(trumpSuit, false, 2, 5), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards (without Queen)")),
+                    shows(Bid._5S, keyCards(trumpSuit, true, 2, 5),  kings(0),ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen")),
+                    shows(Bid._5NT, keyCards(trumpSuit, true, 2, 5), kings(1), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen")),
                     shows(Bid._5S, keyCards(trumpSuit, true, 2, 5), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen")),
-                    properties(new Call[]{Bid._5C, Bid._5D, Bid._5H, Bid._5S}, BlackwoodWJ2025::placeContract, true)
+                    shows(Bid._5S, keyCards(trumpSuit, true, 2, 5), ruleShow(1), ruleDescription("Blackwood: 2 or 5 Key Cards with Queen")),
+                    properties(new Call[]{Bid._5C, Bid._5D, Bid._5H, Bid._5S}, Blackwood102::placeContract, true)
             );
         } else {
             choices.addRules(
@@ -64,7 +67,7 @@ public class BlackwoodWJ2025 extends Bidder {
                     shows(Bid._5D, aces(1), ruleShow(1), ruleDescription("Blackwood: 1 Ace")),
                     shows(Bid._5H, aces(2), ruleShow(1), ruleDescription("Blackwood: 2 Aces")),
                     shows(Bid._5S, aces(3), ruleShow(1), ruleDescription("Blackwood: 3 Aces")),
-                    properties(new Call[]{Bid._5C, Bid._5D, Bid._5H, Bid._5S}, BlackwoodWJ2025::placeContract, true)
+                    properties(new Call[]{Bid._5C, Bid._5D, Bid._5H, Bid._5S}, Blackwood102::placeContract, true)
             );
         }
         return choices;
@@ -83,7 +86,7 @@ public class BlackwoodWJ2025 extends Bidder {
                     shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
                     shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3)),
 
-                    properties(Bid._5NT, BlackwoodWJ2025::respondKings, true)
+                    properties(Bid._5NT, Blackwood102::respondKings, true)
             );
         } else {
             choices.addRules(
@@ -92,7 +95,7 @@ public class BlackwoodWJ2025 extends Bidder {
                     shows(Bid._5NT, pairAces(2)),
                     shows(Bid._6NT, IS_NON_JUMP),
 
-                    properties(Bid._5NT, BlackwoodWJ2025::respondKings, true)
+                    properties(Bid._5NT, Blackwood102::respondKings, true)
             );
         }
         return choices;
@@ -107,7 +110,7 @@ public class BlackwoodWJ2025 extends Bidder {
                     shows(Bid._6D, kings(1), ruleShow(1), ruleDescription("Blackwood: 1 King")),
                     shows(Bid._6H, kings(2), ruleShow(1), ruleDescription("Blackwood: 2 Kings")),
                     shows(Bid._6S, kings(3), ruleShow(1), ruleDescription("Blackwood: 3 Kings")),
-                    properties(new Call[]{Bid._6C, Bid._6D, Bid._6H, Bid._6S}, BlackwoodWJ2025::tryGrandSlam, true)
+                    properties(new Call[]{Bid._6C, Bid._6D, Bid._6H, Bid._6S}, Blackwood102::tryGrandSlam, true)
             );
         } else {
             choices.addRules(
@@ -115,7 +118,7 @@ public class BlackwoodWJ2025 extends Bidder {
                     shows(Bid._6D, kings(1), ruleShow(1), ruleDescription("Blackwood: 1 King")),
                     shows(Bid._6H, kings(2), ruleShow(1), ruleDescription("Blackwood: 2 Kings")),
                     shows(Bid._6S, kings(3), ruleShow(1), ruleDescription("Blackwood: 3 Kings")),
-                    properties(new Call[]{Bid._6C, Bid._6D, Bid._6H, Bid._6S}, BlackwoodWJ2025::tryGrandSlam, true)
+                    properties(new Call[]{Bid._6C, Bid._6D, Bid._6H, Bid._6S}, Blackwood102::tryGrandSlam, true)
             );
         }
         return choices;

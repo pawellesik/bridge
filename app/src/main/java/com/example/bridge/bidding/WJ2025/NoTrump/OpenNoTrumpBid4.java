@@ -1,6 +1,6 @@
 package com.example.bridge.bidding.WJ2025.NoTrump;
 
-import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
+import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
@@ -33,7 +33,7 @@ public class OpenNoTrumpBid4 extends WJ2025 {
 
     public static PositionCalls oneNT_3C_3D_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._5D, id("RespondNoTrumpBid2.oneNT_3C_3D_3H _5D")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
@@ -44,7 +44,7 @@ public class OpenNoTrumpBid4 extends WJ2025 {
 
     public static PositionCalls oneNT_3C_3D_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._5D, id("RespondNoTrumpBid2.oneNT_3C_3D_3S _5D")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
@@ -55,7 +55,7 @@ public class OpenNoTrumpBid4 extends WJ2025 {
 
     public static PositionCalls oneNT_2C_2D_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 3, 4), setTrumpColor(Suit.Spades), BID_17_17, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3H _4S")),
                 shows(Bid._4S, shape(Suit.Spades, 3, 4), setTrumpColor(Suit.Spades), BID_15_16, ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3H _4S")),
@@ -69,7 +69,7 @@ public class OpenNoTrumpBid4 extends WJ2025 {
 
     public static PositionCalls oneNT_2C_2D_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4H, shape(Suit.Hearts, 3, 4), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _4H")),
                 shows(Bid._3NT, shape(Suit.Hearts, 2, 2), shape(Suit.Spades, 2, 3), ruleShow(1), id("RespondNoTrumpBid2.oneNT_2C_2D_3S _3NT")),
@@ -81,7 +81,7 @@ public class OpenNoTrumpBid4 extends WJ2025 {
 
     public static PositionCalls oneNT_2C_2H_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4H, BID_15_16, ruleShow(1), note("Cue bid"), id("OpenNoTrumpBid3.oneNT_2C_2H_3S _4H")),
 
@@ -102,7 +102,7 @@ public class OpenNoTrumpBid4 extends WJ2025 {
 
     public static PositionCalls oneNT_2C_2H_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Call.PASS, BID_15_15, id("OpenNoTrumpBid3.oneNT_2C_2H_3H _pass")),
                 shows(Bid._4H, BID_16_17, id("RespondNoTrumpBid2.oneNT_2C_2H_3H _4H")),
@@ -114,7 +114,7 @@ public class OpenNoTrumpBid4 extends WJ2025 {
 
     public static PositionCalls oneNT_2C_2S_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4S, BID_15_16, ruleShow(1), note("Cue bid"), id("OpenNoTrumpBid3.oneNT_2C_2S_3H _4S")),
 
@@ -135,7 +135,7 @@ public class OpenNoTrumpBid4 extends WJ2025 {
 
     public static PositionCalls oneNT_2C_2S_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Call.PASS, BID_15_15, id("OpenNoTrumpBid3.oneNT_2C_2S_3S _pass")),
                 shows(Bid._4S, BID_16_17, id("RespondNoTrumpBid2.oneNT_2C_2S_3S _4S")),

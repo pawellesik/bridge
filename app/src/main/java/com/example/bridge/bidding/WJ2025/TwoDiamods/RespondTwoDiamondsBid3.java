@@ -1,6 +1,6 @@
 package com.example.bridge.bidding.WJ2025.TwoDiamods;
 
-import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
+import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.PositionCalls;
@@ -73,7 +73,7 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
     }
     public static PositionCalls twoDiamonds_2NT_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3H, shape(Suit.Hearts, 2,13), setTrumpColor(Suit.Hearts), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3H")),
                 shows(Bid._3S, shape(Suit.Spades, 5,13), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3S")),
@@ -88,7 +88,7 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
 
     public static PositionCalls twoDiamonds_2NT_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 2,13), setTrumpColor(Suit.Spades), id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3S")),
                 shows(Bid._3NT, id("RespondTwoDiamondsBid2.twoDiamonds_2NT_3D 3NT")),

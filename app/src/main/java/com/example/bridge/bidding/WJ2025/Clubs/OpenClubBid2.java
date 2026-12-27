@@ -1,6 +1,6 @@
 package com.example.bridge.bidding.WJ2025.Clubs;
 
-import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
+import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
@@ -35,7 +35,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -45,7 +45,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -55,7 +55,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_3D _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_3D _3H")),
@@ -70,7 +70,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_3C _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_3C _3H")),
@@ -86,7 +86,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4NT, BALANCED, BID_20_21, ruleShow(1), id("OpenClubBid2.oneClub_2NT _4NT")),
                 shows(Bid._3NT, BALANCED, BID_13_14, ruleShow(1), id("OpenClubBid2.oneClub_2NT _3NT")),
@@ -104,7 +104,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_2S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3NT, BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_2S _3NT")),
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_2S _3S")),
@@ -120,7 +120,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 3, 13), BID_15_17, ruleShow(1), id("OpenClubBid2.oneClub_2H _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 4, 13), BID_15_17, ruleShow(1), id("OpenClubBid2.oneClub_2H _3H")),
@@ -140,7 +140,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 0, 1), shape(Suit.Diamonds, 3, 13), BID_15_17, setTrumpColor(Suit.Diamonds), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2D _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 0, 1), shape(Suit.Diamonds, 3, 13), BID_15_17, setTrumpColor(Suit.Diamonds), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2D _3H")),
@@ -157,7 +157,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_2C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 0, 1), shape(Suit.Clubs, 3, 13), BID_15_17, setTrumpColor(Suit.Clubs), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2C _3S")),
                 shows(Bid._3H, shape(Suit.Hearts, 0, 1), shape(Suit.Clubs, 3, 13), BID_15_17, setTrumpColor(Suit.Clubs), note("Splinter"), ruleShow(1), id("OpenClubBid2.oneClub_2C _3H")),
@@ -177,7 +177,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_1NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_1NT _3C")),
                 shows(Bid._2NT, shape(Suit.Clubs, 5, 13), NOT_BALANCED, BID_15_17, ruleShow(1), id("OpenClubBid2.oneClub_1NT _2NT")),
@@ -193,7 +193,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_1S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Diamonds), ruleShow(1), id("OpenClubBid2.oneClub_1S _3NT")),
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_1S _3NT")),
@@ -230,7 +230,7 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_1H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Diamonds), ruleShow(1), id("OpenClubBid2.oneClub_1H _3NT")),
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1H _3NT")),

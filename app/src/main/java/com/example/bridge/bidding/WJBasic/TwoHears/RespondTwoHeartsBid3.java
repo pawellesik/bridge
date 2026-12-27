@@ -1,6 +1,6 @@
 package com.example.bridge.bidding.WJBasic.TwoHears;
 
-import com.example.bridge.bidding.Conventions.BlackwoodWJ2025;
+import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
@@ -15,7 +15,7 @@ public class RespondTwoHeartsBid3 extends WJ2025 {
 
     public static PositionCalls twoHearts_2NT_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4C, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), BID_17_34, note("Strong heart agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4C")),
                 shows(Bid._4D, shape(Suit.Diamonds, 3, 13), shape(Suit.Hearts, 0, 2), setTrumpColor(Suit.Diamonds), BID_17_34, note("Strong diamonds agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3S _4D")),
@@ -27,7 +27,7 @@ public class RespondTwoHeartsBid3 extends WJ2025 {
 
     public static PositionCalls twoHearts_2NT_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4D, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), BID_17_34, note("Strong heart agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _4D")),
                 shows(Bid._4C, shape(Suit.Clubs, 3, 13), shape(Suit.Hearts, 0, 2), setTrumpColor(Suit.Clubs), BID_17_34, note("Strong clubs agreement"), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3H _4C")),
@@ -54,7 +54,7 @@ public class RespondTwoHeartsBid3 extends WJ2025 {
 
     public static PositionCalls twoHearts_2NT_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(BlackwoodWJ2025.initiateConvention(ps));
+        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4C, fit(8), shape(Suit.Hearts, 0, 2), BID_17_34, setTrumpColor(Suit.Clubs), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3C _4C")),
                 shows(Bid._3H, shape(Suit.Hearts, 3, 13), setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondTwoHeartsBid2.twoHearts_2NT_3C _3H")),
