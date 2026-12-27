@@ -22,19 +22,17 @@ public class PairKings extends HandConstraint implements IDescribeConstraint {
 
     @Override
     public boolean conforms(Call call, PositionState ps, HandSummary hs) {
-        Set<Integer> ourKings = hs.getCountKings();
-        Set<Integer> partnerKings = ps.getPartner().getPublicHandSummary().getCountKings();
-        if (ourKings == null) {
-            if (partnerKings == null) return true;
-            return Arrays.stream(count).max().orElse(0) >= partnerKings.stream().min(Integer::compare).orElse(0);
-        }
-        if (partnerKings == null) {
-            return Arrays.stream(count).max().orElse(0) >= ourKings.stream().min(Integer::compare).orElse(0);
-        }
+        Set<Integer> ourKings = (hs != null && hs.getCountKings() != null) ? hs.getCountKings() : Collections.singleton(0);
+        Set<Integer> partnerKings = (ps != null && ps.getPartner() != null && ps.getPartner().getPublicHandSummary() != null && ps.getPartner().getPublicHandSummary().getCountKings() != null)
+                ? ps.getPartner().getPublicHandSummary().getCountKings()
+                : Collections.singleton(0);
+
         for (int ourCount : ourKings) {
             for (int pCount : partnerKings) {
+                int totalKings = ourCount + pCount;
+                if (totalKings > 4) continue;
                 for (int c : count) {
-                    if (c == ourCount + pCount) return true;
+                    if (c == totalKings) return true;
                 }
             }
         }
