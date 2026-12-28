@@ -182,8 +182,8 @@ public class Blackwood102 extends Bidder {
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), partner(isLastBid(Bid._5NT)), pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract 61")),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), partner(isLastBid(Bid._5NT)), pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract 61")),
 
-                        shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract 7")),
-                        shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract 7")),
+                        shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract 71")),
+                        shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract 72")),
 
                         shows(bid, pairKeyCards(realFitSuit, null, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens"), id("Blackwood102.placeContract 9")),
                         shows(bid, pairKeyCards(realFitSuit, null, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Queens"), id("Blackwood102.placeContract 10")),
