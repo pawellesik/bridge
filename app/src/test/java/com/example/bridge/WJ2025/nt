@@ -90,7 +90,7 @@ pass pass
 [Auction "N"]
 1NT Pass 3H Pass
 3NT pass 4NT pass
-5S pass 6NT pass
+6C pass 6NT pass
 pass pass
 
 [Event "WJ Deal nt 12"]
@@ -224,11 +224,12 @@ pass pass
 [Event "WJ Deal nt 27"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKT4.KT2.AQ6.T82 862.K86.AQ4.K753 AK.AKT873.QJ.654 753.5.J742.J9862"]
+[Deal "N:AKT4.KQ2.AT6.T82 862.K86.AQ4.K753 AK.AJT873.QJ.Q54 753.5.J742.J9862"]
 [Auction "N"]
 1NT Pass 2D Pass
 2H pass 4NT pass
-5D pass 6H pass
+5D pass 5S pass
+6D pass 6H pass
 pass pass
 
 [Event "WJ Deal nt 28"]
@@ -244,21 +245,22 @@ pass pass
 [Event "WJ Deal nt 29"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKT4.KJ2.AQ6.T82 862.K86.AQ4.K753 AK.AKT87.QJ3.654 753.5.J742.J9862"]
+[Deal "N:AKT4.KJ2.AQ6.T82 862.K86.AQ4.K753 AK.AQJ87.QJ3.654 753.5.J742.J9862"]
 [Auction "N"]
 1NT Pass 2D Pass
 2NT pass 4NT pass
-5D pass 6H pass
+5D pass 5NT pass
+6D pass 6H pass
 pass pass
 
 [Event "WJ Deal nt 30"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKT4.KJ2.AQ6.T82 862.K86.AQ4.K753 AKT8.AK.QJ73.654 753.5.J742.J9862"]
+[Deal "N:AQT4.KJ2.AK6.T82 862.K86.AQ4.K753 AKT8.AK.QJ73.654 753.5.J742.J9862"]
 [Auction "N"]
 1NT Pass 2C Pass
 2S pass 4NT pass
-5D pass 6S pass
+6C pass 6S pass
 pass pass
 
 [Event "WJ Deal nt 31"]
@@ -425,8 +427,9 @@ pass pass
 1NT Pass 2C Pass
 2H pass 3S pass
 4D pass 4NT pass
-5D pass 6H pass
-pass pass
+5D pass 5S pass
+5NT pass 6C pass
+6H pass pass pass
 
 [Event "WJ Deal nt 49"]
 [Dealer "N"]
@@ -436,8 +439,9 @@ pass pass
 1NT Pass 2C Pass
 2H pass 3S pass
 4C pass 4NT pass
-5D pass 6H pass
-pass pass
+5D pass 5S pass
+5NT pass 6C pass
+6H pass pass pass
 
 [Event "WJ Deal nt 50"]
 [Dealer "N"]

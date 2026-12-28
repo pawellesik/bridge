@@ -109,7 +109,7 @@ public class Blackwood102 extends Bidder {
             if (Boolean.TRUE.equals(partnerHasQueen)) {
                 choices.addRules(
                         shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_36_40), pairKeyCards(realFitSuit, true, 5), pairKings(4), id("Blackwood102.placeContract partnerHasQueen 1")),
-                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, true, 5), pairKings(3), id("Blackwood102.placeContract partnerHasQueen 2")),
+                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, true, 5), pairKings(3, 4), id("Blackwood102.placeContract partnerHasQueen 2")),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, true, 4), id("Blackwood102.placeContract partnerHasQueen 3")),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract partnerHasQueen 4")),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract partnerHasQueen 4")),
@@ -130,7 +130,7 @@ public class Blackwood102 extends Bidder {
             } else if (ihaveTrumpQeen) {
                 choices.addRules(
                         shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_36_40), pairKeyCards(realFitSuit, true, 5), pairKings(4), id("Blackwood102.placeContract ihaveTrumpQeen 1")),
-                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, true, 5), pairKings(3), id("Blackwood102.placeContract ihaveTrumpQeen 2")),
+                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, true, 5), pairKings(3,4), id("Blackwood102.placeContract ihaveTrumpQeen 2")),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, true, 4), id("Blackwood102.placeContract ihaveTrumpQeen 3")),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract ihaveTrumpQeen 4")),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract ihaveTrumpQeen 4")),
@@ -151,7 +151,7 @@ public class Blackwood102 extends Bidder {
             } else if (!ihaveTrumpQeen && Boolean.FALSE.equals(partnerHasQueen)) {
                 choices.addRules(
                         shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_36_40), pairKeyCards(realFitSuit, false, 5), pairKings(4), id("Blackwood102.placeContract !ihaveTrumpQeen && 1")),
-                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, false, 5), pairKings(3), id("Blackwood102.placeContract !ihaveTrumpQeen && 2")),
+                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, false, 5), pairKings(3,4), id("Blackwood102.placeContract !ihaveTrumpQeen && 2")),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, false, 4), id("Blackwood102.placeContract !ihaveTrumpQeen && 3")),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, false, 0, 1, 2, 3), id("Blackwood102.placeContract !ihaveTrumpQeen && 4")),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, false, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract !ihaveTrumpQeen && 4")),
@@ -172,7 +172,7 @@ public class Blackwood102 extends Bidder {
             } else {
                 choices.addRules(
                         shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_36_40), pairKeyCards(realFitSuit, null, 5), pairKings(4), id("Blackwood102.placeContract 1")),
-                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 5), pairKings(3), id("Blackwood102.placeContract 2")),
+                        shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 5), pairKings(3,4), id("Blackwood102.placeContract 2")),
                         shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4), id("Blackwood102.placeContract 3")),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract 4")),
                         shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract 4")),
@@ -213,7 +213,7 @@ public class Blackwood102 extends Bidder {
             Bid bid = getNextBidWithoutTrump(partnerCall, realFitSuit);
             choices.addRules(
                     shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_36_40), pairKeyCards(realFitSuit, null, 5), pairKings(4), id("Blackwood102.placeContract placeContractNoQueen 1")),
-                    shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 5), pairKings(3), id("Blackwood102.placeContract placeContractNoQueen 2")),
+                    shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 5), pairKings(3,4), id("Blackwood102.placeContract placeContractNoQueen 2")),
                     shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_32_40), pairKeyCards(realFitSuit, null, 4), id("Blackwood102.placeContract placeContractNoQueen 3")),
                     shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract placeContractNoQueen 4")),
                     shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract placeContractNoQueen 4")),
