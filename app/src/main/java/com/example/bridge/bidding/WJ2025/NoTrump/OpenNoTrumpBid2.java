@@ -17,7 +17,7 @@ public class OpenNoTrumpBid2 extends WJ2025 {
     public static PositionCalls oneNT_4D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4H, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondNoTrumpBid1.oneNT_4D _4H")),
+                shows(Bid._4H, setTrumpColor(Suit.Hearts), ruleShow(1), note("Transfer"), id("RespondNoTrumpBid1.oneNT_4D _4H")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -27,7 +27,7 @@ public class OpenNoTrumpBid2 extends WJ2025 {
     public static PositionCalls oneNT_4H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4S, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondNoTrumpBid1.oneNT_4H _4S")),
+                shows(Bid._4S, setTrumpColor(Suit.Spades), ruleShow(1), note("Transfer"), id("RespondNoTrumpBid1.oneNT_4H _4S")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -101,7 +101,7 @@ public class OpenNoTrumpBid2 extends WJ2025 {
     public static PositionCalls oneNT_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3D, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondNoTrumpBid1.oneNT_3C _3D")),
+                shows(Bid._3D, setTrumpColor(Suit.Diamonds), ruleShow(1), note("Transfer"), id("RespondNoTrumpBid1.oneNT_3C _3D")),
                 properties(new Call[]{Bid._3D}, RespondNoTrumpBid3::oneNT_3C_3D, true),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -122,7 +122,7 @@ public class OpenNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._2NT, shape(Suit.Clubs, 3, 4), BID_17_17, setTrumpColor(Suit.Clubs), ruleShow(1), id("OpenNoTrumpBid2.oneNT_2S _2NT")),
-                shows(Bid._3C, BID_15_16, setTrumpColor(Suit.Clubs), ruleShow(1), id("OpenNoTrumpBid2.oneNT_2S _3C")),
+                shows(Bid._3C, BID_15_16, setTrumpColor(Suit.Clubs), ruleShow(1), note("Transfer"), id("OpenNoTrumpBid2.oneNT_2S _3C")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrumpBid3::oneNT_2S_2NT, true),
                 properties(new Call[]{Bid._3C}, RespondNoTrumpBid3::oneNT_2S_3C, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
@@ -136,7 +136,7 @@ public class OpenNoTrumpBid2 extends WJ2025 {
         choices.addRules(
                 //3S// nigdy nie wystapi
                 shows(Bid._2NT, shape(Suit.Spades, 3, 4), BID_17_17, setTrumpColor(Suit.Spades), ruleShow(1), id("OpenNoTrumpBid2.oneNT_2H _2NT")),
-                shows(Bid._2S,  BID_15_16, setTrumpColor(Suit.Spades), ruleShow(1), id("OpenNoTrumpBid2.oneNT_2H _2S")),
+                shows(Bid._2S,  BID_15_16, setTrumpColor(Suit.Spades), ruleShow(1), note("Transfer"), id("OpenNoTrumpBid2.oneNT_2H _2S")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrumpBid3::oneNT_2H_2NT, true),
                 properties(new Call[]{Bid._2S}, RespondNoTrumpBid3::oneNT_2H_2S, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
@@ -149,7 +149,7 @@ public class OpenNoTrumpBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Bid._2NT, shape(Suit.Hearts, 3, 4), BID_17_17, setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenNoTrumpBid2.oneNT_2H _2NT")),
-                shows(Bid._2H, BID_15_16, setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenNoTrumpBid2.oneNT_2D _2H")),
+                shows(Bid._2H, BID_15_16, setTrumpColor(Suit.Hearts), ruleShow(1), note("Transfer"), id("OpenNoTrumpBid2.oneNT_2D _2H")),
                 properties(new Call[]{Bid._2NT}, RespondNoTrumpBid3::oneNT_2D_2NT, true),
                 properties(new Call[]{Bid._2H}, RespondNoTrumpBid3::oneNT_2D_2H, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
