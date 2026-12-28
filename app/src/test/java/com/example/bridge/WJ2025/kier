@@ -669,10 +669,8 @@ pass pass
 [Auction "N"]
 1H Pass 2C Pass
 3S pass 4NT pass
-5C pass 5NT pass
-6S pass 7C pass
-pass pass
-
+5C pass 5D pass
+6C pass pass pass
 
 [Event "WJ Deal kier 69"]
 [Dealer "N"]
@@ -691,7 +689,7 @@ pass pass
 1H Pass 2C Pass
 2D pass 3C pass
 4NT pass 5C pass
-5NT pass 6S pass
+5H pass 6D pass
 7C pass pass pass
 
 [Event "WJ Deal kier 71"]
@@ -701,7 +699,7 @@ pass pass
 [Auction "N"]
 1H Pass 2C Pass
 2D pass 2S pass
-4NT pass 5S pass
+4NT pass 6C pass
 6NT pass pass pass
 
 [Event "WJ Deal kier 72"]
@@ -788,7 +786,7 @@ pass pass
 [Auction "N"]
 1H Pass 2C Pass
 3H pass 4NT pass
-5C pass 6H pass
+5C pass 5H pass
 pass pass
 
 [Event "WJ Deal kier 81"]
