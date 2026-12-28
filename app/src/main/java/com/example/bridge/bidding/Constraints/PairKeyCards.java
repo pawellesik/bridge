@@ -22,6 +22,7 @@ public class PairKeyCards extends HandConstraint implements IDescribeConstraint 
         this.trumpSuit = trumpSuit;
         this.hasQueen = hasQueen;
         this.count = count;
+        this.includeInDescription = true;
     }
 
     @Override
