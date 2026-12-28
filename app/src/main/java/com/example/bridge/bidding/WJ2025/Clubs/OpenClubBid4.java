@@ -503,4 +503,5 @@ public class OpenClubBid4 extends WJ2025 {
         choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
+
 }
