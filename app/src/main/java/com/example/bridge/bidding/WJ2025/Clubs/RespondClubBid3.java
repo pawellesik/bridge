@@ -192,7 +192,7 @@ public class RespondClubBid3 extends WJ2025 {
 
                 shows(Bid._3NT, BID_13_40, note("Asking for shortness"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2NT _3NT")),
 
-                properties(new Call[]{Bid._3S}, OpenClubBid4::oneClub_1S_3S_3NT, false),
+                properties(new Call[]{Bid._3NT}, OpenClubBid4::oneClub_1S_3S_3NT, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -433,7 +433,7 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2D, BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
                 shows(Bid._2C, BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
                 properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1S_1NT_3C, false),
-                properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1S_1NT_2S, false),
+                properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1S_1NT_2S, false),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1S_1NT_2D, false),
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1S_1NT_2C, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
