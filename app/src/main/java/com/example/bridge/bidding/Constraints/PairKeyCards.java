@@ -53,11 +53,36 @@ public class PairKeyCards extends HandConstraint implements IDescribeConstraint 
 
         int maxPossible = (trumpSuit != null) ? 5 : 4;
         for (int ourCount : ourKeyCards) {
+            int validPartnerCounts = 0;
+            boolean failedAnyValidCount = false;
+            boolean matchedAnyValidCount = false;
+
             for (int pCount : partnerKeyCards) {
                 int totalKeyCards = ourCount + pCount;
                 if (totalKeyCards > maxPossible) continue;
+                validPartnerCounts++;
+
+                boolean matched = false;
                 for (int c : count) {
-                    if (c == totalKeyCards) return true;
+                    if (c == totalKeyCards) {
+                        matched = true;
+                        break;
+                    }
+                }
+                if (matched) {
+                    matchedAnyValidCount = true;
+                } else {
+                    failedAnyValidCount = true;
+                }
+            }
+
+            if (validPartnerCounts > 0) {
+                // Dla pasowania (gdy zakres obejmuje niskie liczby 0..3) wymagamy pewności (brak ewentualnego przeskoku ponad limit)
+                boolean isStoppingConstraint = Arrays.stream(count).max().orElse(0) <= 3;
+                if (isStoppingConstraint) {
+                    if (!failedAnyValidCount) return true;
+                } else {
+                    if (matchedAnyValidCount) return true;
                 }
             }
         }

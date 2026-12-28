@@ -123,8 +123,8 @@ public class Blackwood102 extends Bidder {
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract partnerHasQueen 7")),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract partnerHasQueen 7")),
 
-                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen"), id("Blackwood102.placeContract partnerHasQueen 9")),
-                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen"), id("Blackwood102.placeContract partnerHasQueen 10")),
+                        shows(bid, pairKeyCards(realFitSuit, true, 4, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen"), id("Blackwood102.placeContract partnerHasQueen 9")),
+                        shows(bid, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings partnerHasQueen"), id("Blackwood102.placeContract partnerHasQueen 10")),
                         properties(bid, Blackwood102::respondKings, true)
                 );
             } else if (ihaveTrumpQeen) {
@@ -144,8 +144,8 @@ public class Blackwood102 extends Bidder {
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract ihaveTrumpQeen 7")),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract ihaveTrumpQeen 7")),
 
-                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen"), id("Blackwood102.placeContract ihaveTrumpQeen 9")),
-                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen"), id("Blackwood102.placeContract ihaveTrumpQeen 10")),
+                        shows(nextCall, pairKeyCards(realFitSuit, true, 4, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen"), id("Blackwood102.placeContract ihaveTrumpQeen 9")),
+                        shows(nextCall, pairKeyCards(realFitSuit, true, 5), pairPoints(PAIR_32_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings ihaveTrumpQeen"), id("Blackwood102.placeContract ihaveTrumpQeen 10")),
                         properties(nextCall, Blackwood102::respondKings, true)
                 );
             } else if (!ihaveTrumpQeen && Boolean.FALSE.equals(partnerHasQueen)) {
@@ -165,8 +165,8 @@ public class Blackwood102 extends Bidder {
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract !ihaveTrumpQeen && 7")),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract !ihaveTrumpQeen && 7")),
 
-                        shows(nextCall, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings !ihaveTrumpQeen && Boolean.FALSE.equals(partnerHasQueen"), id("Blackwood102.placeContract !ihaveTrumpQeen && 9")),
-                        shows(nextCall, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Kings !ihaveTrumpQeen && Boolean.FALSE.equals(partnerHasQueen"), id("Blackwood102.placeContract !ihaveTrumpQeen && 10")),
+                        shows(nextCall, pairKeyCards(realFitSuit, false, 4, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings !ihaveTrumpQeen && Boolean.FALSE.equals(partnerHasQueen"), id("Blackwood102.placeContract !ihaveTrumpQeen && 9")),
+                        shows(nextCall, pairKeyCards(realFitSuit, false, 5), pairPoints(PAIR_32_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings !ihaveTrumpQeen && Boolean.FALSE.equals(partnerHasQueen"), id("Blackwood102.placeContract !ihaveTrumpQeen && 10")),
                         properties(nextCall, Blackwood102::respondKings, true)
                 );
             } else {
@@ -185,8 +185,8 @@ public class Blackwood102 extends Bidder {
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 0, 1, 2, 3), id("Blackwood102.placeContract 71")),
                         shows(Call.PASS, CONTRACT_IS_AGREED_STRAIN, pairKeyCards(realFitSuit, null, 4, 5), pairKings(0, 1, 2), id("Blackwood102.placeContract 72")),
 
-                        shows(bid, pairKeyCards(realFitSuit, null, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens"), id("Blackwood102.placeContract 9")),
-                        shows(bid, pairKeyCards(realFitSuit, null, 5), pairPoints(PAIR_32_40), fit(9, realFitSuit), ruleShow(1), ruleDescription("Blackwood: Ask for Queens"), id("Blackwood102.placeContract 10")),
+                        shows(bid, pairKeyCards(realFitSuit, null, 4, 5), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens"), id("Blackwood102.placeContract 9")),
+                        shows(bid, pairKeyCards(realFitSuit, null, 5), pairPoints(PAIR_32_40), ruleShow(1), ruleDescription("Blackwood: Ask for Queens"), id("Blackwood102.placeContract 10")),
                         properties(bid, Blackwood102::respondQueens, true)
                 );
             }
