@@ -139,3 +139,4 @@ decentPlusSuit(Suit.Diamonds),
 partner(new Shape.HasMinShape(Suit.Hearts, 6))
 transferSuit(Suit.Spades)
 currentContractSuit(Suit...)
+partnerBidLevel(6)
