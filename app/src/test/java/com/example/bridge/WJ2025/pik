@@ -280,7 +280,8 @@ pass pass
 [Auction "N"]
 1S Pass 2D Pass
 2S pass 2NT pass
-3NT pass pass pass
+3D pass 3NT pass
+pass pass
 
 [Event "WJ Deal pik 33"]
 [Dealer "N"]
