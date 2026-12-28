@@ -105,7 +105,7 @@ public class Blackwood102 extends Bidder {
         }
         if (realFitSuit != null) {
             Bid bid = getNextBidWithoutTrump(partnerCall, realFitSuit);
-            Call nextCall = Call.getNextCall(bid);
+            Bid nextCall = getNextBidWithoutTrump(bid, realFitSuit);
             if (Boolean.TRUE.equals(partnerHasQueen)) {
                 choices.addRules(
                         shows(new Bid(7, realFitSuit), setTrumpColor(realFitSuit), pairPoints(PAIR_36_40), pairKeyCards(realFitSuit, true, 5), pairKings(4), id("Blackwood102.placeContract partnerHasQueen 1")),
@@ -201,7 +201,7 @@ public class Blackwood102 extends Bidder {
             }
         } else {
             Bid bid = getNextBidWithoutTrump(partnerCall, realFitSuit);
-            Call nextCall = Call.getNextCall(bid);
+            Bid nextCall = getNextBidWithoutTrump(bid, realFitSuit);
             choices.addRules(
                     shows(Bid._6NT, pairPoints(PAIR_32_40), pairAces(3)),
                     shows(Bid._5NT, pairAces(2)),
