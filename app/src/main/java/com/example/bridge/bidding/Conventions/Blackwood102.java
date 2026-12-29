@@ -256,7 +256,14 @@ public class Blackwood102 extends Bidder {
                     shows(new Bid(6, realFitSuit), setTrumpColor(realFitSuit), IS_NON_JUMP, pairAces(0, 1, 2, 3)),
                     shows(new Bid(5, realFitSuit), setTrumpColor(realFitSuit), pairAces(0, 1, 2, 3)),
                     shows(Call.PASS, currentContractSuit(realFitSuit), pairAces(0, 1, 2, 3)),
-
+                    properties(Bid._5NT, Blackwood102::respondKings, true)
+            );
+        } else {
+            choices.addRules(
+                    shows(Bid._5NT, pairAces(4), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
+                    shows(Bid._6NT, pairPoints(PAIR_32_40), pairAces(3)),
+                    shows(Bid._5NT, pairAces(2)),
+                    shows(Bid._6NT, IS_NON_JUMP),
                     properties(Bid._5NT, Blackwood102::respondKings, true)
             );
         }
