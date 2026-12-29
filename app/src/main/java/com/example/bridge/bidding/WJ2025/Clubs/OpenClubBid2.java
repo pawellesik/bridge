@@ -293,12 +293,12 @@ public class OpenClubBid2 extends WJ2025 {
                 shows(Bid._1H, shape(Suit.Hearts, 4, 13), shape(Suit.Clubs, 5, 13), BID_12_21, ruleShow(1), id("OpenClubBid2.oneClub_1D _1H")),
 
                 shows(Bid._1S, betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_1D _1S")),
-                shows(Bid._1H, betterThan(Suit.Spades, Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_1D _1H")),
+                shows(Bid._1H, betterThan(Suit.Hearts, Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1D _1H")),
 
                 properties(new Call[]{Bid._2NT}, RespondClubBid3::oneClub_1D_2NT, false),
                 properties(new Call[]{Bid._2D}, RespondClubBid3::oneClub_1D_2D, false),
                 properties(new Call[]{Bid._1NT}, RespondClubBid3::oneClub_1D_1NT, false),
-                properties(new Call[]{Bid._1S}, RespondClubBid3::oneClub_1D_1S, false),
+                properties(new Call[]{Bid._1S}, RespondClubBid3::oneClub_1D_1S, false),//in process
                 properties(new Call[]{Bid._1H}, RespondClubBid3::oneClub_1D_1H, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );

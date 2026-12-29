@@ -114,7 +114,7 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Clubs, 6, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _3C")),
                 shows(Bid._3D, shape(Suit.Diamonds, 6, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _3D")),
 
-                shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2S")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2S")),
 
                 shows(Bid._2H, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2H")),
                 shows(Bid._2H, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2H")),
@@ -122,10 +122,11 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2C, shape(Suit.Clubs, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2C")),
                 shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2D")),
 
-                shows(Bid._1NT, shape(Suit.Hearts, 0, 3), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2D")),
+                shows(Bid._1NT, shape(Suit.Spades, 0, 3), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _1NT")),
 
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1D_1S_1NT, false),
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1D_1S_2C, false),
+                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1S_2D, false),
                 properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1D_1S_2H, false), //+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
