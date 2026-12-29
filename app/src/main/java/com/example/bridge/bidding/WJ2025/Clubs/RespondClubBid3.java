@@ -158,9 +158,10 @@ public class RespondClubBid3 extends WJ2025 {
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1D_1H_2C, false),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1H_2D, false),
 
-                properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1D_1H_2S, false),//in progress
+                properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1D_1H_2S, false),// +
                 //properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1D_1H_3C, false), do przepisania z 1D_1S_3C
                 //properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1D_1H_3D, false), do przepisania z 1D_1S_3D
+                //properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1D_1H_1S, false), do dorobienia
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
