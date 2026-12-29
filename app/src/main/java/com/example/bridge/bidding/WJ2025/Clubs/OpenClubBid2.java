@@ -298,8 +298,8 @@ public class OpenClubBid2 extends WJ2025 {
                 properties(new Call[]{Bid._2NT}, RespondClubBid3::oneClub_1D_2NT, false),
                 properties(new Call[]{Bid._2D}, RespondClubBid3::oneClub_1D_2D, false),
                 properties(new Call[]{Bid._1NT}, RespondClubBid3::oneClub_1D_1NT, false),
-                properties(new Call[]{Bid._1S}, RespondClubBid3::oneClub_1D_1S, false),//in process
-                properties(new Call[]{Bid._1H}, RespondClubBid3::oneClub_1D_1H, false),
+                properties(new Call[]{Bid._1S}, RespondClubBid3::oneClub_1D_1S, false),//+
+                properties(new Call[]{Bid._1H}, RespondClubBid3::oneClub_1D_1H, false),//in progress
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
