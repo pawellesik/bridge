@@ -29,7 +29,7 @@ public class RespondClubBid1 extends WJ2025 {
                 shows(Bid._3H, shape(Suit.Hearts, 7, 13), DECENT_PLUS_SUIT, BID_3_6, ruleShow(1), id("RespondClubBid1.oneClub _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 6, 13), DECENT_PLUS_SUIT, BID_9_11, ruleShow(1), id("RespondClubBid1.oneClub _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 6, 13), DECENT_PLUS_SUIT, BID_9_11, ruleShow(1), id("RespondClubBid1.oneClub _3C")),
-                shows(Bid._2NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_11_12, ruleShow(1), id("RespondClubBid1.oneClub _2NT")),
+                shows(Bid._2NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), shape(Suit.Clubs, 0, 4), shape(Suit.Diamonds, 0, 4), BID_11_12, ruleShow(1), id("RespondClubBid1.oneClub _2NT")),
                 shows(Bid._2S, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_13_40, ruleShow(1), id("RespondClubBid1.oneClub _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 8), shape(Suit.Spades, 5, 9), BID_7_9, ruleShow(1), id("RespondClubBid1.oneClub _2H")),
                 shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_13_40, ruleShow(1), id("RespondClubBid1.oneClub _2D")),

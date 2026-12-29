@@ -116,8 +116,8 @@ public class RespondClubBid3 extends WJ2025 {
 
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2S")),
 
-                shows(Bid._2H, shape(Suit.Hearts, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2H")),
-                shows(Bid._2H, shape(Suit.Spades, 5, 13), shape(Suit.Diamonds, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2H")),
+                shows(Bid._2H, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2H")),
+                shows(Bid._2H, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2H")),
 
                 shows(Bid._2C, shape(Suit.Clubs, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2C")),
                 shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2D")),
@@ -137,8 +137,10 @@ public class RespondClubBid3 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3C, shape(Suit.Clubs, 6, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _3C")),
                 shows(Bid._3D, shape(Suit.Diamonds, 6, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _3D")),
-                shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2S")),
-                shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Diamonds, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2S")),
+
+                shows(Bid._2S, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2S")),
+                shows(Bid._2S, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2S")),
+
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2H")),
 
                 shows(Bid._2C, shape(Suit.Clubs, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2C")),
