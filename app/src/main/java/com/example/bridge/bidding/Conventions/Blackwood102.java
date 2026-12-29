@@ -367,13 +367,27 @@ public class Blackwood102 extends Bidder {
         HandSummary hs2 = ps.getPartner() != null ? ps.getPartner().getPublicHandSummary() : null;
         if (hs2 != null) {
             int suitsWithMin5 = 0;
+            int suitsWithExact4 = 0;
+
             for (Suit s : Suit.values()) {
                 HandSummary.SuitSummary ss = hs2.getSuits().get(s);
-                if (ss != null && ss.getShape() != null && ss.getShape().getMin() >= 5) {
-                    suitsWithMin5++;
+                if (ss != null && ss.getShape() != null) {
+                    int min = ss.getShape().getMin();
+                    if (min >= 5) {
+                        suitsWithMin5++;
+                    } else if (min == 4) {
+                        suitsWithExact4++;
+                    }
                 }
             }
-            if (suitsWithMin5 > 1) {
+
+            // 5+ i 5+ -> multi (true)
+            if (suitsWithMin5 >= 2) {
+                return true;
+            }
+
+            // 4+ i 4+ (dokładnie dwa kolory 4+ bez żadnego 5+) -> multi (true)
+            if (suitsWithExact4 >= 2 && suitsWithMin5 == 0) {
                 return true;
             }
         }
