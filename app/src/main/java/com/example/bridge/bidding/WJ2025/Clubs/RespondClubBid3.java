@@ -126,8 +126,11 @@ public class RespondClubBid3 extends WJ2025 {
 
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1D_1S_1NT, false),//+
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1D_1S_2C, false), //+
-                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1S_2D, false), // in progr
+                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1S_2D, false), //+
+
                 properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1D_1S_2H, false), //+
+                properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1D_1S_3C, false),
+                properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1D_1S_3D, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -154,7 +157,10 @@ public class RespondClubBid3 extends WJ2025 {
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1D_1H_1NT, false),
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1D_1H_2C, false),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1H_2D, false),
+
                 properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1D_1H_2S, false),
+                //properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1D_1H_3C, false), do przepisania z 1D_1S_3C
+                //properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1D_1H_3D, false), do przepisania z 1D_1S_3D
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -299,16 +305,16 @@ public class RespondClubBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4D, shape(Suit.Hearts, 4,13), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Hearts), BID_15_40, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _4D")),
-                shows(Bid._4C, shape(Suit.Hearts, 4,13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Hearts), BID_15_40, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _4C")),
-                shows(Bid._3S, shape(Suit.Hearts, 4,13), shape(Suit.Spades, 0, 1), setTrumpColor(Suit.Hearts), BID_15_40, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _3S")),
+                shows(Bid._4D, shape(Suit.Hearts, 4, 13), shape(Suit.Diamonds, 0, 1), setTrumpColor(Suit.Hearts), BID_15_40, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _4D")),
+                shows(Bid._4C, shape(Suit.Hearts, 4, 13), shape(Suit.Clubs, 0, 1), setTrumpColor(Suit.Hearts), BID_15_40, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _4C")),
+                shows(Bid._3S, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 0, 1), setTrumpColor(Suit.Hearts), BID_15_40, note("Splinter"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _3S")),
 
                 shows(Bid._3NT, shape4333(Suit.Hearts), ruleShow(1), BID_11_40, id("RespondClubBid3.oneClub_1S_2H _3NT")),
-                shows(Bid._3H, shape(Suit.Hearts, 4,13), setTrumpColor(Suit.Hearts), BID_10_12, note("Invite"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _3S")),
-                shows(Bid._2NT, BALANCED, shape(Suit.Hearts, 2,3), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _2NT")),
+                shows(Bid._3H, shape(Suit.Hearts, 4, 13), setTrumpColor(Suit.Hearts), BID_10_12, note("Invite"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _3S")),
+                shows(Bid._2NT, BALANCED, shape(Suit.Hearts, 2, 3), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _2NT")),
 
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 0,3), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _3D")),
-                shows(Bid._3C, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 0,3), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _3C")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 0, 3), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _3D")),
+                shows(Bid._3C, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 0, 3), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _3C")),
                 shows(Call.PASS), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2H _pass"),
 
                 //properties(new Call[]{Bid._2NT}, OpenClubBid4::oneClub_1S_2H_2NT, false), //todo ?
@@ -379,7 +385,7 @@ public class RespondClubBid3 extends WJ2025 {
         choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 6, 13), DECENT_PLUS_SUIT, BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3S")),
-                shows(Bid._2S, shape(Suit.Spades, 7, 13), DECENT_PLUS_SUIT, BID_7_10,  id("RespondClubBid3.oneClub_1S_2C _2S")),
+                shows(Bid._2S, shape(Suit.Spades, 7, 13), DECENT_PLUS_SUIT, BID_7_10, id("RespondClubBid3.oneClub_1S_2C _2S")),
                 shows(Bid._2S, shape(Suit.Spades, 6, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2S")),
                 shows(Bid._3C, shape(Suit.Clubs, 3, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
                 shows(Bid._2NT, BALANCED, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
