@@ -771,11 +771,11 @@ pass pass
 [Event "WJ Deal kier 79"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:KQ.KQ978.K65.QJ2 862.K86.AQ4.K753 KQ2.K9.K54.AT876 753.5.J742.J9862"]
+[Deal "N:KQ.KQ978.K65.QJ2 862.K86.AQ4.K753 KQ2.K9.K54.AQ876 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2C Pass
 2NT pass 4NT pass
-5D pass 6NT pass
+5C pass 5NT pass
 pass pass
 
 [Event "WJ Deal kier 80"]
@@ -872,11 +872,11 @@ pass pass
 [Event "WJ Deal kier 89"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:K9.KQ987.Q67.KQ5 862.K86.AQ4.K753 KQ2.K9.K5476.AT8 753.5.J742.J9862"]
+[Deal "N:K9.KQ987.Q67.KQ5 862.K86.AQ4.K753 KQ2.K9.KQ476.AT8 753.5.J742.J9862"]
 [Auction "N"]
 1H Pass 2D Pass
 2NT pass 4NT pass
-5D pass 6NT pass
+5C pass 5NT pass
 pass pass
 
 [Event "WJ Deal kier 90"]

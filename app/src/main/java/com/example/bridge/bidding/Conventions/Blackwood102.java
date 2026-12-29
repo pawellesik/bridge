@@ -273,11 +273,12 @@ public class Blackwood102 extends Bidder {
     public static PositionCalls placeContractNT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._5NT, pairAces(4), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
-                shows(Bid._6NT, pairPoints(PAIR_32_40), pairAces(3)),
-                shows(Bid._5NT, pairAces(2)),
-                shows(Bid._6NT, IS_NON_JUMP),
-                properties(Bid._5NT, Blackwood102::respondKings, true)
+                //shows(Bid._5NT, pairAces(4), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
+                shows(Bid._7NT, pairPoints(PAIR_36_40), pairAces(4)),
+                shows(Bid._6NT, pairPoints(PAIR_32_40), pairAces(3,4)),
+                shows(Bid._5NT, pairAces(0,1,2,3)),
+                shows(Bid._6NT, IS_NON_JUMP)
+                //properties(Bid._5NT, Blackwood102::respondKings, true)
         );
 
         return choices;

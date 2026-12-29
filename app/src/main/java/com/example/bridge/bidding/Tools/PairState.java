@@ -67,14 +67,26 @@ public class PairState {
     }
 
     public void updateLastShownSuit(Call call, PositionState ps, HandSummary hs) {
-        for (Suit suit : Suit.values()) {
-            Range shape = hs.getSuits().get(suit).getShape();
-            if (shape != null) {
-                int minRequired = (call instanceof Bid && ((Bid) call).getSuit() == suit) ? 2 : 4;
-                if (shape.getMin() >= minRequired) {
-                    lastShownSuit = suit;
+        Suit newlyShownSuit = null;
+        if (hs != null && hs.getSuits() != null) {
+            for (Suit suit : Suit.values()) {
+                HandSummary.SuitSummary ss = hs.getSuits().get(suit);
+                if (ss != null) {
+                    Range shape = ss.getShape();
+                    if (shape != null) {
+                        int minRequired = (call instanceof Bid && ((Bid) call).getSuit() == suit) ? 2 : 4;
+                        if (shape.getMin() >= minRequired) {
+                            newlyShownSuit = suit;
+                        }
+                    }
                 }
             }
+        }
+
+        if (newlyShownSuit != null) {
+            lastShownSuit = newlyShownSuit;
+        } else if (call instanceof Bid && ((Bid) call).getStrain() == Strain.NoTrump) {
+            lastShownSuit = null;
         }
     }
 
