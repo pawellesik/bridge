@@ -126,6 +126,7 @@ public class RespondClubBid3 extends WJ2025 {
 
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1D_1S_1NT, false),
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1D_1S_2C, false),
+                properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1D_1S_2H, false), //+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
