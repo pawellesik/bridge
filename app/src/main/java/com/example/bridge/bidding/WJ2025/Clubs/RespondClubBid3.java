@@ -24,7 +24,6 @@ public class RespondClubBid3 extends WJ2025 {
     public static final HandConstraint BID_11_40 = highCardPoints(11, 40);
     public static final HandConstraint BID_7_10 = highCardPoints(7, 10);
     public static final HandConstraint BID_15_40 = highCardPoints(15, 40);
-    public static final HandConstraint BID_12_22 = highCardPoints(12, 22);
     public static final HandConstraint BID_10_22 = highCardPoints(10, 22);
     public static final HandConstraint BID_7_11 = highCardPoints(7, 11);
     public static final HandConstraint BID_10_40 = highCardPoints(10, 40);
@@ -154,7 +153,7 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2D")),
                 shows(Bid._1S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 3), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2D")),
 
-                properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1D_1H_1NT, false),
+                properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1D_1H_1NT, false), //+
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1D_1H_2C, false), //+
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1H_2D, false), //+
 
