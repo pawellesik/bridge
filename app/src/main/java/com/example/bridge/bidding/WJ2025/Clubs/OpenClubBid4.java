@@ -223,9 +223,9 @@ public class OpenClubBid4 extends WJ2025 {
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 4), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 4), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _3C")),
                 shows(Bid._2NT, shape(Suit.Spades, 4, 4), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2NT")),
+                shows(Bid._2H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 3, 3), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2H")),//nie zajdzie bo będzie odwrotka
                 shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2S")),
-                shows(Bid._2H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 3, 3), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2H")),
-                shows(Bid._2D, BID_12_17, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2D")),
+                 shows(Bid._2D, BID_12_17, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2D")),
                 properties(new Call[]{Bid._2D}, RespondClubBid5::oneClub_1H_1S_2C_2D, false), //+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );

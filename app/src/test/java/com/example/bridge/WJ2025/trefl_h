@@ -285,3 +285,75 @@ pass pass
 1S pass 2C pass
 2D pass 2NT pass
 3NT pass pass pass
+
+[Event "WJ Deal trefl 28"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ6.KQ.543.AKQ4 862.K86.AQ4.K753 8764.AK87.KQ5T3. 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+4NT pass 5H pass
+6NT pass pass pass
+
+[Event "WJ Deal trefl 29"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ6.KQ.543.AT64 862.K86.AQ4.K753 8764.AK87.KQ5T3. 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 2C pass
+2NT pass 4NT pass
+5D pass 6S pass
+pass pass
+
+[Event "WJ Deal trefl 30"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ6..KQ543.AT64 862.K86.AQ4.K753 8764.AK87.KQ5T3. 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 2C pass
+3D pass 4NT pass
+5D pass 6D pass
+pass pass
+
+[Event "WJ Deal trefl 31"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ6..Q543.AKT64 862.K86.AQ4.K753 8764.AK87.KQ5T3. 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 2C pass
+3C pass 4NT pass
+5D pass 6S pass
+pass pass
+
+[Event "WJ Deal trefl 32"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ64..Q543.AKT6 862.K86.AQ4.K753 8764.AK87.KQ5T3. 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 2C pass
+2S pass 4NT pass
+5D pass 6S pass
+pass pass
+
+[Event "WJ Deal trefl 33"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ64.Q5.43.AKT6 862.K86.AQ4.K753 876.AK87..Q5T432 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 3C pass
+5C pass pass pass
+
+[Event "WJ Deal trefl 34"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ64.Q5.43.AKT6 862.K86.AQ4.K753 8762.AJ87..Q5T43 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 2S pass
+4NT pass 5D pass
+6S pass pass pass
