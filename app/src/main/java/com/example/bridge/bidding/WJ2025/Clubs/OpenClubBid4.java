@@ -186,26 +186,6 @@ public class OpenClubBid4 extends WJ2025 {
         return choices;
     }
 
-    public static PositionCalls oneClub_1D_2NT_3H(PositionState ps) {
-        PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(
-                shows(Bid._3S, id("OpenClubBid4.oneClub_1D_2NT_3H _3S")),
-                partnerBids(RecursionWJ::recursionFindFitGame)
-        );
-        choices.addRules(CompeteWJ.compBids(ps));
-        return choices;
-    }
-
-    public static PositionCalls oneClub_1D_2NT_3D(PositionState ps) {
-        PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(
-                shows(Bid._3H, id("OpenClubBid4.oneClub_1D_2NT_3D _3H")),
-                partnerBids(RecursionWJ::recursionFindFitGame)
-        );
-        choices.addRules(CompeteWJ.compBids(ps));
-        return choices;
-    }
-
     public static PositionCalls oneClub_1D_2NT_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
@@ -625,4 +605,29 @@ public class OpenClubBid4 extends WJ2025 {
         choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
+
+    public static PositionCalls oneClub_1D_2NT_3H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._4S, fit(), id("OpenClubBid4.oneClub_1D_2NT_3H _4S")),
+                shows(Bid._3S, id("OpenClubBid4.oneClub_1D_2NT_3H _3S")),
+                partnerBids(RecursionWJ::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ.compBids(ps));
+        return choices;
+    }
+    public static PositionCalls oneClub_1D_2NT_3D(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._4H, fit(), id("OpenClubBid4.oneClub_1D_2NT_3D _4H")),
+                shows(Bid._3H, id("OpenClubBid4.oneClub_1D_2NT_3D _3H")),
+                partnerBids(RecursionWJ::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ.compBids(ps));
+        return choices;
+    }
+
+
+
+
 }

@@ -1,8 +1,10 @@
-[Event "WJ Deal trefl 7"]
+[Event "WJ Deal trefl 9"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:Q85.KQ.AJ4.AKJ98 862.K86.AQ4.K753 5.QJT.T98765.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ.KQ5.A84.A854 862.K86.AQ4.K753 T876.QJ87.65.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1D Pass
-1NT pass 3D pass
-5D pass pass pass
+2NT pass 3C pass
+3D pass 3NT pass
+pass pass
+pass pass

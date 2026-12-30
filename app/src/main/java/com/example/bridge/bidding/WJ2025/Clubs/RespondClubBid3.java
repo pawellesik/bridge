@@ -53,6 +53,7 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Spades, 4, 13), BID_4_6, note("Stayman"), ruleShow(1), id("RespondClubBid3.oneClub_1D_2NT _3D")),
                 shows(Bid._3C, shape(Suit.Hearts, 4, 13), BID_4_6, note("Stayman"), ruleShow(1), id("RespondClubBid3.oneClub_1D_2NT _3D")),
 
+                shows(Bid._3NT, BID_4_6, id("RespondClubBid3.oneClub_1D_2NT _3NT")),
 
                 properties(new Call[]{Bid._3H}, OpenClubBid4::oneClub_1D_2NT_3H, false),
                 properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1D_2NT_3D, false),

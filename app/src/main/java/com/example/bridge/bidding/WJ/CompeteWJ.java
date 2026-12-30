@@ -24,6 +24,7 @@ public class CompeteWJ extends WJ2025 {
     public static final Range PAIR_GAME = new Range(25, 31);
     public static final Range PAIR_MINOR_GAME = new Range(27, 31);
     public static final Range PAIR_LOW_GAME = new Range(16, 24);
+    public static final HandConstraint BID_7_49 = highCardPoints(7, 40);
 
     public static Iterable<CallFeature> bids(PositionState ps) {
         List<CallFeature> bids = new ArrayList<>();
@@ -112,7 +113,7 @@ public class CompeteWJ extends WJ2025 {
         bids.add(shows(Bid._4H, pairPoints(PAIR_GAME), fit(7), hasShortness(0, 1), partner(isLastBid(Bid._3H)), DECENT_PLUS_SUIT, setTrumpColor(Suit.Hearts), id("CompeteWJ2025.compBids 7 pairPoints PAIR_GAME _4H")));
         bids.add(shows(Bid._4S, pairPoints(PAIR_GAME), fit(7), hasShortness(0, 1), partner(isLastBid(Bid._3S)), DECENT_PLUS_SUIT, setTrumpColor(Suit.Spades), id("CompeteWJ2025.compBids 7 pairPoints PAIR_GAME _4S")));
 
-        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), BALANCED, IS_NON_JUMP, id("CompeteWJ2025.compBids BALANCED, IS_NON_JUMP _3NT")));
+        bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), BALANCED, IS_NON_JUMP, BID_7_49, id("CompeteWJ2025.compBids BALANCED, IS_NON_JUMP _3NT")));
         bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), noFit(), IS_NON_JUMP, othersAtLeast(3), id("CompeteWJ2025.compBids pairHighCardPoints(PAIR_GAME), noFit(), IS_NON_JUMP, othersAtLeast(3) _3NT")));
         bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_GAME), BALANCED, partner(isLastBid(Bid._1NT)), id("CompeteWJ2025.compBids pairHighCardPoints(PAIR_GAME), BALANCED, partner(isLastBid(Bid._1NT)), _3NT")));
         bids.add(shows(Bid._3NT, pairHighCardPoints(PAIR_MINOR_GAME), partner(isLastBid(Bid._2NT)), id("CompeteWJ2025.compBids pairHighCardPoints(PAIR_MINOR_GAME), partner(isLastBid(Bid._2NT)), _3NT")));
