@@ -207,7 +207,7 @@ public class OpenClubBid2 extends WJ2025 {
                 shows(Bid._2NT, shape(Suit.Spades, 0, 3), shape(Suit.Spades, 0, 3), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_1S _2NT")),
 
                 shows(Bid._2S, shape(Suit.Spades, 4, 4), BID_12_14, setTrumpColor(Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1S _2S")),
-                shows(Bid._2D, shape(Suit.Spades, 3, 13), BID_18_40, note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1S _2D")),
+                shows(Bid._2D, shape(Suit.Spades, 4, 13), BID_18_40, note("Odwrotka"), setTrumpColor(Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1S _2D")),
                 shows(Bid._2C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_12_17, ruleShow(1), id("OpenClubBid2.oneClub_1S _2C")),
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_1S _1NT")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 0, 3), BID_12_40, ruleShow(1), id("OpenClubBid2.oneClub_1S _2H")),
@@ -244,7 +244,7 @@ public class OpenClubBid2 extends WJ2025 {
                 shows(Bid._2S, shape(Suit.Spades, 6, 13), BID_18_40, DECENT_PLUS_SUIT, ruleShow(1), id("OpenClubBid2.oneClub_1H _2S")),
 
                 shows(Bid._2H, shape(Suit.Hearts, 4, 4), BID_12_14, setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_1H _2H")),
-                shows(Bid._2D, shape(Suit.Hearts, 3, 13), BID_18_40, note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1H _2H")),
+                shows(Bid._2D, shape(Suit.Hearts, 4, 13), BID_18_40, setTrumpColor(Suit.Hearts), note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1H _2H")),
                 shows(Bid._2C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_17, ruleShow(1), id("OpenClubBid2.oneClub_1H _2C")),
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_1H _1NT")),
                 shows(Bid._1S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 3), BID_12_40, ruleShow(1), id("OpenClubBid2.oneClub_1H _1S")),

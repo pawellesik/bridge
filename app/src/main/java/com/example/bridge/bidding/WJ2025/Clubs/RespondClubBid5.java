@@ -1,5 +1,6 @@
 package com.example.bridge.bidding.WJ2025.Clubs;
 
+import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
 import com.example.bridge.bidding.Tools.HandConstraint;
@@ -139,4 +140,8 @@ public class RespondClubBid5 extends WJ2025 {
         choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
+
+
+
+
 }

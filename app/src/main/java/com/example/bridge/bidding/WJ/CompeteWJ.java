@@ -123,7 +123,6 @@ public class CompeteWJ extends WJ2025 {
         bids.add(shows(Bid._4C, shape(5, 13), shape(Suit.Hearts, 0, 1), not(partner(new Shape.HasMinShape(Suit.Hearts, 6))), partner(isLastBid(Bid._3H)), id("CompeteWJ2025.compBids exit 2 _4C")));
         bids.add(shows(Bid._4D, shape(5, 13), shape(Suit.Hearts, 0, 1), not(partner(new Shape.HasMinShape(Suit.Hearts, 6))), partner(isLastBid(Bid._3H)), id("CompeteWJ2025.compBids exit 2 _4D")));
 
-
         bids.add(partnerBids(RecursionWJ::recursionFindFitGame));
 
         return bids;
