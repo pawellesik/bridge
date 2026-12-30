@@ -144,7 +144,7 @@ public class RespondClubBid5 extends WJ2025 {
     public static PositionCalls oneClub_1H_1S_2D_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4D, fit(), betterThan(Suit.Diamonds, Suit.Spades), id("RespondClubBid5.oneClub_1H_1S_2D_3D _4D")),
+                shows(Bid._4D, fit(), setTrumpColor(Suit.Diamonds), betterThan(Suit.Diamonds, Suit.Spades), id("RespondClubBid5.oneClub_1H_1S_2D_3D _4D")),
                 shows(Bid._3S, fit(), setTrumpColor(Suit.Spades), id("RespondClubBid5.oneClub_1D_1NT_2C_2D _3D")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -154,7 +154,7 @@ public class RespondClubBid5 extends WJ2025 {
     public static PositionCalls oneClub_1H_1S_2D_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4C, fit(), betterThan(Suit.Clubs, Suit.Spades), id("RespondClubBid5.oneClub_1H_1S_2D_3C _4C")),
+                shows(Bid._4C, fit(), setTrumpColor(Suit.Clubs), betterThan(Suit.Clubs, Suit.Spades), id("RespondClubBid5.oneClub_1H_1S_2D_3C _4C")),
                 shows(Bid._3S, fit(), setTrumpColor(Suit.Spades), id("RespondClubBid5.oneClub_1H_1S_2D_3C _3S")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );

@@ -222,14 +222,14 @@ public class OpenDiamondBid2 extends WJ2025 {
                 shows(Bid._3D, noFit(), shape(Suit.Spades, 0, 2), shape(Suit.Hearts, 0, 3), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenDiamondBid2.diamond_2H _3D")),
 
                 shows(Bid._4S, shape(Suit.Spades, 3, 4), BID_16_17, id("OpenDiamondBid2.diamond_2H _4S")),
-                shows(Bid._4H, fit(), BID_16_17, id("OpenDiamondBid2.diamond_2H _4H")),
+                shows(Bid._4H, fit(), setTrumpColor(Suit.Hearts), BID_16_17, id("OpenDiamondBid2.diamond_2H _4H")),
 
                 shows(Bid._2NT, noFit(), PAIR_BALANCED, BID_16_17, ruleShow(1), id("OpenDiamondBid2.diamond_2H _3C")),
 
                 shows(Bid._3C, BID_16_17, ruleShow(1), id("OpenDiamondBid2.diamond_2H _3C")),
 
                 shows(Bid._2S, noFit(), shape(Suit.Spades, 4, 4), ruleShow(1), id("OpenDiamondBid2.diamond_2H _2S")),
-                shows(Call.PASS, fit(), ruleShow(1), id("OpenDiamondBid2.diamond_2H _pass")),
+                shows(Call.PASS, fit(), setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenDiamondBid2.diamond_2H _pass")),
 
                 shows(Bid._2S, noFit(7), shape(Suit.Spades, 3, 3), betterThan(Suit.Spades, Suit.Hearts), id("OpenDiamondBid2.diamond_2H _2S")), //bez ruleShow
 
@@ -305,7 +305,7 @@ public class OpenDiamondBid2 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._4C, fit(), BID_16_17, ruleShow(1), id("OpenDiamondBid2.diamond_3C _4C")),
+                shows(Bid._4C, fit(), setTrumpColor(Suit.Clubs), BID_16_17, ruleShow(1), id("OpenDiamondBid2.diamond_3C _4C")),
                 shows(Bid._3H, BID_15_17, stopped(Suit.Hearts), stopped(Suit.Diamonds), ruleShow(1), id("OpenDiamondBid2.diamond_3C _3H")),
                 shows(Bid._3S, BID_15_17, stopped(Suit.Spades), stopped(Suit.Diamonds), ruleShow(1), id("OpenDiamondBid2.diamond_3C _3S")),
                 shows(Bid._3D, shape(6, 13), noFit(), ruleShow(1), DECENT_PLUS_SUIT, id("OpenDiamondBid2.diamond_3C _3D")),

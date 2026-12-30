@@ -43,7 +43,7 @@ public class RespondSpadeBid1 extends WJ2025 {
                 shows(Bid._3D, shape(6, 13), BID_10_11, ruleShow(1), id("RespondSpadeBid1.oneSpade _3D")),
                 shows(Bid._3C, shape(6, 13), BID_10_11, ruleShow(1), id("RespondSpadeBid1.oneSpade _3C")),
 
-                shows(Bid._2S, fit(), BID_7_9, ruleShow(1), id("RespondSpadeBid1.oneSpade _2S")),
+                shows(Bid._2S, fit(), setTrumpColor(Suit.Spades), BID_7_9, ruleShow(1), id("RespondSpadeBid1.oneSpade _2S")),
 
                 shows(Bid._2H, shape(5, 13), BID_12_40, ruleShow(1), id("RespondSpadeBid1.oneSpade _2S")),
 

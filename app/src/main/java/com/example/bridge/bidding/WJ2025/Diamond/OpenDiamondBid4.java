@@ -210,7 +210,7 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._4S, fit(), id("OpenDiamondBid3.diamond_1S_2H_3C _4S")),
+                shows(Bid._4S, fit(), setTrumpColor(Suit.Spades), id("OpenDiamondBid3.diamond_1S_2H_3C _4S")),
                 shows(Bid._3NT, stopped(Suit.Clubs), id("OpenDiamondBid3.diamond_1S_2H_3C _3NT")),
                 shows(Bid._3D, shape(6, 13), shape(Suit.Spades, 3, 3), id("OpenDiamondBid3.diamond_1S_2H_3C _3D")),
                 shows(Bid._3H, shape(4, 13), id("OpenDiamondBid3.diamond_1S_2H_3C _3H")),
@@ -225,7 +225,7 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._5C, fit(), id("RespondDiamondBid2.diamond_3C_3S_4C _5C")),
+                shows(Bid._5C, fit(), setTrumpColor(Suit.Clubs), id("RespondDiamondBid2.diamond_3C_3S_4C _5C")),
                 shows(Bid._4D, shape(5, 13), id("RespondDiamondBid2.diamond_3C_3S_4C _4D")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
 
@@ -239,7 +239,7 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._5C, fit(), id("RespondDiamondBid2.diamond_3C_3S_4C _5C")),
+                shows(Bid._5C, fit(), setTrumpColor(Suit.Clubs), id("RespondDiamondBid2.diamond_3C_3S_4C _5C")),
                 shows(Bid._4D, shape(5, 13), id("RespondDiamondBid2.diamond_3C_3S_4C _4D")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -251,7 +251,7 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._4H, fit(), id("RespondDiamondBid2.diamond_2H_3C_3H _4H")),
+                shows(Bid._4H, fit(), setTrumpColor(Suit.Hearts), id("RespondDiamondBid2.diamond_2H_3C_3H _4H")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -262,7 +262,7 @@ public class OpenDiamondBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._4S, fit(7), id("RespondDiamondBid2.diamond_2H_3C_3S _4S")),
+                shows(Bid._4S, fit(7), setTrumpColor(Suit.Spades), id("RespondDiamondBid2.diamond_2H_3C_3S _4S")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));

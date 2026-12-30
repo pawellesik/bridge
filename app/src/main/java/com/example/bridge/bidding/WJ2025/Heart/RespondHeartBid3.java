@@ -88,7 +88,7 @@ public class RespondHeartBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._5C, fit(), id("RespondHeartBid2.heart_1S_3C _3S")),
+                shows(Bid._5C, fit(), setTrumpColor(Suit.Clubs), id("RespondHeartBid2.heart_1S_3C _3S")),
                 shows(Bid._3S, shape(5, 13), ruleShow(1), id("RespondHeartBid2.heart_1S_3C _3S")),
                 shows(Bid._3H, shape(3, 3), ruleShow(1), id("RespondHeartBid2.heart_1S_3C _3H")),//nigdy nie nastapi
                 shows(Bid._3D, shape(4, 13), ruleShow(1), id("RespondHeartBid2.heart_1S_3C _3D")),
@@ -137,8 +137,8 @@ public class RespondHeartBid3 extends WJ2025 {
     public static PositionCalls heart_2C_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, fit(), shape(Suit.Clubs, 5, 13), BID_12_40, ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _2H")),
-                shows(Bid._2H, fit(), BID_12_40, ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _2H")),
+                shows(Bid._3H, fit(), setTrumpColor(Suit.Hearts), shape(Suit.Clubs, 5, 13), BID_12_40, ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _2H")),
+                shows(Bid._2H, fit(), setTrumpColor(Suit.Hearts), BID_12_40, ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _2H")),
                 shows(Bid._3C, shape(6, 13), BID_12_40, ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _3C")),
                 shows(Bid._2S, shape(4, 13), ruleShow(1), DECENT_PLUS_SUIT, BID_12_40, id("RespondHeartBid2.heart_2C_2D2H _2NT")),
                 shows(Bid._2NT, BID_12_40, ruleShow(1), note("Forcing"), id("RespondHeartBid2.heart_2C_2D2H _2NT")),
@@ -152,7 +152,7 @@ public class RespondHeartBid3 extends WJ2025 {
     public static PositionCalls heart_2C_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, fit(), shape(Suit.Clubs, 5, 13), ruleShow(1), id("RespondHeartBid2.heart_2C_2H _3H")),
+                shows(Bid._3H, fit(), setTrumpColor(Suit.Hearts), shape(Suit.Clubs, 5, 13), ruleShow(1), id("RespondHeartBid2.heart_2C_2H _3H")),
                 shows(Bid._3C, shape(6, 13), BID_12_40, ruleShow(1), id("RespondHeartBid2.heart_2C_2D2H _3C")),
                 shows(Bid._2S, shape(4, 13), ruleShow(1), BID_12_40, id("RespondHeartBid2.heart_2C_2D2H _2S")),
                 shows(Bid._2NT, BID_12_40, ruleShow(1), note("Forcing"), id("RespondHeartBid2.heart_2C_2D2H _2NT")),
@@ -166,7 +166,7 @@ public class RespondHeartBid3 extends WJ2025 {
     public static PositionCalls heart_2D_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, fit(), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondHeartBid2.heart_2D_2H _3H")),
+                shows(Bid._3H, fit(), setTrumpColor(Suit.Hearts), shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondHeartBid2.heart_2D_2H _3H")),
                 shows(Bid._3D, shape(6, 13), BID_12_40, ruleShow(1), id("RespondHeartBid2.heart_2D_2H _3D")),
                 shows(Bid._2S, shape(4, 13), ruleShow(1), BID_12_40, id("RespondHeartBid2.heart_2D_2H _2S")),
                 shows(Bid._2NT, BID_12_40, ruleShow(1), note("Forcing"), id("RespondHeartBid2.heart_2D_2H _2NT")),

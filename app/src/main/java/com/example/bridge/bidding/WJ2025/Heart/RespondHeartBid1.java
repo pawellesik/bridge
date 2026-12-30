@@ -39,7 +39,7 @@ public class RespondHeartBid1 extends WJ2025 {
                 shows(Bid._3D, shape(6, 13), BID_10_11, ruleShow(1), id("RespondHeartBid1.oneHeart _3D")),
                 shows(Bid._3C, shape(6, 13), BID_10_11, ruleShow(1), id("RespondHeartBid1.oneHeart _3C")),
 
-                shows(Bid._2H, fit(), BID_7_9, ruleShow(1), id("RespondHeartBid1.oneHeart _2H")),
+                shows(Bid._2H, fit(), setTrumpColor(Suit.Hearts), BID_7_9, ruleShow(1), id("RespondHeartBid1.oneHeart _2H")),
 
                 shows(Bid._2S, shape(6, 13), BID_7_9, ruleShow(1), id("RespondHeartBid1.oneHeart _2S")),
 

@@ -68,8 +68,8 @@ public class OpenNoTrumpBid2 extends WJ2025 {
 
                 shows(Bid._4NT, shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), ruleShow(1), id("RespondNoTrumpBid1.oneNT_3H _4NT")),
 
-                shows(Bid._4C, fit(), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrumpBid1.oneNT_3H _4C")),
-                shows(Bid._4D, fit(), DECENT_PLUS_SUIT, ruleShow(1), id("RespondNoTrumpBid1.oneNT_3H _4D")),
+                shows(Bid._4C, fit(), DECENT_PLUS_SUIT, setTrumpColor(Suit.Clubs), ruleShow(1), id("RespondNoTrumpBid1.oneNT_3H _4C")),
+                shows(Bid._4D, fit(), DECENT_PLUS_SUIT, setTrumpColor(Suit.Diamonds), ruleShow(1), id("RespondNoTrumpBid1.oneNT_3H _4D")),
 
                 shows(Bid._3NT, stopped(Suit.Spades), ruleShow(1), id("RespondNoTrumpBid1.oneNT_3S _3NT")),
 

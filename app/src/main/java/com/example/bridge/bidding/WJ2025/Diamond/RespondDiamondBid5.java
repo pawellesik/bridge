@@ -87,8 +87,8 @@ public class RespondDiamondBid5 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._4S, fit(7), pairPoints(BID_PAIR_25_31), betterThan(Suit.Spades, Suit.Hearts), id("RespondDiamondBid3.diamond_1NT_2H2S_3D_3H3S _4S")),
-                shows(Bid._4H, fit(7), pairPoints(BID_PAIR_25_31), betterThan(Suit.Hearts, Suit.Spades), id("RespondDiamondBid3.diamond_1NT_2H2S_3D_3H3S _4H")),
+                shows(Bid._4S, fit(7), setTrumpColor(Suit.Spades), pairPoints(BID_PAIR_25_31), betterThan(Suit.Spades, Suit.Hearts), id("RespondDiamondBid3.diamond_1NT_2H2S_3D_3H3S _4S")),
+                shows(Bid._4H, fit(7), setTrumpColor(Suit.Hearts), pairPoints(BID_PAIR_25_31), betterThan(Suit.Hearts, Suit.Spades), id("RespondDiamondBid3.diamond_1NT_2H2S_3D_3H3S _4H")),
                 shows(Bid._3NT, pairHighCardPoints(BID_PAIR_25_31), stopped(Suit.Clubs), id("RespondDiamondBid3.diamond_1NT_2H2S_3D_3H3S _3NT")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -101,8 +101,8 @@ public class RespondDiamondBid5 extends WJ2025 {
 
         choices.addRules(
                 shows(Bid._3NT, stopped(Suit.Clubs), id("RespondDiamondBid3.diamond_1H_1NT1S_2D_2S 3NT")),
-                shows(Bid._4H, fit(7), id("RespondDiamondBid3.diamond_1H_1NT1S_2D_2S 4H")),
-                shows(Bid._4S, fit(7), id("RespondDiamondBid3.diamond_1H_1NT1S_2D_2S 4S")),
+                shows(Bid._4H, fit(7), setTrumpColor(Suit.Hearts), id("RespondDiamondBid3.diamond_1H_1NT1S_2D_2S 4H")),
+                shows(Bid._4S, fit(7), setTrumpColor(Suit.Spades), id("RespondDiamondBid3.diamond_1H_1NT1S_2D_2S 4S")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -114,8 +114,8 @@ public class RespondDiamondBid5 extends WJ2025 {
 
         choices.addRules(
                 shows(Bid._3NT, stopped(Suit.Clubs), id("RespondDiamondBid3.diamond_1S_1NT_2D_2S 3NT")),
-                shows(Bid._4H, fit(7), id("RespondDiamondBid3.diamond_1S_1NT_2D_2S 4H")),
-                shows(Bid._4S, fit(7), id("RespondDiamondBid3.diamond_1S_1NT_2D_2S 4S")),
+                shows(Bid._4H, fit(7), setTrumpColor(Suit.Hearts), id("RespondDiamondBid3.diamond_1S_1NT_2D_2S 4H")),
+                shows(Bid._4S, fit(7), setTrumpColor(Suit.Spades), id("RespondDiamondBid3.diamond_1S_1NT_2D_2S 4S")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));

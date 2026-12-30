@@ -70,7 +70,7 @@ public class RespondNoTrumpBid3 extends WJ2025 {
     public static PositionCalls oneNT_3H_3S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4S, fit(7), id("RespondNoTrumpBid2.oneNT_3S_4NT _4S")),
+                shows(Bid._4S, fit(7), setTrumpColor(Suit.Spades), id("RespondNoTrumpBid2.oneNT_3S_4NT _4S")),
                 shows(Bid._3NT, id("RespondNoTrumpBid2.oneNT_3S_4NT _3NT")),
                 properties(new Call[]{Bid._3NT}, OpenNoTrumpBid4::oneNT_3H_3S_3NT, false)
         );

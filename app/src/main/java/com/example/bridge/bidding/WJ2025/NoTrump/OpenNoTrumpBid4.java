@@ -23,8 +23,8 @@ public class OpenNoTrumpBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
                 shows(Call.PASS, stopped(Suit.Hearts), id("OpenNoTrumpBid3.oneNT_3H_3S_3NT PASS")),
-                shows(Bid._5C, fit(8), id("OpenNoTrumpBid3.oneNT_3H_3S_3NT _5C")),
-                shows(Bid._5D, fit(8), id("OpenNoTrumpBid3.oneNT_3H_3S_3NT _5D")),
+                shows(Bid._5C, fit(8), setTrumpColor(Suit.Clubs), id("OpenNoTrumpBid3.oneNT_3H_3S_3NT _5C")),
+                shows(Bid._5D, fit(8), setTrumpColor(Suit.Diamonds), id("OpenNoTrumpBid3.oneNT_3H_3S_3NT _5D")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
