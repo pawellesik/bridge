@@ -39,8 +39,8 @@ public class RespondHeartBid3 extends WJ2025 {
                 shows(Bid._2S, shape(5, 13), BID_7_9, ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2S")),
                 shows(Bid._2H, shape(3, 13), shape(Suit.Spades, 5, 13), BID_7_9, ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2H")),//to chyba niemozliwe
 
-                shows(Bid._2D, BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2D")),
-                shows(Bid._2C, BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2C")),
+                shows(Bid._2D, BID_13_40, ruleDescription("Strong checkback"), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2D")),
+                shows(Bid._2C, BID_10_12, ruleDescription("Weak checkback"), ruleShow(1), id("RespondHeartBid2.heart_1S_1NT _2C")),
 
                 properties(new Call[]{Bid._2C}, OpenHeartBid4::heart_1S_1NT_2C, true),
                 properties(new Call[]{Bid._2D}, OpenHeartBid4::heart_1S_1NT_2D, true),

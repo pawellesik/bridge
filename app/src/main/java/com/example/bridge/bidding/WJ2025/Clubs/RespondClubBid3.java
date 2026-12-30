@@ -27,6 +27,7 @@ public class RespondClubBid3 extends WJ2025 {
     public static final HandConstraint BID_10_22 = highCardPoints(10, 22);
     public static final HandConstraint BID_7_11 = highCardPoints(7, 11);
     public static final HandConstraint BID_10_40 = highCardPoints(10, 40);
+    public static final HandConstraint BID_7_12 = highCardPoints(7, 12);
 
     public static PositionCalls xx(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -413,8 +414,8 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Clubs, 4, 13), BID_7_9, note("Sign off"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _3C")),
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_13_40, ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 6, 13), BID_7_9, note("Sign off"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2H")),
-                shows(Bid._2D, BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
-                shows(Bid._2C, BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
+                shows(Bid._2D, BID_13_40, ruleDescription("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
+                shows(Bid._2C, BID_10_12, ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
 
                 properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_1NT_3C, false),
                 properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1H_1NT_2H, false),
@@ -443,8 +444,8 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Clubs, 4, 13), BID_7_9, note("Sign off"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _3C")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_13_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2H")),
                 shows(Bid._2S, shape(Suit.Spades, 6, 13), BID_7_9, note("Sign off"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2S")),
-                shows(Bid._2D, BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
-                shows(Bid._2C, BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
+                shows(Bid._2D, BID_13_40, ruleDescription("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
+                shows(Bid._2C, BID_10_12, ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
                 properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1S_1NT_3C, false),
                 properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1S_1NT_2S, false),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1S_1NT_2D, false),
@@ -461,17 +462,17 @@ public class RespondClubBid3 extends WJ2025 {
         choices.addRules(
                 shows(Bid._3C, shape(Suit.Clubs, 6, 13), BID_7_9, ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _3C")), //+
 
-                shows(Bid._2D, shape(Suit.Spades, 4, 13), BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2D")),
-                shows(Bid._2D, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 3), BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2D")),
+                shows(Bid._2D, shape(Suit.Spades, 4, 13), BID_13_40, ruleDescription("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2D")),
+                shows(Bid._2D, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 3), BID_13_40, ruleDescription("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2D")),
 
-                shows(Bid._2C, shape(Suit.Spades, 4, 13), BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2C")),
-                shows(Bid._2C, shape(Suit.Hearts, 5, 13), BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2C")),
+                shows(Bid._2C, shape(Suit.Spades, 4, 13), BID_7_12, ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2C")),
+                shows(Bid._2C, shape(Suit.Hearts, 5, 13), BID_7_12, ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2C")),
 
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Spades), BID_7_9, id("RespondClubBid3.oneClub_1H_1S _2S")),
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _1NT")),
 
-                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_1S_2D, true),//in
-                properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1S_2C, true),//
+                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_1S_2D, true),//+
+                properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1S_2C, true),// in
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1H_1S_1NT, true),//+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );

@@ -27,13 +27,13 @@ public class RespondClubBid5 extends WJ2025 {
     public static PositionCalls oneClub_1H_1S_2C_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3NT, shape5332(), BID_13_15, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _3NT")),
-                shows(Bid._3H, shape(Suit.Hearts, 6, 13), BID_10_11, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _3H")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 4), BID_10_11, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _3D")),
-                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 4), BID_10_11, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _3C")),
+                shows(Bid._3NT, shape5332(), BID_13_15, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _3NT")),//słaby checkback to 10-12, wiec nigdy nie zajdzie
+                shows(Bid._3H, shape(Suit.Hearts, 6, 13), BID_10_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _3H")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 4), BID_10_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 4), BID_10_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _3C")),
                 shows(Bid._2NT, shape(Suit.Hearts, 5, 13), BALANCED, BID_11_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2NT")),
-                shows(Bid._2S, shape(Suit.Spades, 4, 4), BID_10_11, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2S")),
-                shows(Bid._2H, shape(Suit.Hearts, 4, 4), BID_10_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2H")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 4), BID_10_12, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2S")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 5), BID_10_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2H")),
                 shows(Call.PASS, shape(Suit.Diamonds, 5, 13), BID_7_9, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D pass")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
