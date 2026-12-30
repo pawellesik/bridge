@@ -40,3 +40,14 @@ gra 4 karo bez zadnych kar po stronie N
 [Auction "N"]
 1C Pass 1D Pass
 3H pass 4D pass
+---------------------------
+punkty sa na dograna:
+[Event "WJ Deal trefl 85"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ85.KQ.A84.AKJ 862.K86.AQ4.K753 T87.QJ876.65.QJ5 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+2D pass 3H pass
+3S pass 3NT pass
+pass pass
