@@ -82,8 +82,8 @@ public class RespondClubBid3 extends WJ2025 {
     public static PositionCalls oneClub_1D_1NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, shape5431(Suit.Hearts), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _3D")),
-                shows(Bid._3S, shape5431(Suit.Spades), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _3D")),
+                shows(Bid._3H, shape5431(Suit.Hearts), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _3H")),
+                shows(Bid._3S, shape5431(Suit.Spades), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _3S")),
 
                 shows(Bid._2H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 3), transferSuit(Suit.Spades), note("Spades transfer"), ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _2H")),
                 shows(Bid._2D, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 3), transferSuit(Suit.Hearts), note("Hearts transfer"), ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _2D")),
@@ -91,10 +91,10 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2C, shape(Suit.Spades, 4, 13), note("Stayman"), ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _2C")),
                 shows(Bid._2C, shape(Suit.Hearts, 4, 13), note("Stayman"), ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _2C")),
 
+                shows(Bid._3D, shape(Suit.Diamonds, 6,13), BID_4_6, note("Invite"), ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _3D")),
+
                 shows(Bid._3C, shape(Suit.Diamonds, 6, 13), transferSuit(Suit.Diamonds), note("Diamonds transfer"), ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _3C")),
                 shows(Bid._2S, shape(Suit.Clubs, 6, 13), transferSuit(Suit.Clubs), note("Clubs transfer"), ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _2S")),
-
-                shows(Bid._3D, BID_4_6, note("Invite"), ruleShow(1), id("RespondClubBid3.oneClub_1D_1NT _3D")),
 
                 properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1D_1NT_2H, false),
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1NT_2D, false),
@@ -160,7 +160,7 @@ public class RespondClubBid3 extends WJ2025 {
                 properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1D_1H_2S, false),// +
                 properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1D_1H_3C, false),// +
                 properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1D_1H_3D, false), // +
-                //properties(new Call[]{Bid._1S}, OpenClubBid4::oneClub_1D_1H_1S, false), do dorobienia
+                //properties(new Call[]{Bid._1S}, OpenClubBid4::oneClub_1D_1H_1S, false), nie widzę potrzeby
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));

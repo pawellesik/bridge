@@ -3,6 +3,7 @@ package com.example.bridge.bidding.WJ;
 import com.example.bridge.bidding.Conventions.Blackwood102;
 import com.example.bridge.bidding.Tools.Bid;
 import com.example.bridge.bidding.Tools.Call;
+import com.example.bridge.bidding.Tools.HandConstraint;
 import com.example.bridge.bidding.Tools.PositionCalls;
 import com.example.bridge.bidding.Tools.PositionState;
 import com.example.bridge.bidding.Tools.Range;
@@ -18,6 +19,7 @@ public class RecursionWJ extends WJ2025 {
 
     public static final Range PAIR_PASS_16_22 = new Range(16, 22);
 
+    public static final HandConstraint BID_7_49 = highCardPoints(7, 40);
 
     public static PositionCalls recursionFindFitGame(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
@@ -70,12 +72,12 @@ public class RecursionWJ extends WJ2025 {
                 shows(Bid._3H, shape(6, 13), partner(isLastBid(Bid._2NT)), IS_REBID, id("RecursionWJ2025.recursionFindFitGame IS_REBID _3H")),
                 shows(Bid._3S, shape(6, 13), partner(isLastBid(Bid._2NT)), IS_REBID, id("RecursionWJ2025.recursionFindFitGame IS_REBID _3S")),
 
-                shows(Bid._3H, shape(5, 13), noFitMajor(), not(CONTRACT_IS_AGREED_STRAIN), highCardPoints(7, 40), IS_NEW_SUIT, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3H")),
-                shows(Bid._3S, shape(5, 13), noFitMajor(), not(CONTRACT_IS_AGREED_STRAIN), highCardPoints(7, 40), IS_NEW_SUIT, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3S a")),
+                shows(Bid._3H, shape(5, 13), noFitMajor(), not(CONTRACT_IS_AGREED_STRAIN), BID_7_49, IS_NEW_SUIT, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3H")),
+                shows(Bid._3S, shape(5, 13), noFitMajor(), not(CONTRACT_IS_AGREED_STRAIN), BID_7_49, IS_NEW_SUIT, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3S a")),
                 shows(Bid._3H, shape(5, 13), noFitMajor(), not(CONTRACT_IS_AGREED_STRAIN), pairHighCardPoints(PAIR_25_31), IS_NEW_SUIT, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3H")),
                 shows(Bid._3S, shape(5, 13), noFitMajor(), not(CONTRACT_IS_AGREED_STRAIN), pairHighCardPoints(PAIR_25_31), IS_NEW_SUIT, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3S b")),
-                shows(Bid._3C, shape(5, 13), noFit(), IS_NEW_SUIT, IS_NON_JUMP, setTrumpColor(Suit.Clubs), id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3C")),
-                shows(Bid._3D, shape(5, 13), noFit(), IS_NEW_SUIT, IS_NON_JUMP, setTrumpColor(Suit.Diamonds), id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3D")),
+                shows(Bid._3C, shape(5, 13), noFit(), IS_NEW_SUIT, IS_NON_JUMP, BID_7_49,  id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3C")),
+                shows(Bid._3D, shape(5, 13), noFit(), IS_NEW_SUIT, IS_NON_JUMP, BID_7_49, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT _3D")),
 
                 shows(Bid._3H, shape(4, 13), highCardPoints(7, 10), not(IS_OPENER), noFitMajor(), not(CONTRACT_IS_AGREED_STRAIN), IS_NEW_SUIT, DECENT_PLUS_SUIT, IS_NON_JUMP, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT DECENT_PLUS_SUIT 1 _3H")),
                 shows(Bid._3S, shape(4, 13), highCardPoints(7, 10), not(IS_OPENER), noFitMajor(), not(CONTRACT_IS_AGREED_STRAIN), IS_NEW_SUIT, DECENT_PLUS_SUIT, IS_NON_JUMP, id("RecursionWJ2025.recursionFindFitGame IS_NEW_SUIT DECENT_PLUS_SUIT 2 _3S")),
@@ -88,8 +90,8 @@ public class RecursionWJ extends WJ2025 {
                 shows(Bid._3C, pairHighCardPoints(PAIR_16_24), fit(), not(CONTRACT_IS_AGREED_STRAIN), setTrumpColor(Suit.Clubs), id("RecursionWJ2025.recursionFindFitGame  _3C")),
                 shows(Bid._3D, pairHighCardPoints(PAIR_16_24), fit(), not(CONTRACT_IS_AGREED_STRAIN), setTrumpColor(Suit.Diamonds), id("RecursionWJ2025.recursionFindFitGame  _3D")),
 
-                shows(Bid._4D, shape(5, 13), twoSuiter(5), hasShortness(0, 0), partner(isLastBid(Bid._3NT)), id("RecursionWJ2025.recursionFindFitGame  exit 1 _4D")),
-                shows(Bid._4C, shape(5, 13), twoSuiter(5), hasShortness(0, 0), partner(isLastBid(Bid._3NT)), id("RecursionWJ2025.recursionFindFitGame  exit 1 _4C")),
+                shows(Bid._4D, shape(5, 13), twoSuiter(5), hasShortness(0, 0), partner(isLastBid(Bid._3NT)), DECENT_PLUS_SUIT, id("RecursionWJ2025.recursionFindFitGame  exit 1 _4D")),
+                shows(Bid._4C, shape(5, 13), twoSuiter(5), hasShortness(0, 0), partner(isLastBid(Bid._3NT)), DECENT_PLUS_SUIT, id("RecursionWJ2025.recursionFindFitGame  exit 1 _4C")),
 
                 shows(Bid._4C, shape(6, 13), IS_REBID, noFit(7), NOT_BALANCED, NOT_PAIR_BALANCED, partner(isLastBid(Bid._3H, Bid._3S)), id("RecursionWJ2025.recursionFindFitGame exit 2 _4C")),
                 shows(Bid._4D, shape(6, 13), IS_REBID, noFit(7), NOT_BALANCED, NOT_PAIR_BALANCED, partner(isLastBid(Bid._3H, Bid._3S)), id("RecursionWJ2025.recursionFindFitGame exit 2 _4D")),
