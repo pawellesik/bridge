@@ -119,8 +119,8 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2H, shape(Suit.Diamonds, 5, 13), shape(Suit.Clubs, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2H")),
                 shows(Bid._2H, shape(Suit.Clubs, 5, 13), shape(Suit.Diamonds, 4, 13), BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2H")),
 
-                shows(Bid._2C, shape(Suit.Clubs, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2C")),
-                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2D")),
+                shows(Bid._2C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 0, 3), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2C")),
+                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 0, 3), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _2D")),
 
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1S _1NT")),
 
@@ -148,20 +148,20 @@ public class RespondClubBid3 extends WJ2025 {
 
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2H")),
 
-                shows(Bid._2C, shape(Suit.Clubs, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2C")),
-                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2D")),
+                shows(Bid._2C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 0, 3), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2C")),
+                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 0, 3), BID_4_8, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2D")),
 
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2D")),
-                shows(Bid._1S, shape(Suit.Spades, 4, 13), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2D")),
+                shows(Bid._1S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 3), BID_4_6, ruleShow(1), id("RespondClubBid3.oneClub_1D_1H _2D")),
 
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1D_1H_1NT, false),
-                properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1D_1H_2C, false),
-                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1H_2D, false),
+                properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1D_1H_2C, false), //+
+                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1D_1H_2D, false), //is
 
                 properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1D_1H_2S, false),// +
                 //properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1D_1H_3C, false), do przepisania z 1D_1S_3C
                 //properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1D_1H_3D, false), do przepisania z 1D_1S_3D
-                //properties(new Call[]{Bid._3D}, OpenClubBid4::oneClub_1D_1H_1S, false), do dorobienia
+                //properties(new Call[]{Bid._1S}, OpenClubBid4::oneClub_1D_1H_1S, false), do dorobienia
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));

@@ -456,3 +456,92 @@ pass pass
 1C Pass 1D Pass
 1H pass 2H pass
 4H pass pass pass
+
+[Event "WJ Deal trefl 48"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQJ.AK985.AQ.983 862.K86.AQ4.K753 Q9.Q2T.J96.JT973 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+2H pass 4H pass
+pass pass
+
+[Event "WJ Deal trefl 49"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQJ.AK98.5.AQ983 862.K86.AQ4.K753 Q9.Q2T.J96.JT973 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+4C pass 5C pass
+pass pass
+
+[Event "WJ Deal trefl 50"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQJ83.AK985..AQ9 862.K86.AQ4.K753 Q9.Q2T.J96.JT973 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+3S pass 4H pass
+pass pass
+
+[Event "WJ Deal trefl 51"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQ.AK985.AQJ83.9 862.K86.AQ4.K753 Q9.Q2T.J96.JT973 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+3D pass 4H pass
+pass pass
+
+[Event "WJ Deal trefl 52"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQ.AK985.AQJ83.9 862.K86.AQ4.K753 QT9.Q2.J96.JT973 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+3D pass 3NT pass
+pass pass
+
+[Event "WJ Deal trefl 53"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQ5.AK98.9.QJT83 862.K86.AQ4.K753 QT9.Q2.J96.JT973 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+3C pass pass pass
+
+[Event "WJ Deal trefl 54"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQ53.AK987.A.QJT 862.K86.AQ4.K753 QT9.Q2.J96.JT973 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+2S pass 3NT pass
+pass pass
+
+[Event "WJ Deal trefl 55"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQ5.AK98.AQJT3.7 862.K86.AQ4.K753 QT9.Q2.J96.JT973 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+2D pass 3NT pass
+pass pass
+
+[Event "WJ Deal trefl 56"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQ5.AK98.AQJT3.7 862.K86.AQ4.K753 QT9.Q2.J976.JT93 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+1H pass 2C pass
+2D pass 5D pass
+pass pass

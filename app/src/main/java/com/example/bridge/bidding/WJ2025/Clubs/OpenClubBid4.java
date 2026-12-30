@@ -51,10 +51,10 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1D_1S_2C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _4C")),
+                shows(Bid._4C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Clubs), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _4C")),
                 shows(Bid._3H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3D")),
-                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3C")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Clubs), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3C")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _2H")),
                 shows(Bid._2S, shape(Suit.Spades, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _2S")),
                 shows(Bid._2D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _2D")),
@@ -68,10 +68,10 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1D_1S_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _4C")),
+                shows(Bid._4D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Diamonds), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _4C")),
                 shows(Bid._3H, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3H")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3C")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3D")),//nigdy nie zajdzie
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Diamonds), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3D")),//nigdy nie zajdzie
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _2H")),
                 shows(Bid._2S, shape(Suit.Spades, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _2S")),
                 shows(Call.PASS, BID_12_14, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _PASS")),
@@ -103,12 +103,12 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1D_1H_2C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _4C")),
+                shows(Bid._4C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 13), setTrumpColor(Suit.Clubs), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _4C")),
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _3S")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _3D")),
-                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 13), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _3C")),
-                shows(Bid._2H, shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _2S")),
-                shows(Bid._2S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _2H")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 4, 13), setTrumpColor(Suit.Clubs), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _3C")),
+                shows(Bid._2S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _2S")),
+                shows(Bid._2H, shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _2H")),
                 shows(Bid._2D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _2D")),
                 shows(Call.PASS, BID_12_14, ruleShow(1), id("OpenClubBid4.oneClub_1D_1H_2C _PASS")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
@@ -120,10 +120,10 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1D_1H_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _4C")),
+                shows(Bid._4D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), setTrumpColor(Suit.Diamonds), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _4C")),
                 shows(Bid._3S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3H")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3D")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 13), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3C")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 4, 13), setTrumpColor(Suit.Diamonds), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _3C")),
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 5, 13), BID_18_21, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _2H")),
                 shows(Call.PASS, BID_12_14, ruleShow(1), id("OpenClubBid4.oneClub_1D_1S_2C _PASS")),
