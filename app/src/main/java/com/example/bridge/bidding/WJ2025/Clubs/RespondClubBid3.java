@@ -462,7 +462,7 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Clubs, 6, 13), BID_7_9, ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _3C")), //+
 
                 shows(Bid._2D, shape(Suit.Spades, 4, 13), BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2D")),
-                shows(Bid._2D, shape(Suit.Hearts, 5, 13), BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2D")),
+                shows(Bid._2D, shape(Suit.Hearts, 5, 13), shape(Suit.Spades, 0, 3), BID_13_40, note("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2D")),
 
                 shows(Bid._2C, shape(Suit.Spades, 4, 13), BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2C")),
                 shows(Bid._2C, shape(Suit.Hearts, 5, 13), BID_10_12, note("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _2C")),

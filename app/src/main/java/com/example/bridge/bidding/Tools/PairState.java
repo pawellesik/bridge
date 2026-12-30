@@ -83,11 +83,7 @@ public class PairState {
             }
         }
 
-        if (newlyShownSuit != null) {
-            lastShownSuit = newlyShownSuit;
-        } else if (call instanceof Bid && ((Bid) call).getStrain() == Strain.NoTrump) {
-            lastShownSuit = null;
-        }
+        lastShownSuit = newlyShownSuit;
     }
 
     public void updatePairProperties(CallDetails callDetails) {

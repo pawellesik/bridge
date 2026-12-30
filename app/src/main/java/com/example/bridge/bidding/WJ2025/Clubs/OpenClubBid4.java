@@ -203,12 +203,14 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1H_1S_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, shape(Suit.Hearts, 3, 3), shape(Suit.Spades, 5, 13), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1D_2NT_3D _3H")),
+                shows(Bid._3H, shape(Suit.Hearts, 3, 3), shape(Suit.Spades, 5, 13), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1D_2NT_3D _3H")),//wczesniej zostanie zagrany blackwood
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 4, 13), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1D_2NT_3D _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), BID_12_22, ruleShow(1), id("OpenClubBid4.oneClub_1D_2NT_3D _3C")),
                 shows(Bid._2NT, shape(Suit.Hearts, 0, 2), BID_12_14, ruleShow(1), id("OpenClubBid4.oneClub_1D_2NT_3D _2NT")),
                 shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1D_2NT_3D _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 3, 3), BID_12_14, ruleShow(1), id("OpenClubBid4.oneClub_1D_2NT_3D _2H")),
+                properties(new Call[]{Bid._3D}, RespondClubBid5::oneClub_1H_1S_2D_3D, false),
+                properties(new Call[]{Bid._3C}, RespondClubBid5::oneClub_1H_1S_2D_3C, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));

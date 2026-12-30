@@ -182,7 +182,7 @@ public class OpenHeartBid2 extends WJ2025 {
 
                 shows(Bid._2NT, noFit(), shape5332(Suit.Hearts), BID_15_17, ruleShow(1), id("OpenHeartBid2.heart_1S _2NT")),
 
-                shows(Bid._2S, fit(), highCardPoints(openRange14(ps)), ruleShow(1), id("OpenHeartBid2.heart_1S _2S")),
+                shows(Bid._2S, fit(), highCardPoints(openRange14(ps)), setTrumpColor(Suit.Spades), ruleShow(1), id("OpenHeartBid2.heart_1S _2S")),
 
                 shows(Bid._2C, shape(6, 13), noFit(), highCardPoints(openRange17(ps)), id("OpenHeartBid2.heart_1S _2C")),
 
