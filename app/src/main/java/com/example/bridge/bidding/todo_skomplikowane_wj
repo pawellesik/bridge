@@ -31,3 +31,12 @@ na koncu zalicytowane 4karo a ja nie mam zadnego karo
 2H Pass 3C Pass
 3D pass 3S pass
 4D pass pass pass
+---------------------------
+gra 4 karo bez zadnych kar po stronie N
+[Event "WJ Deal trefl 9"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ.KQ5A8..A8543 862.K86.AQ4.K753 T8.Q.J876543.QJ5 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1D Pass
+3H pass 4D pass

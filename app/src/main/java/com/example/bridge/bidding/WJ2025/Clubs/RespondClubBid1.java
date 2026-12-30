@@ -53,7 +53,7 @@ public class RespondClubBid1 extends WJ2025 {
                 properties(new Call[]{Bid._1NT}, OpenClubBid2::oneClub_1NT, false),
                 properties(new Call[]{Bid._1S}, OpenClubBid2::oneClub_1S, false),
                 properties(new Call[]{Bid._1H}, OpenClubBid2::oneClub_1H, false),
-                properties(new Call[]{Bid._1D}, OpenClubBid2::oneClub_1D, false),
+                properties(new Call[]{Bid._1D}, OpenClubBid2::oneClub_1D, false), //+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
