@@ -226,7 +226,7 @@ public class OpenClubBid4 extends WJ2025 {
                 shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2S")),
                 shows(Bid._2H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 3, 3), BID_18_22, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2H")),
                 shows(Bid._2D, BID_12_17, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_2C _2D")),
-                properties(new Call[]{Bid._2D}, RespondClubBid5::oneClub_1H_1S_2C_2D, false),
+                properties(new Call[]{Bid._2D}, RespondClubBid5::oneClub_1H_1S_2C_2D, false), //+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
