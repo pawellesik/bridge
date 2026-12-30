@@ -34,7 +34,7 @@ public class RespondClubBid5 extends WJ2025 {
                 shows(Bid._2NT, shape(Suit.Hearts, 5, 13), BALANCED, BID_11_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2NT")),
                 shows(Bid._2S, shape(Suit.Spades, 4, 4), BID_10_12, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 5), BID_10_12, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D _2H")),
-                shows(Call.PASS, shape(Suit.Diamonds, 5, 13), BID_7_9, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D pass")),
+                shows(Call.PASS, shape(Suit.Diamonds, 5, 13), BID_7_9, ruleShow(1), id("RespondClubBid5.oneClub_1H_1S_2C_2D pass")),//nigdy sie nie wydarzy
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
