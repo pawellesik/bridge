@@ -241,7 +241,7 @@ public class OpenClubBid4 extends WJ2025 {
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_1NT _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_1NT _3C")),
 
-                shows(Bid._2S, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 0, 2), BID_18_40, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_1NT _2S")),
+                shows(Bid._2S, shape(Suit.Spades, 5, 13), BID_18_40, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_1NT _2S")),
 
                 shows(Bid._3H, shape(Suit.Hearts, 3, 3), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_1NT _3H")),
                 shows(Bid._2NT, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 2), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1H_1S_1NT _2NT")),
