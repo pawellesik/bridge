@@ -24,7 +24,6 @@ public class OpenClubBid2 extends WJ2025 {
     public static final HandConstraint BID_12_21 = highCardPoints(12, 21);
     public static final HandConstraint BID_15_17 = highCardPoints(15, 17);
     public static final HandConstraint BID_12_14 = highCardPoints(12, 14);
-    public static final HandConstraint BID_12_33 = highCardPoints(12, 33);
     public static final HandConstraint BID_12_40 = highCardPoints(12, 40);
     public static final HandConstraint BID_20_21 = highCardPoints(20, 21);
     public static final HandConstraint BID_13_14 = highCardPoints(13, 14);
@@ -211,7 +210,7 @@ public class OpenClubBid2 extends WJ2025 {
                 shows(Bid._2D, shape(Suit.Spades, 3, 13), BID_18_40, note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1S _2D")),
                 shows(Bid._2C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_12_17, ruleShow(1), id("OpenClubBid2.oneClub_1S _2C")),
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_1S _1NT")),
-                shows(Bid._2H, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 0, 3), BID_12_33, ruleShow(1), id("OpenClubBid2.oneClub_1S _2H")),
+                shows(Bid._2H, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 0, 3), BID_12_40, ruleShow(1), id("OpenClubBid2.oneClub_1S _2H")),
 
                 properties(new Call[]{Bid._3H}, RespondClubBid3::oneClub_1S_3S, false),
                 properties(new Call[]{Bid._2NT}, RespondClubBid3::oneClub_1S_2NT, false),
@@ -242,11 +241,13 @@ public class OpenClubBid2 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Clubs, 6, 13), shape(Suit.Hearts, 0, 3), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_1H _3D")),
                 shows(Bid._2NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_18_40, ruleShow(1), id("OpenClubBid2.oneClub_1H _2NT")),
 
+                shows(Bid._2S, shape(Suit.Spades, 6, 13), BID_18_40, DECENT_PLUS_SUIT, ruleShow(1), id("OpenClubBid2.oneClub_1H _2S")),
+
                 shows(Bid._2H, shape(Suit.Hearts, 4, 4), BID_12_14, setTrumpColor(Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_1H _2H")),
                 shows(Bid._2D, shape(Suit.Hearts, 3, 13), BID_18_40, note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1H _2H")),
                 shows(Bid._2C, shape(Suit.Clubs, 5, 13), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_17, ruleShow(1), id("OpenClubBid2.oneClub_1H _2C")),
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_12_14, ruleShow(1), id("OpenClubBid2.oneClub_1H _1NT")),
-                shows(Bid._1S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 3), BID_12_33, ruleShow(1), id("OpenClubBid2.oneClub_1H _1S")),
+                shows(Bid._1S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 0, 3), BID_12_40, ruleShow(1), id("OpenClubBid2.oneClub_1H _1S")),
 
                 properties(new Call[]{Bid._3H}, RespondClubBid3::oneClub_1H_3H, false),
                 properties(new Call[]{Bid._2NT}, RespondClubBid3::oneClub_1H_2NT, false),
@@ -255,7 +256,7 @@ public class OpenClubBid2 extends WJ2025 {
                 properties(new Call[]{Bid._2D}, RespondClubBid3::oneClub_1H_2D, false),
                 properties(new Call[]{Bid._2C}, RespondClubBid3::oneClub_1H_2C, false),
                 properties(new Call[]{Bid._1NT}, RespondClubBid3::oneClub_1H_1NT, false),
-                properties(new Call[]{Bid._1S}, RespondClubBid3::oneClub_1H_1S, true),
+                properties(new Call[]{Bid._1S}, RespondClubBid3::oneClub_1H_1S, true), //do
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
