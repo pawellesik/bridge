@@ -737,7 +737,8 @@ pass pass
 [Auction "N"]
 1C Pass 1D Pass
 1NT pass 2D pass
-2H pass pass pass
+2H pass 4H pass
+pass pass
 
 [Event "WJ Deal trefl 77"]
 [Dealer "N"]
@@ -746,7 +747,8 @@ pass pass
 [Auction "N"]
 1C Pass 1D Pass
 1NT pass 2H pass
-2S pass pass pass
+2S pass 4S pass
+pass pass
 
 [Event "WJ Deal trefl 78"]
 [Dealer "N"]

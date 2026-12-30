@@ -137,7 +137,7 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1D_1NT_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._2S, id("OpenClubBid4.oneClub_1D_1NT_2H _2S")),
+                shows(Bid._2S, setTrumpColor(Suit.Spades), id("OpenClubBid4.oneClub_1D_1NT_2H _2S")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -147,7 +147,7 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1D_1NT_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._2H, id("OpenClubBid4.oneClub_1D_1NT_2D _2H")),
+                shows(Bid._2H, setTrumpColor(Suit.Hearts), id("OpenClubBid4.oneClub_1D_1NT_2D _2H")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -157,7 +157,7 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1D_1NT_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3D, id("OpenClubBid4.oneClub_1D_1NT_3C _3D")),
+                shows(Bid._3D, setTrumpColor(Suit.Diamonds), id("OpenClubBid4.oneClub_1D_1NT_3C _3D")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -180,7 +180,7 @@ public class OpenClubBid4 extends WJ2025 {
     public static PositionCalls oneClub_1D_1NT_2S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3C, id("OpenClubBid4.oneClub_1D_1NT_2S _3C")),
+                shows(Bid._3C, setTrumpColor(Suit.Clubs), id("OpenClubBid4.oneClub_1D_1NT_2S _3C")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));

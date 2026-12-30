@@ -15,7 +15,7 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
     public static PositionCalls twoDiamonds_4C_4D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4H, ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_4C_4D _4H")),
+                shows(Bid._4H, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_4C_4D _4H")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -25,7 +25,7 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
     public static PositionCalls twoDiamonds_4C_4H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4S, ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_4C_4H _4S")),
+                shows(Bid._4S, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondTwoDiamondsBid2.twoDiamonds_4C_4H _4S")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -35,8 +35,7 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
     public static PositionCalls twoDiamonds_3C_3D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3H, shape(Suit.Hearts, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")),
-                shows(Bid._3H, shape(Suit.Hearts, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")),
+                shows(Bid._3H, setTrumpColor(Suit.Hearts), shape(Suit.Hearts, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3H")),
                 shows(Bid._3NT, shape(Suit.Hearts, 0, 1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3D _3NT")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -47,7 +46,7 @@ public class RespondTwoDiamondsBid3 extends WJ2025 {
     public static PositionCalls twoDiamonds_3C_3H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._3S, shape(Suit.Spades, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3S")),
+                shows(Bid._3S, setTrumpColor(Suit.Spades), shape(Suit.Spades, 2, 13), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3S")),
                 shows(Bid._3NT, shape(Suit.Spades, 0, 1), id("RespondTwoDiamondsBid2.twoDiamonds_3C_3H _3NT")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );

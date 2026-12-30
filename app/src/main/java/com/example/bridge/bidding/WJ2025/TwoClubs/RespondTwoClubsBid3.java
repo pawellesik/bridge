@@ -20,8 +20,8 @@ public class RespondTwoClubsBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3S, BID_14_15, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_3H _3S")),
-                shows(Bid._4S, BID_16_16, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_3H _4S")),
+                shows(Bid._3S, setTrumpColor(Suit.Spades), BID_14_15, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_3H _3S")),
+                shows(Bid._4S, setTrumpColor(Suit.Spades), BID_16_16, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_3H _4S")),
 
                 partnerBids(RecursionWJ::recursionFindFitGame)
 
@@ -34,7 +34,7 @@ public class RespondTwoClubsBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._4S, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_4H _4S")),
+                shows(Bid._4S, setTrumpColor(Suit.Spades), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3D_4H _4S")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
 
         );
@@ -46,8 +46,8 @@ public class RespondTwoClubsBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._3H, BID_14_15, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_3D _3H")),
-                shows(Bid._4H, BID_16_16, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_3D _4H")),
+                shows(Bid._3H, setTrumpColor(Suit.Hearts), BID_14_15, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_3D _3H")),
+                shows(Bid._4H, setTrumpColor(Suit.Hearts), BID_16_16, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_3D _4H")),
 
                 partnerBids(RecursionWJ::recursionFindFitGame)
 
@@ -60,7 +60,7 @@ public class RespondTwoClubsBid3 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
 
         choices.addRules(
-                shows(Bid._4H, ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_4D _4H")),
+                shows(Bid._4H, setTrumpColor(Suit.Hearts), ruleShow(1), id("RespondTwoClubsBid2.twoClubs_3C_4D _4H")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
 
         );
