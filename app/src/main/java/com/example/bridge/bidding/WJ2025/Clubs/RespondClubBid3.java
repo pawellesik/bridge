@@ -466,7 +466,7 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._1NT, shape(Suit.Spades, 0, 3), ruleShow(1), id("RespondClubBid3.oneClub_1H_1S _1NT")),
 
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_1S_2D, true),
-                properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1S_2C, true),
+                properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1S_2C, true),//in
                 properties(new Call[]{Bid._1NT}, OpenClubBid4::oneClub_1H_1S_1NT, true),//+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
