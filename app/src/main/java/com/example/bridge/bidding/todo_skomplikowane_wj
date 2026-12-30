@@ -51,3 +51,14 @@ punkty sa na dograna:
 2D pass 3H pass
 3S pass 3NT pass
 pass pass
+-------------------------
+ryzyko zagrać 3NT a pkt na koncowke
+[Event "WJ Deal trefl 8"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:KQ64.KQ5.K.T8543 862.K86.AQ4.K753 AK6.87.QJ.QJ52 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 1NT pass
+2H pass 4H pass
+pass pass

@@ -11,7 +11,7 @@
 [Event "WJ Deal trefl 2"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ5.KQ.86.A8543 862.K86.AQ4.K753 AK.QJ876.543.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ5.KQ.86.A8543 862.K86.AQ4.K753 AK.QJ87.6543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
@@ -20,27 +20,27 @@
 [Event "WJ Deal trefl 3"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ5.KQ6.8.T8543 862.K86.AQ4.K753 AK.QJ876.543.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ5.KQ6.8.T8543 862.K86.AQ4.K753 AK.QJ87.6543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
-2H pass 4H pass
+2H pass 3NT pass
 pass pass
 
 [Event "WJ Deal trefl 4"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ5.KQ6.8.J8543 862.K86.AQ4.K753 AK.QJ876.543.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ5.KQ6.8.J8543 862.K86.AQ4.K753 AK.QJ87.543.QJ65 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
-3H pass 4H pass
+3H pass 3NT pass
 pass pass
 
 [Event "WJ Deal trefl 5"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ65.KQ.Q8543.K 862.K86.AQ4.K753 AK.QJ876.543.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ65.KQ.Q8543.K 862.K86.AQ4.K753 AK.QJ87.6543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
@@ -51,7 +51,7 @@ pass pass
 [Event "WJ Deal trefl 6"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ65.KQ.K.Q8543 862.K86.AQ4.K753 AK.QJ876.543.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ65.KQ.K.Q8543 862.K86.AQ4.K753 AK.QJ87.6543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
@@ -73,27 +73,28 @@ pass pass
 [Event "WJ Deal trefl 8"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:KQ64.KQ5.K.T8543 862.K86.AQ4.K753 AK6.QJ875.43.QJ5 753.5.J742.J9862"]
+[Deal "N:KQ64.KQ5.K.T8543 862.K86.AQ4.K753 AK6.4387.QJ.QJ52 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
-2H pass 4H pass
+2H pass 3NT pass
 pass pass
 
 [Event "WJ Deal trefl 9"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:KQ64.KQ.AJ643.K5 862.K86.AQ4.K753 AK6.QJ875.43.QJ5 753.5.J742.J9862"]
+[Deal "N:KQ64.KQ.AJ643.K5 862.K86.AQ4.K753 AK6.QJ87.543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
 2D pass 4NT pass
-6C pass 6NT
+6C pass 6D pass
+pass pass
 
 [Event "WJ Deal trefl 10"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:KQ64.KQ.T5.KJ543 862.K86.AQ4.K753 AK6.QJ875.43.QJ5 753.5.J742.J9862"]
+[Deal "N:KQ64.KQ.T5.KJ543 862.K86.AQ4.K753 AK6.QJ87.543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
@@ -103,7 +104,7 @@ pass pass
 [Event "WJ Deal trefl 11"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ64.KQ.T3.KQ54 862.K86.AQ4.K753 AK6.QJ875.43.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ64.KQ.T3.KQ54 862.K86.AQ4.K753 AK6.QJ87.543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
@@ -114,7 +115,7 @@ pass pass
 [Event "WJ Deal trefl 12"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ64.KQ.T43.KQ5 862.K86.AQ4.K753 AK6.QJ875.43.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ64.KQ.T43.KQ5 862.K86.AQ4.K753 AK6.QJ87.543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
@@ -125,9 +126,38 @@ pass pass
 [Event "WJ Deal trefl 13"]
 [Dealer "N"]
 [Vulnerable "None"]
-[Deal "N:AKQ6.KQ.T4.QT543 862.K86.AQ4.K753 AK.QJ875.643.QJ5 753.5.J742.J9862"]
+[Deal "N:AKQ6.KQ.T4.QT543 862.K86.AQ4.K753 AK.QJ87.6543.QJ5 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
 1S pass 1NT pass
-2NT pass 5C pass
+2NT pass 3NT pass
+pass pass
+
+[Event "WJ Deal trefl 14"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ6.KQ.T4.QT543 862.K86.AQ4.K753 .QJ875.64.KJ6532 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 3C pass
+5C pass pass pass
+
+[Event "WJ Deal trefl 15"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ6.KQ.QT543.A4 862.K86.AQ4.K753 .QJ875.64.KJ6532 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 3C pass
+3NT pass 4C pass
+5C pass pass pass
+
+[Event "WJ Deal trefl 16"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:AKQ6.KQ.T4.QT543 862.K86.AQ4.K753 AKJ5.QJ875.643.Q 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+1S pass 2D pass
+3C pass 4S pass
 pass pass
