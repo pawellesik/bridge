@@ -203,9 +203,9 @@ public class Blackwood102 extends Bidder {
             Bid bid = getNextBidWithoutTrump(partnerCall, realFitSuit);
             Bid nextCall = getNextBidWithoutTrump(bid, realFitSuit);
             choices.addRules(
-                    shows(Bid._6NT, pairPoints(PAIR_32_40), pairAces(3)),
-                    shows(Bid._5NT, pairAces(2)),
-                    shows(Bid._6NT, partnerBidLevel(6)),
+                    shows(Bid._6NT, pairPoints(PAIR_32_40), pairAces(3), id("Blackwood102.placeContract 6NT")),
+                    shows(Bid._5NT, pairAces(2), id("Blackwood102.placeContract 5NT")),
+                    shows(Bid._6NT, partnerBidLevel(6), id("Blackwood102.placeContract 6NT")),
                     shows(nextCall, pairAces(4), pairPoints(PAIR_36_40), ruleShow(1), ruleDescription("Blackwood: Ask for Kings")),
 
                     properties(nextCall, Blackwood102::respondKings, true)

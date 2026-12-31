@@ -32,8 +32,6 @@ public class RespondClubBid1 extends WJ2025 {
                 shows(Bid._2NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), shape(Suit.Clubs, 0, 4), shape(Suit.Diamonds, 0, 4), BID_11_12, ruleShow(1), id("RespondClubBid1.oneClub _2NT")),
                 shows(Bid._2S, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), BID_13_40, ruleShow(1), id("RespondClubBid1.oneClub _2S")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 8), shape(Suit.Spades, 5, 9), BID_7_9, ruleShow(1), id("RespondClubBid1.oneClub _2H")),
-                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_13_40, ruleShow(1), id("RespondClubBid1.oneClub _2D")),
-                shows(Bid._1NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), shape(Suit.Clubs, 2, 4), shape(Suit.Diamonds, 2, 4), BID_7_10, ruleShow(1), id("RespondClubBid1.oneClub _1NT")),
 
                 //2C todo
                 shows(Bid._1H, shape(Suit.Spades, 5, 13), shape(Suit.Hearts, 5, 13), betterThan(Suit.Hearts, Suit.Spades), BID_7_40, id("RespondClubBid1.oneClub _1H")),
@@ -42,6 +40,9 @@ public class RespondClubBid1 extends WJ2025 {
                 shows(Bid._1H, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 4, 13), betterThan(Suit.Hearts, Suit.Spades), BID_7_40, id("RespondClubBid1.oneClub _1H")),
                 shows(Bid._1S, shape(Suit.Spades, 4, 13), BID_7_40, ruleShow(1), id("RespondClubBid1.oneClub _1S")),
                 shows(Bid._1H, shape(Suit.Hearts, 4, 13), BID_7_40, ruleShow(1), id("RespondClubBid1.oneClub _1H")),
+
+                shows(Bid._2D, shape(Suit.Diamonds, 5, 13), BID_13_40, ruleShow(1), id("RespondClubBid1.oneClub _2D")),
+                shows(Bid._1NT, shape(Suit.Hearts, 0, 3), shape(Suit.Spades, 0, 3), shape(Suit.Clubs, 2, 4), shape(Suit.Diamonds, 2, 4), BID_7_10, ruleShow(1), id("RespondClubBid1.oneClub _1NT")),
 
                 shows(Bid._1D, BID_0_6, ruleShow(1), id("RespondClubBid1.oneClub _1D")),
                 shows(Bid._1D, shape(Suit.Diamonds, 5, 13), shape(Suit.Spades, 0, 3), shape(Suit.Hearts, 0, 3), BID_7_11, ruleShow(1), id("RespondClubBid1.oneClub _1D")),

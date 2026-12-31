@@ -635,5 +635,26 @@ public class OpenClubBid4 extends WJ2025 {
         return choices;
     }
 
+    public static PositionCalls oneClub_1H_1NT_4C4D3S(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(Blackwood102.initiateConvention(ps));
+        choices.addRules(
+                shows(Bid._4H, shape(Suit.Hearts, 2, 13), id("OpenClubBid4.oneClub_1H_1NT_4C4D3S _4H")),
+                partnerBids(RecursionWJ::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1S_1NT_4C4D4H(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(Blackwood102.initiateConvention(ps));
+        choices.addRules(
+                shows(Bid._4H, shape(Suit.Spades, 2, 13), id("OpenClubBid4.oneClub_1S_1NT_4C4D4H _4S")),
+                partnerBids(RecursionWJ::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ.compBids(ps));
+        return choices;
+    }
 
 }
