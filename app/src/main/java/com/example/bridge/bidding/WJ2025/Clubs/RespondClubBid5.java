@@ -80,14 +80,16 @@ public class RespondClubBid5 extends WJ2025 {
     public static PositionCalls oneClub_1H_2D_2H_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4D, shape(Suit.Diamonds, 6, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _4D")),
-                shows(Bid._4C, shape(Suit.Clubs, 6, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _4C")),
-                shows(Bid._3NT, BALANCED, ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3NT")),
+                shows(Bid._4D, shape(Suit.Diamonds, 6, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _4D")),//nigdy nie zajdzie
+                shows(Bid._4C, shape(Suit.Clubs, 6, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _4C")),//nigdy nie zajdzie
+
                 shows(Bid._3S, shape(Suit.Spades, 4, 4), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3S")),
                 shows(Bid._3H, shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3H")),
-                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3D")),
-                shows(Bid._3C, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3C")),
 
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3D")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3C")),
+
+                shows(Bid._3NT, BALANCED, ruleShow(1), id("RespondClubBid5.oneClub_1H_2D_2H_2NT _3NT")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -97,13 +99,15 @@ public class RespondClubBid5 extends WJ2025 {
     public static PositionCalls oneClub_1S_2D_2H_2NT(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
-                shows(Bid._4D, shape(Suit.Diamonds, 6, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _4D")),
-                shows(Bid._4C, shape(Suit.Clubs, 6, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _4C")),
-                shows(Bid._3NT, BALANCED, ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _3NT")),
+                shows(Bid._4D, shape(Suit.Diamonds, 6, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _4D")),//nie zajdzie
+                shows(Bid._4C, shape(Suit.Clubs, 6, 13), DECENT_PLUS_SUIT, ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _4C")),//nie zajdzie
+
                 shows(Bid._3H, shape(Suit.Hearts, 4, 4), ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _3H")),
                 shows(Bid._3S, shape(Suit.Clubs, 4, 13), shape(Suit.Diamonds, 4, 13), ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _3S")),
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _3D")),
-                shows(Bid._3C, shape(Suit.Diamonds, 5, 13), ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _3C")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _3C")),
+
+                shows(Bid._3NT, BALANCED, ruleShow(1), id("RespondClubBid5.oneClub_1S_2D_2H_2NT _3NT")),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
