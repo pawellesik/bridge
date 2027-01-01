@@ -304,7 +304,7 @@ public class OpenClubBid4 extends WJ2025 {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._3H, shape(Suit.Hearts, 3, 3), BID_14_17, ruleShow(1), id("OpenClubBid4.oneClub_1H_2C_2NT _2NT")),
+                shows(Bid._3H, shape(Suit.Hearts, 3, 3), BID_14_17, ruleShow(1), id("OpenClubBid4.oneClub_1H_2C_2NT _3H")),
                 shows(Bid._3D, shape(Suit.Diamonds, 4, 13), shape(Suit.Clubs, 5, 13), BID_15_17, ruleShow(1), id("OpenClubBid4.oneClub_1H_2C_2NT _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), BID_12_14, ruleShow(1), id("OpenClubBid4.oneClub_1H_2C_2NT _3C")),
                 shows(Bid._2NT, BALANCED, BID_12_14, ruleShow(1), id("OpenClubBid4.oneClub_1H_2C_2NT _3C")),

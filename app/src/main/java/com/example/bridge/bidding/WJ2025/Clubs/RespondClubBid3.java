@@ -371,7 +371,7 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._3H, shape(Suit.Hearts, 6, 13), DECENT_PLUS_SUIT, BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _3H")),
                 shows(Bid._2H, shape(Suit.Hearts, 7, 13), BID_7_10, id("RespondClubBid3.oneClub_1H_2C _2H")),
                 shows(Bid._2H, shape(Suit.Hearts, 6, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _2H")),
-                shows(Bid._3C, shape(Suit.Clubs, 3, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _3C")),
+                shows(Bid._3C, shape(Suit.Clubs, 3, 13), setTrumpColor(Suit.Clubs), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _3C")),
                 shows(Bid._2NT, BALANCED, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _3C")),
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_13_40, ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _2S")),
                 shows(Bid._2D, BID_11_40, shape(Suit.Spades, 0, 3), note("Artificial, forcing for one round"), ruleShow(1), id("RespondClubBid3.oneClub_1H_2C _2D")),
@@ -387,9 +387,9 @@ public class RespondClubBid3 extends WJ2025 {
         choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3S, shape(Suit.Spades, 6, 13), DECENT_PLUS_SUIT, BID_9_11, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3S")),
-                shows(Bid._2S, shape(Suit.Spades, 7, 13), DECENT_PLUS_SUIT, BID_7_10, id("RespondClubBid3.oneClub_1S_2C _2S")),
+                shows(Bid._2S, shape(Suit.Spades, 7, 13), BID_7_10, id("RespondClubBid3.oneClub_1S_2C _2S")),
                 shows(Bid._2S, shape(Suit.Spades, 6, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2S")),
-                shows(Bid._3C, shape(Suit.Clubs, 3, 13), DECENT_PLUS_SUIT, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
+                shows(Bid._3C, shape(Suit.Clubs, 3, 13), setTrumpColor(Suit.Clubs), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
                 shows(Bid._2NT, BALANCED, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _3C")),
                 shows(Bid._2H, shape(Suit.Hearts, 4, 13), shape(Suit.Spades, 5, 13), BID_10_40, ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2H")),
                 shows(Bid._2D, BID_11_40, shape(Suit.Hearts, 0, 3), note("Artificial, forcing for one round"), ruleShow(1), id("RespondClubBid3.oneClub_1S_2C _2D")),
@@ -418,16 +418,16 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2H, shape(Suit.Hearts, 6, 13), BID_7_9, note("Sign off"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2H")),
 
                 shows(Bid._2D, BID_13_40, ruleDescription("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
-                shows(Bid._2C, BID_10_12, shape(Suit.Hearts, 5,13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
-                shows(Bid._2C, BID_10_12, shape(Suit.Spades, 5,13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
-                shows(Bid._2C, BID_10_12, shape(Suit.Clubs, 5,13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
-                shows(Bid._2C, BID_10_12, shape(Suit.Diamonds, 5,13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
+                shows(Bid._2C, BID_10_12, shape(Suit.Hearts, 5, 13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
+                shows(Bid._2C, BID_10_12, shape(Suit.Spades, 5, 13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
+                shows(Bid._2C, BID_10_12, shape(Suit.Clubs, 5, 13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
+                shows(Bid._2C, BID_10_12, shape(Suit.Diamonds, 5, 13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
 
                 properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_1NT_3C, false), //+
                 properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1H_1NT_2H, false), //+
                 properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_1NT_2D, false), //+
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1NT_2C, false), //+
-                properties(new Call[]{Bid._4C,Bid._4D, Bid._3S}, OpenClubBid4::oneClub_1H_1NT_4C4D3S, false), //+
+                properties(new Call[]{Bid._4C, Bid._4D, Bid._3S}, OpenClubBid4::oneClub_1H_1NT_4C4D3S, false), //+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));
@@ -453,10 +453,10 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2S, shape(Suit.Spades, 6, 13), BID_7_9, note("Sign off"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2S")),
 
                 shows(Bid._2D, BID_13_40, ruleDescription("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
-                shows(Bid._2C, BID_10_12, shape(Suit.Hearts, 5,13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
-                shows(Bid._2C, BID_10_12, shape(Suit.Spades, 5,13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
-                shows(Bid._2C, BID_10_12, shape(Suit.Clubs, 5,13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
-                shows(Bid._2C, BID_10_12, shape(Suit.Diamonds, 5,13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
+                shows(Bid._2C, BID_10_12, shape(Suit.Hearts, 5, 13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
+                shows(Bid._2C, BID_10_12, shape(Suit.Spades, 5, 13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
+                shows(Bid._2C, BID_10_12, shape(Suit.Clubs, 5, 13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
+                shows(Bid._2C, BID_10_12, shape(Suit.Diamonds, 5, 13), ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1S_1NT _2D")),
 
                 properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1S_1NT_3C, false),
                 properties(new Call[]{Bid._2S}, OpenClubBid4::oneClub_1S_1NT_2S, false),
