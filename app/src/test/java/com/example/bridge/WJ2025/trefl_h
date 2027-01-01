@@ -611,3 +611,13 @@ pass pass
 2C pass 2D pass
 2S pass 5C pass
 pass pass
+
+[Event "WJ Deal trefl 61"]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal "N:A3.KQ5.A6.KQJ743 862.K86.AQ4.K753 A54.KQJ87.Q2.TJ3 753.5.J742.J9862"]
+[Auction "N"]
+1C Pass 1H Pass
+2D pass 3C pass
+4NT pass 5S pass
+6H pass pass pass

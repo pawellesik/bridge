@@ -328,7 +328,6 @@ public class RespondClubBid3 extends WJ2025 {
 
     public static PositionCalls oneClub_1H_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3NT, shape(Suit.Hearts, 7, 13), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1H_2D _3NT")),
                 shows(Bid._3S, shape(Suit.Hearts, 7, 13), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2D _3S")),
@@ -347,7 +346,6 @@ public class RespondClubBid3 extends WJ2025 {
 
     public static PositionCalls oneClub_1S_2D(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._3NT, shape(Suit.Spades, 7, 13), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1H_2D _3NT")),
                 shows(Bid._3S, shape(Suit.Spades, 7, 13), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2D _3S")),
