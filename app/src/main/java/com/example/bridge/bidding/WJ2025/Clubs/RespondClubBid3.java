@@ -419,11 +419,11 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._2D, BID_13_40, ruleDescription("Strong checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
                 shows(Bid._2C, BID_10_12, ruleDescription("Weak checkback"), ruleShow(1), id("RespondClubBid3.oneClub_1H_1NT _2D")),
 
-                properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_1NT_3C, false),
-                properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1H_1NT_2H, false),
-                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_1NT_2D, false),
+                properties(new Call[]{Bid._3C}, OpenClubBid4::oneClub_1H_1NT_3C, false), //+
+                properties(new Call[]{Bid._2H}, OpenClubBid4::oneClub_1H_1NT_2H, false), //+
+                properties(new Call[]{Bid._2D}, OpenClubBid4::oneClub_1H_1NT_2D, false), // in
                 properties(new Call[]{Bid._2C}, OpenClubBid4::oneClub_1H_1NT_2C, false),
-                properties(new Call[]{Bid._4C,Bid._4D, Bid._3S}, OpenClubBid4::oneClub_1H_1NT_4C4D3S, false),
+                properties(new Call[]{Bid._4C,Bid._4D, Bid._3S}, OpenClubBid4::oneClub_1H_1NT_4C4D3S, false), //+
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
         choices.addRules(CompeteWJ.compBids(ps));

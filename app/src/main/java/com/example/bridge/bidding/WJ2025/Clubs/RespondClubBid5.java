@@ -151,6 +151,7 @@ public class RespondClubBid5 extends WJ2025 {
         choices.addRules(CompeteWJ.compBids(ps));
         return choices;
     }
+
     public static PositionCalls oneClub_1H_1S_2D_3C(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
         choices.addRules(
@@ -162,5 +163,30 @@ public class RespondClubBid5 extends WJ2025 {
         return choices;
     }
 
+    public static PositionCalls oneClub_1H_1NT_2D_2NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._3NT, stopped(Suit.Spades), id("RespondClubBid5.oneClub_1H_1NT_2D_2NT _3NT")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), id("RespondClubBid5.oneClub_1H_1NT_2D_2NT _3C")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), id("RespondClubBid5.oneClub_1H_1NT_2D_2NT _3D")),
+                shows(Bid._3H, shape(Suit.Hearts, 5, 13), id("RespondClubBid5.oneClub_1H_1NT_2D_2NT _3H")),
+                partnerBids(RecursionWJ::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ.compBids(ps));
+        return choices;
+    }
+
+    public static PositionCalls oneClub_1S_1NT_2D_2NT(PositionState ps) {
+        PositionCalls choices = new PositionCalls(ps);
+        choices.addRules(
+                shows(Bid._3NT, stopped(Suit.Spades), id("RespondClubBid5.oneClub_1S_1NT_2D_2NT _3NT")),
+                shows(Bid._3C, shape(Suit.Clubs, 5, 13), id("RespondClubBid5.oneClub_1S_1NT_2D_2NT _3C")),
+                shows(Bid._3D, shape(Suit.Diamonds, 5, 13), id("RespondClubBid5.oneClub_1S_1NT_2D_2NT _3D")),
+                shows(Bid._3S, shape(Suit.Spades, 5, 13), id("RespondClubBid5.oneClub_1S_1NT_2D_2NT _3S")),
+                partnerBids(RecursionWJ::recursionFindFitGame)
+        );
+        choices.addRules(CompeteWJ.compBids(ps));
+        return choices;
+    }
 
 }
