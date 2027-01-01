@@ -543,13 +543,4 @@ pass pass
 [Deal "N:AQ.KQ5.Q63.T9543 862.K86.AQ4.K753 T5.KQ874.QJ732.T 753.5.J742.J9862"]
 [Auction "N"]
 1C Pass 1H Pass
-1NT pass 2C pass
-2D pass pass pass
-
-[Event "WJ Deal trefl 54"]
-[Dealer "N"]
-[Vulnerable "None"]
-[Deal "N:AQ.KQ5.Q63.T9543 862.K86.AQ4.K753 T5.KQ874.QJ732.T 753.5.J742.J9862"]
-[Auction "N"]
-1C Pass 1H Pass
 1NT pass pass pass
