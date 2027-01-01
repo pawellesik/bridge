@@ -258,7 +258,7 @@ public class RespondClubBid3 extends WJ2025 {
                 shows(Bid._3C, shape(Suit.Diamonds, 5, 13), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _3C")),
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _2S")),
 
-                shows(Call.PASS), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _pass"),
+                shows(Call.PASS, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _pass")),
                 properties(new Call[]{Bid._2NT}, OpenClubBid4::oneClub_1H_2H_2NT, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -280,7 +280,7 @@ public class RespondClubBid3 extends WJ2025 {
 
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _3D")),
                 shows(Bid._3C, shape(Suit.Diamonds, 5, 13), BID_11_40, ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _3C")),
-                shows(Call.PASS), BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _pass"),
+                shows(Call.PASS, BID_7_10, ruleShow(1), id("RespondClubBid3.oneClub_1H_2H _pass")),
 
                 properties(new Call[]{Bid._2NT}, OpenClubBid4::oneClub_1S_2S_2NT, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
