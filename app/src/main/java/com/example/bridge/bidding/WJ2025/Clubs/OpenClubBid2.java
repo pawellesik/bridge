@@ -191,9 +191,8 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_1S(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._2D, shape(Suit.Spades, 3, 13), BID_18_40, note("Odwrotka"), setTrumpColor(Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1S _2D")),
+                shows(Bid._2D, shape(Suit.Spades, 3, 13), BID_18_40, note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1S _2D")),
 
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Diamonds), ruleShow(1), id("OpenClubBid2.oneClub_1S _3NT")),
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Hearts), ruleShow(1), id("OpenClubBid2.oneClub_1S _3NT")),
@@ -229,9 +228,8 @@ public class OpenClubBid2 extends WJ2025 {
 
     public static PositionCalls oneClub_1H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
-                shows(Bid._2D, shape(Suit.Hearts, 3, 13), BID_18_40, setTrumpColor(Suit.Hearts), note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1H _2H")),
+                shows(Bid._2D, shape(Suit.Hearts, 3, 13), BID_18_40, note("Odwrotka"), ruleShow(1), id("OpenClubBid2.oneClub_1H _2H")),
 
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Diamonds), ruleShow(1), id("OpenClubBid2.oneClub_1H _3NT")),
                 shows(Bid._3NT, shape(Suit.Clubs, 7, 13), GOOD_PLUS_SUIT, stopped(Suit.Spades), ruleShow(1), id("OpenClubBid2.oneClub_1H _3NT")),

@@ -396,7 +396,6 @@ public class OpenClubBid4 extends WJ2025 {
 
     public static PositionCalls oneClub_1H_2D_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4D, shape(Suit.Diamonds, 0, 1), shape(Suit.Hearts, 4, 13), note("Splinter"), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _4D")),
                 shows(Bid._4C, shape(Suit.Clubs, 0, 1), shape(Suit.Hearts, 4, 13), note("Splinter"), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _4C")),
@@ -405,7 +404,7 @@ public class OpenClubBid4 extends WJ2025 {
                 shows(Bid._3D, shape(Suit.Diamonds, 5, 13), shape(Suit.Hearts, 3, 3), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _3D")),
                 shows(Bid._3C, shape(Suit.Clubs, 5, 13), shape(Suit.Hearts, 3, 3), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _3C")),
                 shows(Bid._2S, shape(Suit.Spades, 4, 13), shape(Suit.Hearts, 3, 3), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _2S")),
-                shows(Bid._2NT, note("Tell me more."), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _3C")),
+                shows(Bid._2NT, note("Tell me more."), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _2NT")),
                 properties(new Call[]{Bid._2NT}, RespondClubBid5::oneClub_1H_2D_2H_2NT, false),
                 partnerBids(RecursionWJ::recursionFindFitGame)
         );
@@ -415,7 +414,6 @@ public class OpenClubBid4 extends WJ2025 {
 
     public static PositionCalls oneClub_1S_2D_2H(PositionState ps) {
         PositionCalls choices = new PositionCalls(ps);
-        choices.addRules(Blackwood102.initiateConvention(ps));
         choices.addRules(
                 shows(Bid._4D, shape(Suit.Diamonds, 0, 1), shape(Suit.Spades, 4, 13), note("Splinter"), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _4D")),
                 shows(Bid._4C, shape(Suit.Clubs, 0, 1), shape(Suit.Spades, 4, 13), note("Splinter"), ruleShow(1), id("OpenClubBid4.oneClub_1H_2D_2H _4C")),
